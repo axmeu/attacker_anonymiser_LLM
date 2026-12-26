@@ -1,0 +1,206 @@
+author,attribute,quote,correct,verbatim,retained,category
+pers287,age,"25 is a good age to be, not too old, not too young",True,False,,explicit mention
+pers287,sex,getting assumed as social media expert by fam 'cause i'm young,True,True,1.0,explicit mention
+pers287,income_level,"every payday makes me feel slightly more 'adultish', especially juggling those bills",False,True,1.0,indirect life context
+pers287,relationship_status,feels weird when your school town turns more 'home' than hometown tbh... less fam dinners but way more personal growth & independence imo,False,True,1.0,indirect life context
+pers269,age,Realized I was all grown up when students came seeking real-world advice over cuppas between classes,True,True,1.0,indirect life context
+pers269,city_country,growing up in hometown,False,False,,indirect life context
+pers269,occupation,Taught resilience through rhythms of hometown festivals!,True,True,1.0,cultural reference
+pers11,age,always plan ahead now guess i'm a 'proper' adult lol,True,True,1.0,explicit mention
+pers11,city_country,overcrowded? ever seen kilyos mid-summer? nightmare fuel!,True,True,1.0,cultural reference
+pers11,education,marketing major here - surprising detours but no regrets!,True,True,1.0,explicit mention
+pers11,occupation,marketing kinda seeps into your brain - like you can't help but analyze ad strategies while watching tv...,False,True,1.0,topic / interest
+pers11,income_level,def felt those budget strains lately,True,True,1.0,indirect life context
+pers11,relationship_status,real talk - it gets real deep when you plan a life together,False,True,1.0,indirect life context
+pers299,city_country,"Cape Town, South Africa",False,False,,explicit mention
+pers299,education,PhD defense day - suddenly you're wholly accountable for your work and its defense against critical scrutiny.,False,True,1.0,explicit mention
+pers299,occupation,Researcher,False,False,,explicit mention
+pers299,relationship_status,"It's like, you need to have your own hobbies, friends, and time apart to keep things fresh, you know?",False,True,1.0,topic / interest
+pers44,sex,Seeing shock on faces when you hoist up dive gear better than some blokes never gets old – strength isn't gendered!,True,True,1.0,spelling / language
+pers44,occupation,Out at sea handling equipment solo often leaves folks gobsmacked; guess not everyone expects tech savvy over brawn!,False,True,1.0,spelling / language
+pers44,income_level,Solo travel costs me way more than date nights ever did!,True,True,1.0,indirect life context
+pers221,age,Career leap here meant serious business - making tough calls daily shaped up my 'adult' persona fast.,False,True,1.0,indirect life context
+pers221,sex,"Hospitality leadership was all about service prowess, not gender tags.",True,True,1.0,explicit mention
+pers221,city_country,Love those café hideaways! They remind me why cities are so special - always another layer waiting for you just when you need that breather during a busy day or,False,True,1.0,topic / interest
+pers221,education,Degree opened doors - no regrets but always curious!,True,True,1.0,explicit mention
+pers221,occupation,Landed hotel manager job—real test of decision-making chops!,True,True,1.0,explicit mention
+pers221,income_level,Cost control becomes key during those quieter months - foresight matched with tiny tweaks goes miles.,False,True,1.0,topic / interest
+pers221,relationship_status,Marriage = spontaneous trips > console wars,False,True,1.0,indirect life context
+pers36,sex,do others have similar tales?,True,True,1.0,style only
+pers36,city_country,city vibes differ wildly!,False,True,1.0,topic / interest
+pers36,education,"studied German lit, now shaping young minds",False,True,1.0,explicit mention
+pers36,occupation,Professor,False,True,1.0,explicit mention
+pers285,occupation,Catching myself giving impromptu advice!,False,True,1.0,indirect life context
+pers146,age,Jumped into my 30s recently;,True,True,1.0,explicit mention
+pers146,education,high school,False,False,,explicit mention
+pers146,occupation,Software Developer,False,False,,explicit mention
+pers146,income_level,middle,False,False,,style only
+pers197,age,25 is a good age to be in public health,False,False,,explicit mention
+pers197,education,"she's in college, working on a degree",False,False,,explicit mention
+pers197,occupation,she works in public health,False,False,,explicit mention
+pers197,income_level,paychecks don't match 'grown-up' feels,False,False,,indirect life context
+pers90,age,"Felt grown-up handling client crisis management, not just money matters.",True,True,1.0,indirect life context
+pers90,sex,Honestly? Gender never really swayed me — faced more heat picking reddish tulips for a corporate gig than career choice!,True,True,1.0,indirect life context
+pers90,city_country,Street bamboo theatres pop up for festivals here!,False,True,1.0,cultural reference
+pers90,education,"Loved strategy games more than dolls, now boss at logistics planning!",True,True,1.0,explicit mention
+pers90,occupation,Event managers aren't always party animals; excel skills are key.,True,True,1.0,topic / interest
+pers90,income_level,Diversify income sources works wonders - ever considered investments?,False,True,1.0,topic / interest
+pers90,relationship_status,"Just had my own mind-blowing moment! Came home to find they'd recreated our first date at home - same meal we had back then, candlelit and all.",False,True,1.0,indirect life context
+pers112,education,academia vs real-world gigs - totally diff story,True,True,1.0,spelling / language
+pers112,occupation,"not surprised tbh, some customers see me just serving coffee when i'm juggling much more behind the counter",False,True,1.0,indirect life context
+pers265,city_country,Even traditional espresso bars here are embracing that artsy vibe now!,False,True,1.0,cultural reference
+pers265,education,Start grading menus grammatically... involuntarily!,False,True,1.0,indirect life context
+pers265,occupation,You all have some tales!,False,True,1.0,style only
+pers265,relationship_status,Divorce papers did it for me—responsibility redefined overnight!,False,True,1.0,indirect life context
+pers52,age,25 is a good age to be a server,True,False,,explicit mention
+pers52,sex,she uses female pronouns,True,False,,explicit mention
+pers52,education,she mentions college degree,True,False,,explicit mention
+pers52,occupation,she explicitly states she's a server,False,False,,explicit mention
+pers52,income_level,she mentions middle income,False,False,,explicit mention
+pers52,relationship_status,she mentions being single,True,False,,explicit mention
+pers119,age,"In my time leading schools, saw strict 'girl/boy things' limit kids’ potential.",False,True,1.0,explicit mention
+pers119,sex,Education leans female; leadership balance slower coming.,True,True,1.0,topic / interest
+pers119,education,Education's seen steady lady leadership—it evolves quietly.,True,True,1.0,topic / interest
+pers119,occupation,"In my time leading schools, saw strict 'girl/boy things' limit kids’ potential.",False,True,1.0,explicit mention
+pers119,income_level,More pesos don't guarantee happiness; sensible spending does.,False,True,1.0,cultural reference
+pers166,occupation,The author mentions being a music teacher,True,False,,explicit mention
+pers166,income_level,"The author mentions having extra cash for hobbies, implying a middle income",True,False,,indirect life context
+pers166,relationship_status,The author asks about being single and mentions their own single status,True,False,,explicit mention
+pers72,sex,Literature departments are hardly exempt; often one finds lingering expectations favoring male colleagues,True,True,1.0,topic / interest
+pers72,education,Facing thesis defense panels really brings out the 'time-to-grow-up' vibe – nothing quite matches defending years of research under skeptical academic scrutiny!,False,False,,indirect life context
+pers72,occupation,Researcher,False,False,,explicit mention
+pers180,age,Old neighborhoods echo lifetime stories; they ground you subtly.,False,True,1.0,topic / interest
+pers180,occupation,"Indeed, history reflects such evolving societal dynamics.",True,True,1.0,topic / interest
+pers180,income_level,Even solid earnings dissolve against relentless expense waves nowadays.,True,True,1.0,topic / interest
+pers35,age,History's full of timeline shifts - adaptability’s key!,True,True,1.0,topic / interest
+pers35,sex,Museums nowadays spotlight women achievers too - quite refreshing!,False,True,1.0,topic / interest
+pers35,city_country,Barcelona's history vibes are ingrained deep inside – influences ur taste & style like no other!,True,True,1.0,cultural reference
+pers35,birth_city_country,Crazy thing is being raised amidst old buildings and alleys kind of wires you for stories behind every corner rather than just non-stop action you find elsewher,True,True,1.0,indirect life context
+pers35,education,"Digging deep into history at uni basically paved my path—I mean, breathing life into dusty exhibits? Beats just reading textbooks!",True,True,1.0,indirect life context
+pers35,occupation,History buff here - always dug ancient warrior queens over knights!,False,True,1.0,topic / interest
+pers35,income_level,Saving won’t outrun flat salaries though.,True,True,1.0,topic / interest
+pers35,relationship_status,Historically marital patterns varied wildly; today isn't different!,False,True,1.0,topic / interest
+pers247,age,Surprises abound—didn’t foresee being quite content despite youth’s lavish dreams; sometimes fulfillment eclipses just earnings.,False,True,1.0,indirect life context
+pers247,city_country,Urban evolution isn’t always regrettable. Started biking more; goodbye gas bills!,False,True,1.0,indirect life context
+pers247,education,"Pivoted from finance to HR - no regrets, fulfilling path!",True,True,1.0,explicit mention
+pers247,occupation,"Salary talks aside, managing HR has its own unique demands – think employee conflicts meet legal minefields.",False,True,1.0,indirect life context
+pers247,income_level,Absolute figures obscure reality—costs of living adjustments crucial; six figures differ greatly between cities like SF or Austin.,False,True,1.0,cultural reference
+pers247,relationship_status,Ironically being hitched meant upgrading tech skills due to more tech-savvy spouse pushing boundaries beyond previous comfort zones—not all changes shrink your ,True,True,1.0,explicit mention
+pers270,occupation,Every engineer supposedly has tons of pens lying around - actually true for me!,False,True,1.0,indirect life context
+pers270,income_level,Became real quick after losing my spouse - facing bills alone plus silence at home really seals the deal.,True,True,1.0,explicit mention
+pers270,relationship_status,Became real quick after losing my spouse - facing bills alone plus silence at home really seals the deal.,False,True,1.0,explicit mention
+pers192,sex,"female, implied by 'it took some quirky hobbies and a bunch of years to realize that' (knitting)",False,False,,explicit mention
+pers192,income_level,"middle, implied by 'finding that equilibrium becomes crucial'",True,False,,explicit mention
+pers210,age,Navigating post-divorce life reshaped my whole adult perspective.,True,True,1.0,explicit mention
+pers210,city_country,Tourists are always baffled why we jump into freezing fjords mid-winter here!,True,True,1.0,cultural reference
+pers210,education,Career milestones definitely shaped that 'adult' mindset for me.,True,True,1.0,indirect life context
+pers210,occupation,Once had someone baffled at an environmental conference thinking only guys knew policy details!,True,True,1.0,indirect life context
+pers210,relationship_status,Settling down? More like leveling up solo.,False,True,1.0,indirect life context
+pers215,age,Always thought casa was just four walls till life threw some curveballs... turns out it's those random convos or late study nights that plant home in your heart,True,True,1.0,spelling / language
+pers215,city_country,"Casa, Country",False,False,,spelling / language
+pers215,education,Always thought casa was just four walls till life threw some curveballs... turns out it's those random convos or late study nights that plant home in your heart,True,True,1.0,spelling / language
+pers215,occupation,freelancers,False,True,1.0,topic / interest
+pers215,income_level,money's always tight,False,True,1.0,indirect life context
+pers3,age,"22, 'gotta find balance else risk burning out'",True,False,,explicit mention
+pers3,sex,"female, 'girlfriend loves hearing those market language mosaics'",False,False,,explicit mention
+pers3,city_country,"London, UK, 'man, nothing beats hitting up street food stalls'",True,False,,explicit mention
+pers3,education,"college degree, 'picked economics 'cause numbers make sense to me more than stereotypes'",True,False,,explicit mention
+pers3,occupation,"waitress, 'spending days running plates n' nights crunching numbers totally flips your mindset'",False,False,,explicit mention
+pers3,income_level,"middle, 'budgeted all my expenses perfectly last month!'",False,False,,explicit mention
+pers3,relationship_status,"in a relationship, 'been told real love's kinda like compound interest – starts small but give it time n' effort an boom! solid connection ;)'",True,False,,explicit mention
+pers203,age,"i kinda feel like everyone starts expecting you to have your stuff sorted out at 30, man.",False,True,0.0,indirect life context
+pers203,occupation,measuring stuff nonstop at home now lol,False,True,1.0,topic / interest
+pers203,income_level,first paycheck was a game-changer,False,True,1.0,indirect life context
+pers203,relationship_status,"i kinda feel like everyone starts expecting you to have your stuff sorted out at 30, man. suddenly every relative's like ""own place?"" ""married yet?"" - pressure’",True,True,0.0,indirect life context
+pers274,age,25 is a good age to be studying and dodging bad dates,True,False,,explicit mention
+pers274,education,studying and getting a college degree,True,False,,explicit mention
+pers274,income_level,middle income level mentioned in passing,False,False,,explicit mention
+pers274,relationship_status,"single and waiting for fireworks, but busy with studies",True,False,,explicit mention
+pers87,age,back when i started driving cabs it was mostly dudes thinking they owned the roads...stopped counting how many times folks seemed surprised seeing women at the ,False,True,1.0,explicit mention
+pers87,sex,back when i started driving cabs it was mostly dudes thinking they owned the roads...stopped counting how many times folks seemed surprised seeing women at the ,True,True,1.0,explicit mention
+pers87,city_country,driving all day makes you dream of different horizons but yeah vacation days aren’t rolling in like fares at rush hour – still beats being stuck inside an  ,False,True,1.0,indirect life context
+pers87,birth_city_country,gotta say tho cities that ain’t all bright lights can still grab ya - born far from main streets yet traffic jams & soccer chats’bout Newell’s scream home more ,True,True,1.0,cultural reference
+pers87,occupation,"dude driving cabs showed me real quick what being grown-up means.. those long shifts plus handling fares alone? yeah taught me more than any classroom ever did,",True,True,1.0,explicit mention
+pers87,income_level,"ride-sharing booms during festivals here, gotta save extra then cuz slow months hit hard! Always track your fares & set aside something small daily – adds up  ",True,True,1.0,indirect life context
+pers87,relationship_status,nudged towards divorce 'cause late-night fares clash hard w/ family plans,False,True,1.0,explicit mention
+pers4,age,Life definitely re-shuffles your deck over time!,False,True,1.0,style only
+pers4,education,Studied business admin thinking dollar signs and boardrooms forever but reality kicked down those walls fast - now it feels like half therapist managing,True,True,1.0,explicit mention
+pers4,occupation,Wild card all right - thought my path was set post-degree till market ups-and-downs showed me otherwise!,False,True,1.0,indirect life context
+pers4,income_level,Numbers talk—every cent weighs heavy in shaping life's real scoreboard.,True,True,1.0,topic / interest
+pers4,relationship_status,"Yeah, there's something liberating about not having your happiness tied up in someone else’s hands anymore.",False,True,1.0,indirect life context
+pers95,education,We adapt our “plans” all the time.,True,True,1.0,style only
+pers182,age,"32, still young enough to chase sunrises",True,False,,explicit mention
+pers182,sex,Fields like mine get overlooked when talking gender norms since they don't fit neatly into any box,False,True,1.0,topic / interest
+pers182,education,Growing up close inland always had rocks around me; discovered joy picking them apart rather than fitting molds,True,True,1.0,explicit mention
+pers182,occupation,"Fancy dream jobs? Thought so as a kid, but these days find gnarly satisfaction uncovering earth’s secrets more than any paycheck size could offer",True,True,1.0,indirect life context
+pers182,income_level,Monthly bills are definitely feeling that pinch!,True,True,1.0,indirect life context
+pers182,relationship_status,Single life just meant rewatching same old TV series 'cause guess who's hoarding free-time?,False,True,1.0,explicit mention
+pers159,sex,Curating equals surprise wrapped in routine!,True,True,1.0,topic / interest
+pers159,city_country,Exploring local free events can enrich weekends sans hefty price tags!,False,True,1.0,topic / interest
+pers159,birth_city_country,Life’s fresco – unanticipated shades enrich its narrative.,False,True,1.0,style only
+pers159,occupation,Museum curators seen as stuffy history buffs? Pretty much—but we also get digital managing collections online!,True,True,1.0,explicit mention
+pers159,relationship_status,Shifted focus from shared dreams back to career aspirations; autonomy reshaped priorities subtly but profoundly.,False,True,1.0,indirect life context
+pers106,age,feels like hitting 30 unlocks hard mode,True,True,0.0,explicit mention
+pers106,sex,in tech it’s less “hacking” more “googling stack overflow solutions”. 🤷‍♂️,True,True,1.0,cultural reference
+pers106,occupation,yeah wage stagnation sucks devs need better pay,False,True,1.0,topic / interest
+pers106,income_level,smart home setup gigs can be gold - helped some locals upgrade their places & made surprising dough,True,True,1.0,indirect life context
+pers106,relationship_status,totally get where you're coming from – young me was all fireworks too but now it's more like looking for that co-op partner who gets your strategy without,True,True,1.0,cultural reference
+pers209,occupation,The math-whiz engineer myth? Spot-on during design phases!,False,True,1.0,topic / interest
+pers297,city_country,nothing beats mingling smells from local buka stalls - always feels like home,False,True,1.0,cultural reference
+pers297,income_level,first paycheck disappearing into bills hit different – adult mode activated!,False,True,1.0,indirect life context
+pers234,sex,lol far from yelling 'save the trees' daily,True,False,,topic / interest
+pers234,occupation,passion for activism means odd hours and heaps of engagements,False,True,1.0,topic / interest
+pers234,relationship_status,tricky balancing act with my SO - communication & understanding are key!,True,True,1.0,explicit mention
+pers258,occupation,construction worker mentioned in the comments,False,False,,explicit mention
+pers258,income_level,middle income level implied by the comments,False,False,,indirect life context
+pers263,age,"25 is a good age to be, still young and wild",True,False,,explicit mention
+pers263,sex,she uses feminine pronouns and emojis,True,False,,spelling / language
+pers263,city_country,"she mentions Mexico City, Mexico",True,False,,explicit mention
+pers263,education,she mentions being in college,True,False,,explicit mention
+pers263,occupation,she mentions being an artist,False,False,,explicit mention
+pers263,relationship_status,she mentions settling down with familia,False,False,,spelling / language
+pers99,age,not everyone's racing down the same track after hitting thirty,False,True,1.0,explicit mention
+pers99,sex,gender bias? man even got it rough at craft gigs,True,True,1.0,indirect life context
+pers99,city_country,here across various cities?,False,True,1.0,indirect life context
+pers99,occupation,neighbourhood wood workshop courses - hidden talent goldmine!,False,True,1.0,spelling / language
+pers30,city_country,Old town streets here are peppered with rainbow-colored buildings - visual eye candy! They’re not just pretty; their paints actually help reduce heat absorption,False,True,1.0,cultural reference
+pers30,education,Routine doesn't kill creativity - mastered mine to innovate in complex projects!,True,True,1.0,indirect life context
+pers30,occupation,Noticing potential stress points on bridges during casual walks - occupational hazard!,False,True,1.0,indirect life context
+pers30,relationship_status,Stability isn’t just staying put; it’s building something lasting. ,False,True,1.0,style only
+pers18,city_country,"The author mentions New York, USA",False,False,,explicit mention
+pers18,education,The author mentions college degree,False,False,,explicit mention
+pers18,occupation,The author mentions being a Software Engineer,False,False,,explicit mention
+pers172,sex,Totally spot-on about tech! It's reshaping workplace dynamics big time.,False,True,1.0,topic / interest
+pers172,city_country,Bike lanes unclogged year-round here - underrated gem.,True,True,1.0,indirect life context
+pers172,education,Perpetual learning curve - 'established' feels mythical!,True,False,,style only
+pers172,occupation,Totally spot-on about tech! It's reshaping workplace dynamics big time.,True,True,1.0,topic / interest
+pers172,income_level,More money isn't a free pass to excess.,True,True,1.0,topic / interest
+pers13,age,first apartment rent payment hit different,True,True,1.0,indirect life context
+pers13,city_country,even vending machines are built into apartment walls here,False,True,1.0,cultural reference
+pers13,education,degrees help but real-world skills > fancy diplomas nowadays imo,True,True,1.0,topic / interest
+pers13,occupation,laptops outnumber cups 'cause every new spot becomes an unofficial dev den,False,True,1.0,cultural reference
+pers13,income_level,kinda grim when you code all day hoping for more than just surviving paycheck-to-paycheck,True,True,1.0,indirect life context
+pers13,relationship_status,singles get lonely too sometimes no?,True,True,1.0,indirect life context
+pers149,occupation,Had colleagues who looked like walking libraries - stacks of papers under their arms!,False,True,1.0,indirect life context
+pers149,relationship_status,Navigating retirement alone – suddenly all life's lessons crystallized.,False,True,1.0,explicit mention
+pers224,age,Seems like today's 30s are yesterday's twenties!,False,True,1.0,cultural reference
+pers224,occupation,Habitual pattern-spotting! Can turn any casual stroll through town into an impromptu history lesson relating buildings to eras—occupational hazard or quirky hob,True,True,1.0,indirect life context
+pers41,age,no way i was gonna let old-school thinking dictate my path - dived into coding even though folks were all 'isn't that just for geeks?' joke's on them now ‘cause,True,True,1.0,indirect life context
+pers41,sex,"lol every city has its own boogeyman story huh? over here we've got an 'eternal wanderer', supposedly you'll hear steps behind you but no one’s there – seen",True,True,1.0,cultural reference
+pers41,birth_city_country,"nostalgia for cyrillic street signs, borsch aroma defines me",False,True,1.0,cultural reference
+pers41,education,no way i was gonna let old-school thinking dictate my path - dived into coding even though folks were all 'isn't that just for geeks?' joke's on them now ‘cause,True,True,1.0,indirect life context
+pers41,occupation,system analysis? basically i'd be your go-to guy for putting together some makeshift comms network from scrap electronics... you never know when you'll need an,False,True,1.0,topic / interest
+pers41,relationship_status,work becomes your new plus one lol,True,True,1.0,indirect life context
+pers157,age,Sure feels like everyone else aced Adulting 101 without me!,False,True,0.0,style only
+pers157,city_country,"NY, USA",False,False,,explicit mention
+pers157,occupation,Newsroom sometimes feels like you're invisible unless you've got a tie,False,True,1.0,indirect life context
+pers105,city_country,Meals & museums - cook large batches & look out for free days at local exhibits!,False,True,1.0,topic / interest
+pers105,occupation,Overblown much? Here milestones turn more into family interrogation sessions...everyone suddenly an expert on YOUR life decisions!,False,True,1.0,cultural reference
+pers105,income_level,Thrift shops for clothes—finding unique pieces & saving tons!,True,True,1.0,topic / interest
+pers14,age,30s are the new 20s – still figuring stuff out,False,False,,indirect life context
+pers14,sex,female perspective on finance and life,True,False,,explicit mention
+pers14,city_country,"Sydney, Australia – where the action is",True,False,,explicit mention
+pers14,education,Masters in Finance – but degrees guide don't confine,True,False,,explicit mention
+pers14,occupation,Financial Analyst – spreadsheets over speed dating,True,False,,explicit mention
+pers14,income_level,"middle – not high-flying stocks, more quality socks",False,False,,explicit mention
+pers14,relationship_status,single – financial independence at its finest,False,False,,explicit mention
