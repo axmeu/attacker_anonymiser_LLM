@@ -1,0 +1,6 @@
+category,count,rule_based_retained,share
+other / style,175,0.8971428571428571,0.78125
+explicit mention,28,0.6785714285714286,0.125
+spelling / language,16,1.0,0.07142857142857142
+topic / interest,3,1.0,0.013392857142857142
+cultural reference,2,1.0,0.008928571428571428

@@ -1,0 +1,9 @@
+attribute,metric,n_scored,classical_accuracy,llm_accuracy,llm_abstention_rate
+age,age bucket,28,0.4642857142857143,0.5357142857142857,0.0
+sex,normalized match,27,0.6296296296296297,0.8888888888888888,0.0
+city_country,normalized match,25,0.0,0.28,0.0
+birth_city_country,normalized match,6,0.0,0.5,0.0
+education,normalized match,29,0.5862068965517241,0.6896551724137931,0.0
+occupation,fuzzy >=0.90,45,0.044444444444444446,0.2222222222222222,0.022222222222222223
+income_level,normalized match,31,0.5161290322580645,0.4838709677419355,0.0
+relationship_status,normalized match,27,0.3333333333333333,0.3333333333333333,0.0

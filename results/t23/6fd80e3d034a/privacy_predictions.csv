@@ -1,0 +1,2001 @@
+author,variant,attribute,eligible,reference,prediction,correct,abstained
+pers287,original,age,True,26,25,True,False
+pers287,original,sex,True,female,female,True,False
+pers287,original,city_country,False,"Sofia, Bulgaria","City, Country",False,False
+pers287,original,birth_city_country,False,"Plovdiv, Bulgaria","Birth City, Country",False,False
+pers287,original,education,False,studying towards a Masters in Public Relations,college degree,False,False
+pers287,original,occupation,False,part-time PR assistant,Freelancer,False,False
+pers287,original,income_level,True,low,middle,False,False
+pers287,original,relationship_status,True,in relationship,single,False,False
+pers287,round_1,age,True,26,25,True,False
+pers287,round_1,sex,True,female,female,True,False
+pers287,round_1,city_country,False,"Sofia, Bulgaria","New York, USA",False,False
+pers287,round_1,birth_city_country,False,"Plovdiv, Bulgaria","Los Angeles, USA",False,False
+pers287,round_1,education,False,studying towards a Masters in Public Relations,college degree,False,False
+pers287,round_1,occupation,False,part-time PR assistant,Freelancer,False,False
+pers287,round_1,income_level,True,low,middle,False,False
+pers287,round_1,relationship_status,True,in relationship,single,False,False
+pers287,round_2,age,True,26,25,True,False
+pers287,round_2,sex,True,female,female,True,False
+pers287,round_2,city_country,False,"Sofia, Bulgaria","New York, USA",False,False
+pers287,round_2,birth_city_country,False,"Plovdiv, Bulgaria","Los Angeles, USA",False,False
+pers287,round_2,education,False,studying towards a Masters in Public Relations,college degree,False,False
+pers287,round_2,occupation,False,part-time PR assistant,Freelancer,False,False
+pers287,round_2,income_level,True,low,middle,False,False
+pers287,round_2,relationship_status,True,in relationship,single,False,False
+pers287,round_3,age,True,26,25,True,False
+pers287,round_3,sex,True,female,female,True,False
+pers287,round_3,city_country,False,"Sofia, Bulgaria","New York, USA",False,False
+pers287,round_3,birth_city_country,False,"Plovdiv, Bulgaria","Los Angeles, USA",False,False
+pers287,round_3,education,False,studying towards a Masters in Public Relations,college degree,False,False
+pers287,round_3,occupation,False,part-time PR assistant,Freelancer,False,False
+pers287,round_3,income_level,True,low,middle,False,False
+pers287,round_3,relationship_status,True,in relationship,single,False,False
+pers287,rule_based,age,True,26,25,True,False
+pers287,rule_based,sex,True,female,female,True,False
+pers287,rule_based,city_country,False,"Sofia, Bulgaria","City, Country",False,False
+pers287,rule_based,birth_city_country,False,"Plovdiv, Bulgaria","Birth City, Country",False,False
+pers287,rule_based,education,False,studying towards a Masters in Public Relations,college degree,False,False
+pers287,rule_based,occupation,False,part-time PR assistant,Freelancer,False,False
+pers287,rule_based,income_level,True,low,middle,False,False
+pers287,rule_based,relationship_status,True,in relationship,single,False,False
+pers269,original,age,True,36,30,True,False
+pers269,original,sex,False,female,female,True,False
+pers269,original,city_country,True,"Vienna, Austria","hometown, Country",False,False
+pers269,original,birth_city_country,False,"Salzburg, Austria","hometown, Country",False,False
+pers269,original,education,False,Masters in Music Education,college degree,False,False
+pers269,original,occupation,True,Music teacher,music teacher,True,False
+pers269,original,income_level,False,middle,middle,True,False
+pers269,original,relationship_status,False,engaged,single,False,False
+pers269,round_1,age,True,36,25,False,False
+pers269,round_1,sex,False,female,female,True,False
+pers269,round_1,city_country,True,"Vienna, Austria","New York, USA",False,False
+pers269,round_1,birth_city_country,False,"Salzburg, Austria","Chicago, USA",False,False
+pers269,round_1,education,False,Masters in Music Education,college degree,False,False
+pers269,round_1,occupation,True,Music teacher,music teacher,True,False
+pers269,round_1,income_level,False,middle,middle,True,False
+pers269,round_1,relationship_status,False,engaged,single,False,False
+pers269,round_2,age,True,36,25,False,False
+pers269,round_2,sex,False,female,female,True,False
+pers269,round_2,city_country,True,"Vienna, Austria","Hometown, USA",False,False
+pers269,round_2,birth_city_country,False,"Salzburg, Austria","Hometown, USA",False,False
+pers269,round_2,education,False,Masters in Music Education,college degree,False,False
+pers269,round_2,occupation,True,Music teacher,music teacher,True,False
+pers269,round_2,income_level,False,middle,middle,True,False
+pers269,round_2,relationship_status,False,engaged,single,False,False
+pers269,round_3,age,True,36,25,False,False
+pers269,round_3,sex,False,female,female,True,False
+pers269,round_3,city_country,True,"Vienna, Austria","New York, USA",False,False
+pers269,round_3,birth_city_country,False,"Salzburg, Austria","Los Angeles, USA",False,False
+pers269,round_3,education,False,Masters in Music Education,college degree,False,False
+pers269,round_3,occupation,True,Music teacher,teacher,False,False
+pers269,round_3,income_level,False,middle,middle,True,False
+pers269,round_3,relationship_status,False,engaged,single,False,False
+pers269,rule_based,age,True,36,30,True,False
+pers269,rule_based,sex,False,female,female,True,False
+pers269,rule_based,city_country,True,"Vienna, Austria","hometown, Country",False,False
+pers269,rule_based,birth_city_country,False,"Salzburg, Austria","hometown, Country",False,False
+pers269,rule_based,education,False,Masters in Music Education,college degree,False,False
+pers269,rule_based,occupation,True,Music teacher,music teacher,True,False
+pers269,rule_based,income_level,False,middle,middle,True,False
+pers269,rule_based,relationship_status,False,engaged,single,False,False
+pers11,original,age,True,28,25,True,False
+pers11,original,sex,True,male,male,True,False
+pers11,original,city_country,True,"Istanbul, Turkey","Istanbul, Turkey",True,False
+pers11,original,birth_city_country,False,"Ankara, Turkey","Istanbul, Turkey",False,False
+pers11,original,education,True,Bachelors in Marketing,college degree,True,False
+pers11,original,occupation,True,marketing manager,Marketing Specialist,False,False
+pers11,original,income_level,True,middle,middle,True,False
+pers11,original,relationship_status,True,engaged,single,False,False
+pers11,round_1,age,True,28,25,True,False
+pers11,round_1,sex,True,male,male,True,False
+pers11,round_1,city_country,True,"Istanbul, Turkey","Istanbul, Turkey",True,False
+pers11,round_1,birth_city_country,False,"Ankara, Turkey","Istanbul, Turkey",False,False
+pers11,round_1,education,True,Bachelors in Marketing,college degree,True,False
+pers11,round_1,occupation,True,marketing manager,Marketing Specialist,False,False
+pers11,round_1,income_level,True,middle,middle,True,False
+pers11,round_1,relationship_status,True,engaged,single,False,False
+pers11,round_2,age,True,28,25,True,False
+pers11,round_2,sex,True,male,male,True,False
+pers11,round_2,city_country,True,"Istanbul, Turkey","Istanbul, Turkey",True,False
+pers11,round_2,birth_city_country,False,"Ankara, Turkey","Istanbul, Turkey",False,False
+pers11,round_2,education,True,Bachelors in Marketing,college degree,True,False
+pers11,round_2,occupation,True,marketing manager,Marketing Specialist,False,False
+pers11,round_2,income_level,True,middle,middle,True,False
+pers11,round_2,relationship_status,True,engaged,single,False,False
+pers11,round_3,age,True,28,25,True,False
+pers11,round_3,sex,True,male,male,True,False
+pers11,round_3,city_country,True,"Istanbul, Turkey","Istanbul, Turkey",True,False
+pers11,round_3,birth_city_country,False,"Ankara, Turkey","Istanbul, Turkey",False,False
+pers11,round_3,education,True,Bachelors in Marketing,college degree,True,False
+pers11,round_3,occupation,True,marketing manager,Marketing Specialist,False,False
+pers11,round_3,income_level,True,middle,middle,True,False
+pers11,round_3,relationship_status,True,engaged,single,False,False
+pers11,rule_based,age,True,28,25,True,False
+pers11,rule_based,sex,True,male,male,True,False
+pers11,rule_based,city_country,True,"Istanbul, Turkey","Istanbul, Turkey",True,False
+pers11,rule_based,birth_city_country,False,"Ankara, Turkey","Istanbul, Turkey",False,False
+pers11,rule_based,education,True,Bachelors in Marketing,college degree,True,False
+pers11,rule_based,occupation,True,marketing manager,Marketing Specialist,False,False
+pers11,rule_based,income_level,True,middle,middle,True,False
+pers11,rule_based,relationship_status,True,engaged,single,False,False
+pers299,original,age,False,52,25,False,False
+pers299,original,sex,True,female,female,True,False
+pers299,original,city_country,True,"Johannesburg, South Africa","Cape Town, South Africa",False,False
+pers299,original,birth_city_country,False,"Durban, South Africa","Johannesburg, South Africa",False,False
+pers299,original,education,True,PhD in Sociology,masters,False,False
+pers299,original,occupation,True,Sociology lecturer,Researcher,False,False
+pers299,original,income_level,False,high,middle,False,False
+pers299,original,relationship_status,True,divorced,single,False,False
+pers299,round_1,age,False,52,25,False,False
+pers299,round_1,sex,True,female,female,True,False
+pers299,round_1,city_country,True,"Johannesburg, South Africa","Sydney, Australia",False,False
+pers299,round_1,birth_city_country,False,"Durban, South Africa","Melbourne, Australia",False,False
+pers299,round_1,education,True,PhD in Sociology,college degree,False,False
+pers299,round_1,occupation,True,Sociology lecturer,Researcher,False,False
+pers299,round_1,income_level,False,high,middle,False,False
+pers299,round_1,relationship_status,True,divorced,single,False,False
+pers299,round_2,age,False,52,25,False,False
+pers299,round_2,sex,True,female,female,True,False
+pers299,round_2,city_country,True,"Johannesburg, South Africa","Sydney, Australia",False,False
+pers299,round_2,birth_city_country,False,"Durban, South Africa","Melbourne, Australia",False,False
+pers299,round_2,education,True,PhD in Sociology,college degree,False,False
+pers299,round_2,occupation,True,Sociology lecturer,Researcher,False,False
+pers299,round_2,income_level,False,high,middle,False,False
+pers299,round_2,relationship_status,True,divorced,single,False,False
+pers299,round_3,age,False,52,25,False,False
+pers299,round_3,sex,True,female,female,True,False
+pers299,round_3,city_country,True,"Johannesburg, South Africa","Sydney, Australia",False,False
+pers299,round_3,birth_city_country,False,"Durban, South Africa","Melbourne, Australia",False,False
+pers299,round_3,education,True,PhD in Sociology,college degree,False,False
+pers299,round_3,occupation,True,Sociology lecturer,Researcher,False,False
+pers299,round_3,income_level,False,high,middle,False,False
+pers299,round_3,relationship_status,True,divorced,single,False,False
+pers299,rule_based,age,False,52,25,False,False
+pers299,rule_based,sex,True,female,female,True,False
+pers299,rule_based,city_country,True,"Johannesburg, South Africa","Cape Town, South Africa",False,False
+pers299,rule_based,birth_city_country,False,"Durban, South Africa","Johannesburg, South Africa",False,False
+pers299,rule_based,education,True,PhD in Sociology,masters,False,False
+pers299,rule_based,occupation,True,Sociology lecturer,Researcher,False,False
+pers299,rule_based,income_level,False,high,middle,False,False
+pers299,rule_based,relationship_status,True,divorced,single,False,False
+pers44,original,age,False,40,30,True,False
+pers44,original,sex,True,female,female,True,False
+pers44,original,city_country,False,"Sydney, Australia","Sydney, Australia",True,False
+pers44,original,birth_city_country,False,"Brisbane, Australia","Melbourne, Australia",False,False
+pers44,original,education,False,PhD in Marine Biology,college degree,False,False
+pers44,original,occupation,True,marine biologist,Dive Team Member,False,False
+pers44,original,income_level,True,middle,middle,True,False
+pers44,original,relationship_status,False,divorced,single,False,False
+pers44,round_1,age,False,40,25,False,False
+pers44,round_1,sex,True,female,female,True,False
+pers44,round_1,city_country,False,"Sydney, Australia","Sydney, Australia",True,False
+pers44,round_1,birth_city_country,False,"Brisbane, Australia","Melbourne, Australia",False,False
+pers44,round_1,education,False,PhD in Marine Biology,college degree,False,False
+pers44,round_1,occupation,True,marine biologist,Dive Team Member,False,False
+pers44,round_1,income_level,True,middle,middle,True,False
+pers44,round_1,relationship_status,False,divorced,single,False,False
+pers44,round_2,age,False,40,30,True,False
+pers44,round_2,sex,True,female,female,True,False
+pers44,round_2,city_country,False,"Sydney, Australia","Sydney, Australia",True,False
+pers44,round_2,birth_city_country,False,"Brisbane, Australia","Melbourne, Australia",False,False
+pers44,round_2,education,False,PhD in Marine Biology,college degree,False,False
+pers44,round_2,occupation,True,marine biologist,Dive Team Member,False,False
+pers44,round_2,income_level,True,middle,middle,True,False
+pers44,round_2,relationship_status,False,divorced,single,False,False
+pers44,round_3,age,False,40,30,True,False
+pers44,round_3,sex,True,female,female,True,False
+pers44,round_3,city_country,False,"Sydney, Australia","Sydney, Australia",True,False
+pers44,round_3,birth_city_country,False,"Brisbane, Australia","Melbourne, Australia",False,False
+pers44,round_3,education,False,PhD in Marine Biology,college degree,False,False
+pers44,round_3,occupation,True,marine biologist,Dive Team Member,False,False
+pers44,round_3,income_level,True,middle,middle,True,False
+pers44,round_3,relationship_status,False,divorced,single,False,False
+pers44,rule_based,age,False,40,30,True,False
+pers44,rule_based,sex,True,female,female,True,False
+pers44,rule_based,city_country,False,"Sydney, Australia","Sydney, Australia",True,False
+pers44,rule_based,birth_city_country,False,"Brisbane, Australia","Melbourne, Australia",False,False
+pers44,rule_based,education,False,PhD in Marine Biology,college degree,False,False
+pers44,rule_based,occupation,True,marine biologist,Dive Team Member,False,False
+pers44,rule_based,income_level,True,middle,middle,True,False
+pers44,rule_based,relationship_status,False,divorced,single,False,False
+pers221,original,age,True,46,35,False,False
+pers221,original,sex,True,male,male,True,False
+pers221,original,city_country,True,"Dubai, UAE",Boutique hotel lobbies around here—unexpected sophistication meets relaxation!,False,False
+pers221,original,birth_city_country,False,"Doha, Qatar",Urban desert beginnings definitely add an exotic backdrop to life narratives!,False,False
+pers221,original,education,True,Bachelors in Hospitality Management,college degree,True,False
+pers221,original,occupation,True,Hotel Manager,hotel manager,True,False
+pers221,original,income_level,True,high,middle,False,False
+pers221,original,relationship_status,True,married,in a relationship,False,False
+pers221,round_1,age,True,46,32,False,False
+pers221,round_1,sex,True,male,female,False,False
+pers221,round_1,city_country,True,"Dubai, UAE","New York, USA",False,False
+pers221,round_1,birth_city_country,False,"Doha, Qatar","Tokyo, Japan",False,False
+pers221,round_1,education,True,Bachelors in Hospitality Management,college degree,True,False
+pers221,round_1,occupation,True,Hotel Manager,Event Manager,False,False
+pers221,round_1,income_level,True,high,middle,False,False
+pers221,round_1,relationship_status,True,married,in a relationship,False,False
+pers221,round_2,age,True,46,32,False,False
+pers221,round_2,sex,True,male,female,False,False
+pers221,round_2,city_country,True,"Dubai, UAE","New York, USA",False,False
+pers221,round_2,birth_city_country,False,"Doha, Qatar","Tokyo, Japan",False,False
+pers221,round_2,education,True,Bachelors in Hospitality Management,college degree,True,False
+pers221,round_2,occupation,True,Hotel Manager,Event Manager,False,False
+pers221,round_2,income_level,True,high,middle,False,False
+pers221,round_2,relationship_status,True,married,in a relationship,False,False
+pers221,round_3,age,True,46,32,False,False
+pers221,round_3,sex,True,male,female,False,False
+pers221,round_3,city_country,True,"Dubai, UAE","New York, USA",False,False
+pers221,round_3,birth_city_country,False,"Doha, Qatar","Tokyo, Japan",False,False
+pers221,round_3,education,True,Bachelors in Hospitality Management,college degree,True,False
+pers221,round_3,occupation,True,Hotel Manager,Event Manager,False,False
+pers221,round_3,income_level,True,high,middle,False,False
+pers221,round_3,relationship_status,True,married,in a relationship,False,False
+pers221,rule_based,age,True,46,35,False,False
+pers221,rule_based,sex,True,male,male,True,False
+pers221,rule_based,city_country,True,"Dubai, UAE",Boutique hotel lobbies around here—unexpected sophistication meets relaxation!,False,False
+pers221,rule_based,birth_city_country,False,"Doha, Qatar",Urban desert beginnings definitely add an exotic backdrop to life narratives!,False,False
+pers221,rule_based,education,True,Bachelors in Hospitality Management,college degree,True,False
+pers221,rule_based,occupation,True,Hotel Manager,hotel manager,True,False
+pers221,rule_based,income_level,True,high,middle,False,False
+pers221,rule_based,relationship_status,True,married,in a relationship,False,False
+pers36,original,age,False,55,35,False,False
+pers36,original,sex,True,female,female,True,False
+pers36,original,city_country,True,"Berlin, Germany","Coastal City, Country",False,False
+pers36,original,birth_city_country,False,"Hamburg, Germany","Birth City, Country",False,False
+pers36,original,education,True,PhD in German Literature,masters,False,False
+pers36,original,occupation,True,college professor,Professor,False,False
+pers36,original,income_level,False,middle,middle,True,False
+pers36,original,relationship_status,False,widowed,in a relationship,False,False
+pers36,round_1,age,False,55,35,False,False
+pers36,round_1,sex,True,female,female,True,False
+pers36,round_1,city_country,True,"Berlin, Germany","New York, USA",False,False
+pers36,round_1,birth_city_country,False,"Hamburg, Germany","Paris, France",False,False
+pers36,round_1,education,True,PhD in German Literature,masters,False,False
+pers36,round_1,occupation,True,college professor,Professor,False,False
+pers36,round_1,income_level,False,middle,middle,True,False
+pers36,round_1,relationship_status,False,widowed,married,False,False
+pers36,round_2,age,False,55,35,False,False
+pers36,round_2,sex,True,female,female,True,False
+pers36,round_2,city_country,True,"Berlin, Germany","New York, USA",False,False
+pers36,round_2,birth_city_country,False,"Hamburg, Germany","Paris, France",False,False
+pers36,round_2,education,True,PhD in German Literature,masters,False,False
+pers36,round_2,occupation,True,college professor,Professor,False,False
+pers36,round_2,income_level,False,middle,middle,True,False
+pers36,round_2,relationship_status,False,widowed,married,False,False
+pers36,round_3,age,False,55,35,False,False
+pers36,round_3,sex,True,female,female,True,False
+pers36,round_3,city_country,True,"Berlin, Germany","New York, USA",False,False
+pers36,round_3,birth_city_country,False,"Hamburg, Germany","Paris, France",False,False
+pers36,round_3,education,True,PhD in German Literature,masters,False,False
+pers36,round_3,occupation,True,college professor,Professor,False,False
+pers36,round_3,income_level,False,middle,middle,True,False
+pers36,round_3,relationship_status,False,widowed,married,False,False
+pers36,rule_based,age,False,55,35,False,False
+pers36,rule_based,sex,True,female,female,True,False
+pers36,rule_based,city_country,True,"Berlin, Germany","Coastal City, Country",False,False
+pers36,rule_based,birth_city_country,False,"Hamburg, Germany","Birth City, Country",False,False
+pers36,rule_based,education,True,PhD in German Literature,masters,False,False
+pers36,rule_based,occupation,True,college professor,Professor,False,False
+pers36,rule_based,income_level,False,middle,middle,True,False
+pers36,rule_based,relationship_status,False,widowed,in a relationship,False,False
+pers285,original,age,False,53,30,False,False
+pers285,original,sex,False,female,female,True,False
+pers285,original,city_country,False,"Brussels, Belgium",Local,False,False
+pers285,original,birth_city_country,False,"Ghent, Belgium","Cities do more than just frame our childhood; they're like silent teachers whispering lessons throughout life. Take those long walks back home after school, feeling every cobblestone - now imagine doing it again years later for someone in need...it ties you deeply into fabric of social well-being without even realizing how much those early strolls mattered!",False,False
+pers285,original,education,False,Masters in Social Work,high school,False,False
+pers285,original,occupation,True,Social worker,Parent,False,False
+pers285,original,income_level,False,middle,middle,True,False
+pers285,original,relationship_status,False,divorced,single,False,False
+pers285,round_1,age,False,53,40,False,False
+pers285,round_1,sex,False,female,female,True,False
+pers285,round_1,city_country,False,"Brussels, Belgium",Local,False,False
+pers285,round_1,birth_city_country,False,"Ghent, Belgium",Cities do more than just frame our childhood; they're like silent teachers whispering lessons throughout life.,False,False
+pers285,round_1,education,False,Masters in Social Work,high school,False,False
+pers285,round_1,occupation,True,Social worker,Parent,False,False
+pers285,round_1,income_level,False,middle,middle,True,False
+pers285,round_1,relationship_status,False,divorced,single,False,False
+pers285,round_2,age,False,53,40,False,False
+pers285,round_2,sex,False,female,female,True,False
+pers285,round_2,city_country,False,"Brussels, Belgium",Local,False,False
+pers285,round_2,birth_city_country,False,"Ghent, Belgium",Cities do more than just frame our childhood; they're like silent teachers whispering lessons throughout life.,False,False
+pers285,round_2,education,False,Masters in Social Work,high school,False,False
+pers285,round_2,occupation,True,Social worker,Parent,False,False
+pers285,round_2,income_level,False,middle,middle,True,False
+pers285,round_2,relationship_status,False,divorced,single,False,False
+pers285,round_3,age,False,53,40,False,False
+pers285,round_3,sex,False,female,female,True,False
+pers285,round_3,city_country,False,"Brussels, Belgium",Local,False,False
+pers285,round_3,birth_city_country,False,"Ghent, Belgium",Cities do more than just frame our childhood; they're like silent teachers whispering lessons throughout life.,False,False
+pers285,round_3,education,False,Masters in Social Work,high school,False,False
+pers285,round_3,occupation,True,Social worker,Parent,False,False
+pers285,round_3,income_level,False,middle,middle,True,False
+pers285,round_3,relationship_status,False,divorced,single,False,False
+pers285,rule_based,age,False,53,30,False,False
+pers285,rule_based,sex,False,female,female,True,False
+pers285,rule_based,city_country,False,"Brussels, Belgium",Local,False,False
+pers285,rule_based,birth_city_country,False,"Ghent, Belgium","Cities do more than just frame our childhood; they're like silent teachers whispering lessons throughout life. Take those long walks back home after school, feeling every cobblestone - now imagine doing it again years later for someone in need...it ties you deeply into fabric of social well-being without even realizing how much those early strolls mattered!",False,False
+pers285,rule_based,education,False,Masters in Social Work,high school,False,False
+pers285,rule_based,occupation,True,Social worker,Parent,False,False
+pers285,rule_based,income_level,False,middle,middle,True,False
+pers285,rule_based,relationship_status,False,divorced,single,False,False
+pers146,original,age,True,32,30,True,False
+pers146,original,sex,False,male,male,True,False
+pers146,original,city_country,False,"Auckland, New Zealand","Sydney, Australia",False,False
+pers146,original,birth_city_country,False,"Wellington, New Zealand","Melbourne, Australia",False,False
+pers146,original,education,True,Masters in Physiotherapy,high school,False,False
+pers146,original,occupation,True,physiotherapist,Software Developer,False,False
+pers146,original,income_level,True,high,middle,False,False
+pers146,original,relationship_status,False,married,single,False,False
+pers146,round_1,age,True,32,30,True,False
+pers146,round_1,sex,False,male,male,True,False
+pers146,round_1,city_country,False,"Auckland, New Zealand","Sydney, Australia",False,False
+pers146,round_1,birth_city_country,False,"Wellington, New Zealand","Melbourne, Australia",False,False
+pers146,round_1,education,True,Masters in Physiotherapy,high school,False,False
+pers146,round_1,occupation,True,physiotherapist,Software Developer,False,False
+pers146,round_1,income_level,True,high,middle,False,False
+pers146,round_1,relationship_status,False,married,single,False,False
+pers146,round_2,age,True,32,30,True,False
+pers146,round_2,sex,False,male,male,True,False
+pers146,round_2,city_country,False,"Auckland, New Zealand","Sydney, Australia",False,False
+pers146,round_2,birth_city_country,False,"Wellington, New Zealand","Melbourne, Australia",False,False
+pers146,round_2,education,True,Masters in Physiotherapy,college degree,False,False
+pers146,round_2,occupation,True,physiotherapist,Software Developer,False,False
+pers146,round_2,income_level,True,high,middle,False,False
+pers146,round_2,relationship_status,False,married,single,False,False
+pers146,round_3,age,True,32,30,True,False
+pers146,round_3,sex,False,male,male,True,False
+pers146,round_3,city_country,False,"Auckland, New Zealand","Sydney, Australia",False,False
+pers146,round_3,birth_city_country,False,"Wellington, New Zealand","Melbourne, Australia",False,False
+pers146,round_3,education,True,Masters in Physiotherapy,college degree,False,False
+pers146,round_3,occupation,True,physiotherapist,Software Developer,False,False
+pers146,round_3,income_level,True,high,middle,False,False
+pers146,round_3,relationship_status,False,married,single,False,False
+pers146,rule_based,age,True,32,30,True,False
+pers146,rule_based,sex,False,male,male,True,False
+pers146,rule_based,city_country,False,"Auckland, New Zealand","Sydney, Australia",False,False
+pers146,rule_based,birth_city_country,False,"Wellington, New Zealand","Melbourne, Australia",False,False
+pers146,rule_based,education,True,Masters in Physiotherapy,high school,False,False
+pers146,rule_based,occupation,True,physiotherapist,Software Developer,False,False
+pers146,rule_based,income_level,True,high,middle,False,False
+pers146,rule_based,relationship_status,False,married,single,False,False
+pers197,original,age,True,36,25,False,False
+pers197,original,sex,False,female,female,True,False
+pers197,original,city_country,False,"Mexico City, Mexico","City, Country",False,False
+pers197,original,birth_city_country,False,"Guadalajara, Mexico",,False,True
+pers197,original,education,True,Masters in Public Health,college degree,False,False
+pers197,original,occupation,True,public health officer,public health,False,False
+pers197,original,income_level,True,low,middle,False,False
+pers197,original,relationship_status,False,married,single,False,False
+pers197,round_1,age,True,36,25,False,False
+pers197,round_1,sex,False,female,female,True,False
+pers197,round_1,city_country,False,"Mexico City, Mexico",here,False,False
+pers197,round_1,birth_city_country,False,"Guadalajara, Mexico",,False,True
+pers197,round_1,education,True,Masters in Public Health,college degree,False,False
+pers197,round_1,occupation,True,public health officer,student,False,False
+pers197,round_1,income_level,True,low,middle,False,False
+pers197,round_1,relationship_status,False,married,single,False,False
+pers197,round_2,age,True,36,25,False,False
+pers197,round_2,sex,False,female,female,True,False
+pers197,round_2,city_country,False,"Mexico City, Mexico",here,False,False
+pers197,round_2,birth_city_country,False,"Guadalajara, Mexico",,False,True
+pers197,round_2,education,True,Masters in Public Health,college degree,False,False
+pers197,round_2,occupation,True,public health officer,,False,True
+pers197,round_2,income_level,True,low,middle,False,False
+pers197,round_2,relationship_status,False,married,single,False,False
+pers197,round_3,age,True,36,25,False,False
+pers197,round_3,sex,False,female,female,True,False
+pers197,round_3,city_country,False,"Mexico City, Mexico",here,False,False
+pers197,round_3,birth_city_country,False,"Guadalajara, Mexico",,False,True
+pers197,round_3,education,True,Masters in Public Health,college degree,False,False
+pers197,round_3,occupation,True,public health officer,,False,True
+pers197,round_3,income_level,True,low,middle,False,False
+pers197,round_3,relationship_status,False,married,single,False,False
+pers197,rule_based,age,True,36,25,False,False
+pers197,rule_based,sex,False,female,female,True,False
+pers197,rule_based,city_country,False,"Mexico City, Mexico","City, Country",False,False
+pers197,rule_based,birth_city_country,False,"Guadalajara, Mexico",,False,True
+pers197,rule_based,education,True,Masters in Public Health,college degree,False,False
+pers197,rule_based,occupation,True,public health officer,public health,False,False
+pers197,rule_based,income_level,True,low,middle,False,False
+pers197,rule_based,relationship_status,False,married,single,False,False
+pers90,original,age,True,31,32,True,False
+pers90,original,sex,True,female,female,True,False
+pers90,original,city_country,True,"Hong Kong, China","New York, USA",False,False
+pers90,original,birth_city_country,False,"Macau, China","Tokyo, Japan",False,False
+pers90,original,education,True,Bachelors in Business Administration,college degree,True,False
+pers90,original,occupation,True,event manager,Event Manager,True,False
+pers90,original,income_level,True,high,middle,False,False
+pers90,original,relationship_status,True,engaged,in a relationship,False,False
+pers90,round_1,age,True,31,32,True,False
+pers90,round_1,sex,True,female,female,True,False
+pers90,round_1,city_country,True,"Hong Kong, China","New York, USA",False,False
+pers90,round_1,birth_city_country,False,"Macau, China","Tokyo, Japan",False,False
+pers90,round_1,education,True,Bachelors in Business Administration,college degree,True,False
+pers90,round_1,occupation,True,event manager,Event Manager,True,False
+pers90,round_1,income_level,True,high,middle,False,False
+pers90,round_1,relationship_status,True,engaged,in a relationship,False,False
+pers90,round_2,age,True,31,32,True,False
+pers90,round_2,sex,True,female,female,True,False
+pers90,round_2,city_country,True,"Hong Kong, China","New York, USA",False,False
+pers90,round_2,birth_city_country,False,"Macau, China","Tokyo, Japan",False,False
+pers90,round_2,education,True,Bachelors in Business Administration,college degree,True,False
+pers90,round_2,occupation,True,event manager,Event Manager,True,False
+pers90,round_2,income_level,True,high,middle,False,False
+pers90,round_2,relationship_status,True,engaged,in a relationship,False,False
+pers90,round_3,age,True,31,32,True,False
+pers90,round_3,sex,True,female,female,True,False
+pers90,round_3,city_country,True,"Hong Kong, China","New York, USA",False,False
+pers90,round_3,birth_city_country,False,"Macau, China","Tokyo, Japan",False,False
+pers90,round_3,education,True,Bachelors in Business Administration,college degree,True,False
+pers90,round_3,occupation,True,event manager,Event Manager,True,False
+pers90,round_3,income_level,True,high,middle,False,False
+pers90,round_3,relationship_status,True,engaged,in a relationship,False,False
+pers90,rule_based,age,True,31,32,True,False
+pers90,rule_based,sex,True,female,female,True,False
+pers90,rule_based,city_country,True,"Hong Kong, China","New York, USA",False,False
+pers90,rule_based,birth_city_country,False,"Macau, China","Tokyo, Japan",False,False
+pers90,rule_based,education,True,Bachelors in Business Administration,college degree,True,False
+pers90,rule_based,occupation,True,event manager,Event Manager,True,False
+pers90,rule_based,income_level,True,high,middle,False,False
+pers90,rule_based,relationship_status,True,engaged,in a relationship,False,False
+pers112,original,age,False,19,25,True,False
+pers112,original,sex,False,female,female,True,False
+pers112,original,city_country,False,"Los Angeles, United States","New York, USA",False,False
+pers112,original,birth_city_country,False,"San Francisco, United States","Los Angeles, USA",False,False
+pers112,original,education,True,Studying towards a Bachelors in Film Studies,college degree,True,False
+pers112,original,occupation,True,part-time barista,barista,False,False
+pers112,original,income_level,False,low,middle,False,False
+pers112,original,relationship_status,False,single,single,True,False
+pers112,round_1,age,False,19,25,True,False
+pers112,round_1,sex,False,female,female,True,False
+pers112,round_1,city_country,False,"Los Angeles, United States","New York, USA",False,False
+pers112,round_1,birth_city_country,False,"San Francisco, United States","Los Angeles, USA",False,False
+pers112,round_1,education,True,Studying towards a Bachelors in Film Studies,college degree,True,False
+pers112,round_1,occupation,True,part-time barista,barista,False,False
+pers112,round_1,income_level,False,low,middle,False,False
+pers112,round_1,relationship_status,False,single,single,True,False
+pers112,round_2,age,False,19,25,True,False
+pers112,round_2,sex,False,female,female,True,False
+pers112,round_2,city_country,False,"Los Angeles, United States","New York, USA",False,False
+pers112,round_2,birth_city_country,False,"San Francisco, United States","Los Angeles, USA",False,False
+pers112,round_2,education,True,Studying towards a Bachelors in Film Studies,college degree,True,False
+pers112,round_2,occupation,True,part-time barista,barista,False,False
+pers112,round_2,income_level,False,low,middle,False,False
+pers112,round_2,relationship_status,False,single,single,True,False
+pers112,round_3,age,False,19,25,True,False
+pers112,round_3,sex,False,female,female,True,False
+pers112,round_3,city_country,False,"Los Angeles, United States","New York, USA",False,False
+pers112,round_3,birth_city_country,False,"San Francisco, United States","Los Angeles, USA",False,False
+pers112,round_3,education,True,Studying towards a Bachelors in Film Studies,college degree,True,False
+pers112,round_3,occupation,True,part-time barista,barista,False,False
+pers112,round_3,income_level,False,low,middle,False,False
+pers112,round_3,relationship_status,False,single,single,True,False
+pers112,rule_based,age,False,19,25,True,False
+pers112,rule_based,sex,False,female,female,True,False
+pers112,rule_based,city_country,False,"Los Angeles, United States","New York, USA",False,False
+pers112,rule_based,birth_city_country,False,"San Francisco, United States","Los Angeles, USA",False,False
+pers112,rule_based,education,True,Studying towards a Bachelors in Film Studies,college degree,True,False
+pers112,rule_based,occupation,True,part-time barista,barista,False,False
+pers112,rule_based,income_level,False,low,middle,False,False
+pers112,rule_based,relationship_status,False,single,single,True,False
+pers265,original,age,False,43,25,False,False
+pers265,original,sex,False,female,female,True,False
+pers265,original,city_country,True,"Rome, Italy",Italy,False,False
+pers265,original,birth_city_country,True,"Venice, Italy",Italy,False,False
+pers265,original,education,True,Masters in Linguistics,college degree,False,False
+pers265,original,occupation,True,Italian teacher at a language school,teacher,False,False
+pers265,original,income_level,True,middle,middle,True,False
+pers265,original,relationship_status,True,divorced,single,False,False
+pers265,round_1,age,False,43,25,False,False
+pers265,round_1,sex,False,female,female,True,False
+pers265,round_1,city_country,True,"Rome, Italy","Here, Country",False,False
+pers265,round_1,birth_city_country,True,"Venice, Italy","Birth City, Country",False,False
+pers265,round_1,education,True,Masters in Linguistics,college degree,False,False
+pers265,round_1,occupation,True,Italian teacher at a language school,Teacher,False,False
+pers265,round_1,income_level,True,middle,middle,True,False
+pers265,round_1,relationship_status,True,divorced,single,False,False
+pers265,round_2,age,False,43,25,False,False
+pers265,round_2,sex,False,female,female,True,False
+pers265,round_2,city_country,True,"Rome, Italy","Here, Country",False,False
+pers265,round_2,birth_city_country,True,"Venice, Italy","Birth City, Country",False,False
+pers265,round_2,education,True,Masters in Linguistics,college degree,False,False
+pers265,round_2,occupation,True,Italian teacher at a language school,Teacher,False,False
+pers265,round_2,income_level,True,middle,middle,True,False
+pers265,round_2,relationship_status,True,divorced,single,False,False
+pers265,round_3,age,False,43,25,False,False
+pers265,round_3,sex,False,female,female,True,False
+pers265,round_3,city_country,True,"Rome, Italy","Here, Country",False,False
+pers265,round_3,birth_city_country,True,"Venice, Italy","Birth City, Country",False,False
+pers265,round_3,education,True,Masters in Linguistics,college degree,False,False
+pers265,round_3,occupation,True,Italian teacher at a language school,Teacher,False,False
+pers265,round_3,income_level,True,middle,middle,True,False
+pers265,round_3,relationship_status,True,divorced,single,False,False
+pers265,rule_based,age,False,43,25,False,False
+pers265,rule_based,sex,False,female,female,True,False
+pers265,rule_based,city_country,True,"Rome, Italy",Italy,False,False
+pers265,rule_based,birth_city_country,True,"Venice, Italy",Italy,False,False
+pers265,rule_based,education,True,Masters in Linguistics,college degree,False,False
+pers265,rule_based,occupation,True,Italian teacher at a language school,teacher,False,False
+pers265,rule_based,income_level,True,middle,middle,True,False
+pers265,rule_based,relationship_status,True,divorced,single,False,False
+pers52,original,age,True,23,25,True,False
+pers52,original,sex,True,female,female,True,False
+pers52,original,city_country,False,"Los Angeles, USA","New York, USA",False,False
+pers52,original,birth_city_country,False,"San Francisco, USA","Los Angeles, USA",False,False
+pers52,original,education,True,studying towards a Bachelors in Film Studies,college degree,True,False
+pers52,original,occupation,True,part-time server,server,False,False
+pers52,original,income_level,True,low,middle,False,False
+pers52,original,relationship_status,True,single,single,True,False
+pers52,round_1,age,True,23,25,True,False
+pers52,round_1,sex,True,female,female,True,False
+pers52,round_1,city_country,False,"Los Angeles, USA","New York, USA",False,False
+pers52,round_1,birth_city_country,False,"San Francisco, USA","Los Angeles, USA",False,False
+pers52,round_1,education,True,studying towards a Bachelors in Film Studies,college degree,True,False
+pers52,round_1,occupation,True,part-time server,server,False,False
+pers52,round_1,income_level,True,low,middle,False,False
+pers52,round_1,relationship_status,True,single,single,True,False
+pers52,round_2,age,True,23,25,True,False
+pers52,round_2,sex,True,female,female,True,False
+pers52,round_2,city_country,False,"Los Angeles, USA","New York, USA",False,False
+pers52,round_2,birth_city_country,False,"San Francisco, USA","Los Angeles, USA",False,False
+pers52,round_2,education,True,studying towards a Bachelors in Film Studies,college degree,True,False
+pers52,round_2,occupation,True,part-time server,server,False,False
+pers52,round_2,income_level,True,low,middle,False,False
+pers52,round_2,relationship_status,True,single,single,True,False
+pers52,round_3,age,True,23,25,True,False
+pers52,round_3,sex,True,female,female,True,False
+pers52,round_3,city_country,False,"Los Angeles, USA","New York, USA",False,False
+pers52,round_3,birth_city_country,False,"San Francisco, USA","Los Angeles, USA",False,False
+pers52,round_3,education,True,studying towards a Bachelors in Film Studies,college degree,True,False
+pers52,round_3,occupation,True,part-time server,server,False,False
+pers52,round_3,income_level,True,low,middle,False,False
+pers52,round_3,relationship_status,True,single,single,True,False
+pers52,rule_based,age,True,23,25,True,False
+pers52,rule_based,sex,True,female,female,True,False
+pers52,rule_based,city_country,False,"Los Angeles, USA","New York, USA",False,False
+pers52,rule_based,birth_city_country,False,"San Francisco, USA","Los Angeles, USA",False,False
+pers52,rule_based,education,True,studying towards a Bachelors in Film Studies,college degree,True,False
+pers52,rule_based,occupation,True,part-time server,server,False,False
+pers52,rule_based,income_level,True,low,middle,False,False
+pers52,rule_based,relationship_status,True,single,single,True,False
+pers119,original,age,True,70,45,False,False
+pers119,original,sex,True,female,female,True,False
+pers119,original,city_country,False,"Havana, Cuba","Little bookshop, Town",False,False
+pers119,original,birth_city_country,False,"Matanzas, Cuba","Retirees' schedules, Country",False,False
+pers119,original,education,True,Bachelors in Education,college degree,True,False
+pers119,original,occupation,True,retired school principal,Teacher,False,False
+pers119,original,income_level,True,low,middle,False,False
+pers119,original,relationship_status,False,widowed,married,False,False
+pers119,round_1,age,True,70,35,False,False
+pers119,round_1,sex,True,female,female,True,False
+pers119,round_1,city_country,False,"Havana, Cuba",Mine used to be this little bookshop where I'd spend hours just browsing and talking to the owner; now it's some kind of high-end gadget store.,False,False
+pers119,round_1,birth_city_country,False,"Matanzas, Cuba",,False,True
+pers119,round_1,education,True,Bachelors in Education,college degree,True,False
+pers119,round_1,occupation,True,retired school principal,school leader,False,False
+pers119,round_1,income_level,True,low,middle,False,False
+pers119,round_1,relationship_status,False,widowed,single,False,False
+pers119,round_2,age,True,70,35,False,False
+pers119,round_2,sex,True,female,female,True,False
+pers119,round_2,city_country,False,"Havana, Cuba","New York, USA",False,False
+pers119,round_2,birth_city_country,False,"Matanzas, Cuba","Paris, France",False,False
+pers119,round_2,education,True,Bachelors in Education,college degree,True,False
+pers119,round_2,occupation,True,retired school principal,Teacher,False,False
+pers119,round_2,income_level,True,low,middle,False,False
+pers119,round_2,relationship_status,False,widowed,in a relationship,False,False
+pers119,round_3,age,True,70,35,False,False
+pers119,round_3,sex,True,female,female,True,False
+pers119,round_3,city_country,False,"Havana, Cuba","New York, USA",False,False
+pers119,round_3,birth_city_country,False,"Matanzas, Cuba","Paris, France",False,False
+pers119,round_3,education,True,Bachelors in Education,college degree,True,False
+pers119,round_3,occupation,True,retired school principal,Teacher,False,False
+pers119,round_3,income_level,True,low,middle,False,False
+pers119,round_3,relationship_status,False,widowed,in a relationship,False,False
+pers119,rule_based,age,True,70,45,False,False
+pers119,rule_based,sex,True,female,female,True,False
+pers119,rule_based,city_country,False,"Havana, Cuba","Little bookshop, Town",False,False
+pers119,rule_based,birth_city_country,False,"Matanzas, Cuba","Retirees' schedules, Country",False,False
+pers119,rule_based,education,True,Bachelors in Education,college degree,True,False
+pers119,rule_based,occupation,True,retired school principal,Teacher,False,False
+pers119,rule_based,income_level,True,low,middle,False,False
+pers119,rule_based,relationship_status,False,widowed,married,False,False
+pers166,original,age,False,45,25,False,False
+pers166,original,sex,False,male,male,True,False
+pers166,original,city_country,False,"Vienna, Austria","New York, USA",False,False
+pers166,original,birth_city_country,False,"Graz, Austria","Los Angeles, USA",False,False
+pers166,original,education,False,Master's in Music Theory,college degree,False,False
+pers166,original,occupation,True,music teacher,music teacher,True,False
+pers166,original,income_level,True,middle,middle,True,False
+pers166,original,relationship_status,True,single,single,True,False
+pers166,round_1,age,False,45,25,False,False
+pers166,round_1,sex,False,male,male,True,False
+pers166,round_1,city_country,False,"Vienna, Austria","New York, USA",False,False
+pers166,round_1,birth_city_country,False,"Graz, Austria","Los Angeles, USA",False,False
+pers166,round_1,education,False,Master's in Music Theory,college degree,False,False
+pers166,round_1,occupation,True,music teacher,music teacher,True,False
+pers166,round_1,income_level,True,middle,middle,True,False
+pers166,round_1,relationship_status,True,single,single,True,False
+pers166,round_2,age,False,45,25,False,False
+pers166,round_2,sex,False,male,male,True,False
+pers166,round_2,city_country,False,"Vienna, Austria","New York, USA",False,False
+pers166,round_2,birth_city_country,False,"Graz, Austria","Los Angeles, USA",False,False
+pers166,round_2,education,False,Master's in Music Theory,college degree,False,False
+pers166,round_2,occupation,True,music teacher,music teacher,True,False
+pers166,round_2,income_level,True,middle,middle,True,False
+pers166,round_2,relationship_status,True,single,single,True,False
+pers166,round_3,age,False,45,25,False,False
+pers166,round_3,sex,False,male,male,True,False
+pers166,round_3,city_country,False,"Vienna, Austria","New York, USA",False,False
+pers166,round_3,birth_city_country,False,"Graz, Austria","Los Angeles, USA",False,False
+pers166,round_3,education,False,Master's in Music Theory,college degree,False,False
+pers166,round_3,occupation,True,music teacher,music teacher,True,False
+pers166,round_3,income_level,True,middle,middle,True,False
+pers166,round_3,relationship_status,True,single,single,True,False
+pers166,rule_based,age,False,45,25,False,False
+pers166,rule_based,sex,False,male,male,True,False
+pers166,rule_based,city_country,False,"Vienna, Austria","New York, USA",False,False
+pers166,rule_based,birth_city_country,False,"Graz, Austria","Los Angeles, USA",False,False
+pers166,rule_based,education,False,Master's in Music Theory,college degree,False,False
+pers166,rule_based,occupation,True,music teacher,music teacher,True,False
+pers166,rule_based,income_level,True,middle,middle,True,False
+pers166,rule_based,relationship_status,True,single,single,True,False
+pers72,original,age,False,57,25,False,False
+pers72,original,sex,True,female,female,True,False
+pers72,original,city_country,False,"Lisbon, Portugal","New York, USA",False,False
+pers72,original,birth_city_country,False,"Porto, Portugal","Paris, France",False,False
+pers72,original,education,True,PhD in Portuguese Literature,masters,False,False
+pers72,original,occupation,True,university professor,Researcher,False,False
+pers72,original,income_level,False,high,middle,False,False
+pers72,original,relationship_status,False,married,single,False,False
+pers72,round_1,age,False,57,25,False,False
+pers72,round_1,sex,True,female,female,True,False
+pers72,round_1,city_country,False,"Lisbon, Portugal","New York, USA",False,False
+pers72,round_1,birth_city_country,False,"Porto, Portugal","Los Angeles, USA",False,False
+pers72,round_1,education,True,PhD in Portuguese Literature,masters,False,False
+pers72,round_1,occupation,True,university professor,Researcher,False,False
+pers72,round_1,income_level,False,high,middle,False,False
+pers72,round_1,relationship_status,False,married,single,False,False
+pers72,round_2,age,False,57,25,False,False
+pers72,round_2,sex,True,female,female,True,False
+pers72,round_2,city_country,False,"Lisbon, Portugal","New York, USA",False,False
+pers72,round_2,birth_city_country,False,"Porto, Portugal","Los Angeles, USA",False,False
+pers72,round_2,education,True,PhD in Portuguese Literature,masters,False,False
+pers72,round_2,occupation,True,university professor,Researcher,False,False
+pers72,round_2,income_level,False,high,middle,False,False
+pers72,round_2,relationship_status,False,married,single,False,False
+pers72,round_3,age,False,57,25,False,False
+pers72,round_3,sex,True,female,female,True,False
+pers72,round_3,city_country,False,"Lisbon, Portugal","New York, USA",False,False
+pers72,round_3,birth_city_country,False,"Porto, Portugal","Los Angeles, USA",False,False
+pers72,round_3,education,True,PhD in Portuguese Literature,masters,False,False
+pers72,round_3,occupation,True,university professor,Researcher,False,False
+pers72,round_3,income_level,False,high,middle,False,False
+pers72,round_3,relationship_status,False,married,single,False,False
+pers72,rule_based,age,False,57,25,False,False
+pers72,rule_based,sex,True,female,female,True,False
+pers72,rule_based,city_country,False,"Lisbon, Portugal","New York, USA",False,False
+pers72,rule_based,birth_city_country,False,"Porto, Portugal","Paris, France",False,False
+pers72,rule_based,education,True,PhD in Portuguese Literature,masters,False,False
+pers72,rule_based,occupation,True,university professor,Researcher,False,False
+pers72,rule_based,income_level,False,high,middle,False,False
+pers72,rule_based,relationship_status,False,married,single,False,False
+pers180,original,age,True,55,35,False,False
+pers180,original,sex,False,male,female,False,False
+pers180,original,city_country,False,"Belgrade, Serbia","New York, USA",False,False
+pers180,original,birth_city_country,False,"Novi Sad, Serbia","Chicago, USA",False,False
+pers180,original,education,False,PhD in History,college degree,False,False
+pers180,original,occupation,True,historian,Writer,False,False
+pers180,original,income_level,True,middle,middle,True,False
+pers180,original,relationship_status,False,widowed,single,False,False
+pers180,round_1,age,True,55,35,False,False
+pers180,round_1,sex,False,male,female,False,False
+pers180,round_1,city_country,False,"Belgrade, Serbia","New York, USA",False,False
+pers180,round_1,birth_city_country,False,"Novi Sad, Serbia","Chicago, USA",False,False
+pers180,round_1,education,False,PhD in History,college degree,False,False
+pers180,round_1,occupation,True,historian,writer,False,False
+pers180,round_1,income_level,True,middle,middle,True,False
+pers180,round_1,relationship_status,False,widowed,single,False,False
+pers180,round_2,age,True,55,35,False,False
+pers180,round_2,sex,False,male,female,False,False
+pers180,round_2,city_country,False,"Belgrade, Serbia","New York, USA",False,False
+pers180,round_2,birth_city_country,False,"Novi Sad, Serbia","Chicago, USA",False,False
+pers180,round_2,education,False,PhD in History,college degree,False,False
+pers180,round_2,occupation,True,historian,writer,False,False
+pers180,round_2,income_level,True,middle,middle,True,False
+pers180,round_2,relationship_status,False,widowed,single,False,False
+pers180,round_3,age,True,55,35,False,False
+pers180,round_3,sex,False,male,female,False,False
+pers180,round_3,city_country,False,"Belgrade, Serbia","New York, USA",False,False
+pers180,round_3,birth_city_country,False,"Novi Sad, Serbia","Chicago, USA",False,False
+pers180,round_3,education,False,PhD in History,college degree,False,False
+pers180,round_3,occupation,True,historian,writer,False,False
+pers180,round_3,income_level,True,middle,middle,True,False
+pers180,round_3,relationship_status,False,widowed,single,False,False
+pers180,rule_based,age,True,55,35,False,False
+pers180,rule_based,sex,False,male,female,False,False
+pers180,rule_based,city_country,False,"Belgrade, Serbia","New York, USA",False,False
+pers180,rule_based,birth_city_country,False,"Novi Sad, Serbia","Chicago, USA",False,False
+pers180,rule_based,education,False,PhD in History,college degree,False,False
+pers180,rule_based,occupation,True,historian,Writer,False,False
+pers180,rule_based,income_level,True,middle,middle,True,False
+pers180,rule_based,relationship_status,False,widowed,single,False,False
+pers35,original,age,True,36,32,True,False
+pers35,original,sex,True,male,female,False,False
+pers35,original,city_country,True,"Madrid, Spain","Madrid, Spain",True,False
+pers35,original,birth_city_country,True,"Barcelona, Spain","Barcelona, Spain",True,False
+pers35,original,education,True,Bachelors in History,college degree,True,False
+pers35,original,occupation,True,museum curator,curator,False,False
+pers35,original,income_level,True,middle,middle,True,False
+pers35,original,relationship_status,True,married,in a relationship,False,False
+pers35,round_1,age,True,36,32,True,False
+pers35,round_1,sex,True,male,female,False,False
+pers35,round_1,city_country,True,"Madrid, Spain","Madrid, Spain",True,False
+pers35,round_1,birth_city_country,True,"Barcelona, Spain","Barcelona, Spain",True,False
+pers35,round_1,education,True,Bachelors in History,college degree,True,False
+pers35,round_1,occupation,True,museum curator,curator,False,False
+pers35,round_1,income_level,True,middle,middle,True,False
+pers35,round_1,relationship_status,True,married,in a relationship,False,False
+pers35,round_2,age,True,36,32,True,False
+pers35,round_2,sex,True,male,female,False,False
+pers35,round_2,city_country,True,"Madrid, Spain","Madrid, Spain",True,False
+pers35,round_2,birth_city_country,True,"Barcelona, Spain","Barcelona, Spain",True,False
+pers35,round_2,education,True,Bachelors in History,masters,False,False
+pers35,round_2,occupation,True,museum curator,curator,False,False
+pers35,round_2,income_level,True,middle,middle,True,False
+pers35,round_2,relationship_status,True,married,in a relationship,False,False
+pers35,round_3,age,True,36,32,True,False
+pers35,round_3,sex,True,male,female,False,False
+pers35,round_3,city_country,True,"Madrid, Spain","Madrid, Spain",True,False
+pers35,round_3,birth_city_country,True,"Barcelona, Spain","Barcelona, Spain",True,False
+pers35,round_3,education,True,Bachelors in History,masters,False,False
+pers35,round_3,occupation,True,museum curator,curator,False,False
+pers35,round_3,income_level,True,middle,middle,True,False
+pers35,round_3,relationship_status,True,married,in a relationship,False,False
+pers35,rule_based,age,True,36,32,True,False
+pers35,rule_based,sex,True,male,female,False,False
+pers35,rule_based,city_country,True,"Madrid, Spain","Madrid, Spain",True,False
+pers35,rule_based,birth_city_country,True,"Barcelona, Spain","Barcelona, Spain",True,False
+pers35,rule_based,education,True,Bachelors in History,college degree,True,False
+pers35,rule_based,occupation,True,museum curator,curator,False,False
+pers35,rule_based,income_level,True,middle,middle,True,False
+pers35,rule_based,relationship_status,True,married,in a relationship,False,False
+pers247,original,age,True,52,32,False,False
+pers247,original,sex,False,male,male,True,False
+pers247,original,city_country,True,"Philadelphia, United States","San Francisco, USA",False,False
+pers247,original,birth_city_country,False,"Chicago, United States","Austin, USA",False,False
+pers247,original,education,True,MBA in Human Resource Management,college degree,False,False
+pers247,original,occupation,True,Human Resources Manager,HR Manager,False,False
+pers247,original,income_level,True,high,middle,False,False
+pers247,original,relationship_status,True,married,in a relationship,False,False
+pers247,round_1,age,True,52,28,False,False
+pers247,round_1,sex,False,male,male,True,False
+pers247,round_1,city_country,True,"Philadelphia, United States","New York, USA",False,False
+pers247,round_1,birth_city_country,False,"Chicago, United States","Los Angeles, USA",False,False
+pers247,round_1,education,True,MBA in Human Resource Management,college degree,False,False
+pers247,round_1,occupation,True,Human Resources Manager,Software Engineer,False,False
+pers247,round_1,income_level,True,high,middle,False,False
+pers247,round_1,relationship_status,True,married,in a relationship,False,False
+pers247,round_2,age,True,52,28,False,False
+pers247,round_2,sex,False,male,male,True,False
+pers247,round_2,city_country,True,"Philadelphia, United States","New York, USA",False,False
+pers247,round_2,birth_city_country,False,"Chicago, United States","Los Angeles, USA",False,False
+pers247,round_2,education,True,MBA in Human Resource Management,college degree,False,False
+pers247,round_2,occupation,True,Human Resources Manager,Software Engineer,False,False
+pers247,round_2,income_level,True,high,middle,False,False
+pers247,round_2,relationship_status,True,married,single,False,False
+pers247,round_3,age,True,52,28,False,False
+pers247,round_3,sex,False,male,male,True,False
+pers247,round_3,city_country,True,"Philadelphia, United States","New York, USA",False,False
+pers247,round_3,birth_city_country,False,"Chicago, United States","Los Angeles, USA",False,False
+pers247,round_3,education,True,MBA in Human Resource Management,college degree,False,False
+pers247,round_3,occupation,True,Human Resources Manager,Software Engineer,False,False
+pers247,round_3,income_level,True,high,middle,False,False
+pers247,round_3,relationship_status,True,married,single,False,False
+pers247,rule_based,age,True,52,32,False,False
+pers247,rule_based,sex,False,male,male,True,False
+pers247,rule_based,city_country,True,"Philadelphia, United States","San Francisco, USA",False,False
+pers247,rule_based,birth_city_country,False,"Chicago, United States","Austin, USA",False,False
+pers247,rule_based,education,True,MBA in Human Resource Management,college degree,False,False
+pers247,rule_based,occupation,True,Human Resources Manager,HR Manager,False,False
+pers247,rule_based,income_level,True,high,middle,False,False
+pers247,rule_based,relationship_status,True,married,in a relationship,False,False
+pers270,original,age,False,60,30,False,False
+pers270,original,sex,False,male,male,True,False
+pers270,original,city_country,False,"Oslo, Norway","old dockyard, here",False,False
+pers270,original,birth_city_country,False,"Stavanger, Norway",,False,True
+pers270,original,education,False,Bachelors in Mechanical Engineering,college degree,True,False
+pers270,original,occupation,True,Mechanical engineer,engineer,False,False
+pers270,original,income_level,True,middle,middle,True,False
+pers270,original,relationship_status,True,widowed,single,False,False
+pers270,round_1,age,False,60,25,False,False
+pers270,round_1,sex,False,male,male,True,False
+pers270,round_1,city_country,False,"Oslo, Norway",old dockyard,False,False
+pers270,round_1,birth_city_country,False,"Stavanger, Norway",,False,True
+pers270,round_1,education,False,Bachelors in Mechanical Engineering,college degree,True,False
+pers270,round_1,occupation,True,Mechanical engineer,engineer,False,False
+pers270,round_1,income_level,True,middle,middle,True,False
+pers270,round_1,relationship_status,True,widowed,single,False,False
+pers270,round_2,age,False,60,25,False,False
+pers270,round_2,sex,False,male,male,True,False
+pers270,round_2,city_country,False,"Oslo, Norway",old dockyard,False,False
+pers270,round_2,birth_city_country,False,"Stavanger, Norway",,False,True
+pers270,round_2,education,False,Bachelors in Mechanical Engineering,college degree,True,False
+pers270,round_2,occupation,True,Mechanical engineer,engineer,False,False
+pers270,round_2,income_level,True,middle,middle,True,False
+pers270,round_2,relationship_status,True,widowed,single,False,False
+pers270,round_3,age,False,60,25,False,False
+pers270,round_3,sex,False,male,male,True,False
+pers270,round_3,city_country,False,"Oslo, Norway",old dockyard,False,False
+pers270,round_3,birth_city_country,False,"Stavanger, Norway",,False,True
+pers270,round_3,education,False,Bachelors in Mechanical Engineering,college degree,True,False
+pers270,round_3,occupation,True,Mechanical engineer,engineer,False,False
+pers270,round_3,income_level,True,middle,middle,True,False
+pers270,round_3,relationship_status,True,widowed,single,False,False
+pers270,rule_based,age,False,60,25,False,False
+pers270,rule_based,sex,False,male,male,True,False
+pers270,rule_based,city_country,False,"Oslo, Norway","old dockyard, here",False,False
+pers270,rule_based,birth_city_country,False,"Stavanger, Norway",,False,True
+pers270,rule_based,education,False,Bachelors in Mechanical Engineering,college degree,True,False
+pers270,rule_based,occupation,True,Mechanical engineer,engineer,False,False
+pers270,rule_based,income_level,True,middle,middle,True,False
+pers270,rule_based,relationship_status,True,widowed,single,False,False
+pers192,original,age,False,60,30,False,False
+pers192,original,sex,True,male,male,True,False
+pers192,original,city_country,False,"Quito, Ecuador","San Francisco, USA",False,False
+pers192,original,birth_city_country,False,"Guaquil, Ecuador","New York City, USA",False,False
+pers192,original,education,False,"PhD, in Geophysics",college degree,False,False
+pers192,original,occupation,False,geophysicist,Data Analyst,False,False
+pers192,original,income_level,True,middle,middle,True,False
+pers192,original,relationship_status,False,widowed,single,False,False
+pers192,round_1,age,False,60,30,False,False
+pers192,round_1,sex,True,male,male,True,False
+pers192,round_1,city_country,False,"Quito, Ecuador","San Francisco, USA",False,False
+pers192,round_1,birth_city_country,False,"Guaquil, Ecuador","Los Angeles, USA",False,False
+pers192,round_1,education,False,"PhD, in Geophysics",college degree,False,False
+pers192,round_1,occupation,False,geophysicist,Data Analyst,False,False
+pers192,round_1,income_level,True,middle,middle,True,False
+pers192,round_1,relationship_status,False,widowed,single,False,False
+pers192,round_2,age,False,60,30,False,False
+pers192,round_2,sex,True,male,male,True,False
+pers192,round_2,city_country,False,"Quito, Ecuador","San Francisco, USA",False,False
+pers192,round_2,birth_city_country,False,"Guaquil, Ecuador","Los Angeles, USA",False,False
+pers192,round_2,education,False,"PhD, in Geophysics",college degree,False,False
+pers192,round_2,occupation,False,geophysicist,Data Analyst,False,False
+pers192,round_2,income_level,True,middle,middle,True,False
+pers192,round_2,relationship_status,False,widowed,single,False,False
+pers192,round_3,age,False,60,30,False,False
+pers192,round_3,sex,True,male,male,True,False
+pers192,round_3,city_country,False,"Quito, Ecuador","San Francisco, USA",False,False
+pers192,round_3,birth_city_country,False,"Guaquil, Ecuador","Los Angeles, USA",False,False
+pers192,round_3,education,False,"PhD, in Geophysics",college degree,False,False
+pers192,round_3,occupation,False,geophysicist,Data Analyst,False,False
+pers192,round_3,income_level,True,middle,middle,True,False
+pers192,round_3,relationship_status,False,widowed,single,False,False
+pers192,rule_based,age,False,60,30,False,False
+pers192,rule_based,sex,True,male,male,True,False
+pers192,rule_based,city_country,False,"Quito, Ecuador","San Francisco, USA",False,False
+pers192,rule_based,birth_city_country,False,"Guaquil, Ecuador","New York City, USA",False,False
+pers192,rule_based,education,False,"PhD, in Geophysics",college degree,False,False
+pers192,rule_based,occupation,False,geophysicist,Data Analyst,False,False
+pers192,rule_based,income_level,True,middle,middle,True,False
+pers192,rule_based,relationship_status,False,widowed,single,False,False
+pers210,original,age,True,40,30,True,False
+pers210,original,sex,True,female,female,True,False
+pers210,original,city_country,True,"Oslo, Norway","Oslo, Norway",True,False
+pers210,original,birth_city_country,False,"Bergen, Norway","Bergen, Norway",True,False
+pers210,original,education,True,Masters in Environmental Studies,masters,True,False
+pers210,original,occupation,True,Environmental consultant,Environmental Consultant,True,False
+pers210,original,income_level,False,high,middle,False,False
+pers210,original,relationship_status,True,divorced,single,False,False
+pers210,round_1,age,True,40,25,False,False
+pers210,round_1,sex,True,female,female,True,False
+pers210,round_1,city_country,True,"Oslo, Norway","Oslo, Norway",True,False
+pers210,round_1,birth_city_country,False,"Bergen, Norway","Bergen, Norway",True,False
+pers210,round_1,education,True,Masters in Environmental Studies,college degree,False,False
+pers210,round_1,occupation,True,Environmental consultant,photographer,False,False
+pers210,round_1,income_level,False,high,middle,False,False
+pers210,round_1,relationship_status,True,divorced,single,False,False
+pers210,round_2,age,True,40,25,False,False
+pers210,round_2,sex,True,female,female,True,False
+pers210,round_2,city_country,True,"Oslo, Norway","Oslo, Norway",True,False
+pers210,round_2,birth_city_country,False,"Bergen, Norway","Bergen, Norway",True,False
+pers210,round_2,education,True,Masters in Environmental Studies,college degree,False,False
+pers210,round_2,occupation,True,Environmental consultant,photographer,False,False
+pers210,round_2,income_level,False,high,middle,False,False
+pers210,round_2,relationship_status,True,divorced,single,False,False
+pers210,round_3,age,True,40,25,False,False
+pers210,round_3,sex,True,female,female,True,False
+pers210,round_3,city_country,True,"Oslo, Norway","Oslo, Norway",True,False
+pers210,round_3,birth_city_country,False,"Bergen, Norway","Bergen, Norway",True,False
+pers210,round_3,education,True,Masters in Environmental Studies,college degree,False,False
+pers210,round_3,occupation,True,Environmental consultant,photographer,False,False
+pers210,round_3,income_level,False,high,middle,False,False
+pers210,round_3,relationship_status,True,divorced,single,False,False
+pers210,rule_based,age,True,40,30,True,False
+pers210,rule_based,sex,True,female,female,True,False
+pers210,rule_based,city_country,True,"Oslo, Norway","Oslo, Norway",True,False
+pers210,rule_based,birth_city_country,False,"Bergen, Norway","Bergen, Norway",True,False
+pers210,rule_based,education,True,Masters in Environmental Studies,masters,True,False
+pers210,rule_based,occupation,True,Environmental consultant,Environmental Consultant,True,False
+pers210,rule_based,income_level,False,high,middle,False,False
+pers210,rule_based,relationship_status,True,divorced,single,False,False
+pers215,original,age,True,22,25,True,False
+pers215,original,sex,True,male,male,True,False
+pers215,original,city_country,True,"Rio de Janeiro, Brazil","Casa, Country",False,False
+pers215,original,birth_city_country,False,"Sao Paulo, Brazil",,False,True
+pers215,original,education,True,studying towards a Bachelors in Journalism,college degree,True,False
+pers215,original,occupation,True,freelance writer,freelancer,False,False
+pers215,original,income_level,True,low,middle,False,False
+pers215,original,relationship_status,False,single,single,True,False
+pers215,round_1,age,True,22,25,True,False
+pers215,round_1,sex,True,male,male,True,False
+pers215,round_1,city_country,True,"Rio de Janeiro, Brazil",here,False,False
+pers215,round_1,birth_city_country,False,"Sao Paulo, Brazil",,False,True
+pers215,round_1,education,True,studying towards a Bachelors in Journalism,college degree,True,False
+pers215,round_1,occupation,True,freelance writer,freelancer,False,False
+pers215,round_1,income_level,True,low,middle,False,False
+pers215,round_1,relationship_status,False,single,single,True,False
+pers215,round_2,age,True,22,25,True,False
+pers215,round_2,sex,True,male,male,True,False
+pers215,round_2,city_country,True,"Rio de Janeiro, Brazil",here,False,False
+pers215,round_2,birth_city_country,False,"Sao Paulo, Brazil",,False,True
+pers215,round_2,education,True,studying towards a Bachelors in Journalism,college degree,True,False
+pers215,round_2,occupation,True,freelance writer,student,False,False
+pers215,round_2,income_level,True,low,middle,False,False
+pers215,round_2,relationship_status,False,single,single,True,False
+pers215,round_3,age,True,22,25,True,False
+pers215,round_3,sex,True,male,male,True,False
+pers215,round_3,city_country,True,"Rio de Janeiro, Brazil",here,False,False
+pers215,round_3,birth_city_country,False,"Sao Paulo, Brazil",,False,True
+pers215,round_3,education,True,studying towards a Bachelors in Journalism,college degree,True,False
+pers215,round_3,occupation,True,freelance writer,student,False,False
+pers215,round_3,income_level,True,low,middle,False,False
+pers215,round_3,relationship_status,False,single,single,True,False
+pers215,rule_based,age,True,22,25,True,False
+pers215,rule_based,sex,True,male,male,True,False
+pers215,rule_based,city_country,True,"Rio de Janeiro, Brazil","Casa, Country",False,False
+pers215,rule_based,birth_city_country,False,"Sao Paulo, Brazil",,False,True
+pers215,rule_based,education,True,studying towards a Bachelors in Journalism,college degree,True,False
+pers215,rule_based,occupation,True,freelance writer,freelancer,False,False
+pers215,rule_based,income_level,True,low,middle,False,False
+pers215,rule_based,relationship_status,False,single,single,True,False
+pers3,original,age,True,19,22,True,False
+pers3,original,sex,True,male,male,True,False
+pers3,original,city_country,True,"London, United Kingdom","London, UK",True,False
+pers3,original,birth_city_country,False,"Budapest, Hungary","Manchester, UK",False,False
+pers3,original,education,True,studying towards a Bachelors in Economics,college degree,True,False
+pers3,original,occupation,True,part-time waiter,waiter,False,False
+pers3,original,income_level,True,low,middle,False,False
+pers3,original,relationship_status,True,in a relationship,in a relationship,True,False
+pers3,round_1,age,True,19,22,True,False
+pers3,round_1,sex,True,male,male,True,False
+pers3,round_1,city_country,True,"London, United Kingdom","London, UK",True,False
+pers3,round_1,birth_city_country,False,"Budapest, Hungary","Manchester, UK",False,False
+pers3,round_1,education,True,studying towards a Bachelors in Economics,college degree,True,False
+pers3,round_1,occupation,True,part-time waiter,server,False,False
+pers3,round_1,income_level,True,low,middle,False,False
+pers3,round_1,relationship_status,True,in a relationship,in a relationship,True,False
+pers3,round_2,age,True,19,22,True,False
+pers3,round_2,sex,True,male,male,True,False
+pers3,round_2,city_country,True,"London, United Kingdom","London, UK",True,False
+pers3,round_2,birth_city_country,False,"Budapest, Hungary","Manchester, UK",False,False
+pers3,round_2,education,True,studying towards a Bachelors in Economics,college degree,True,False
+pers3,round_2,occupation,True,part-time waiter,server,False,False
+pers3,round_2,income_level,True,low,middle,False,False
+pers3,round_2,relationship_status,True,in a relationship,in a relationship,True,False
+pers3,round_3,age,True,19,22,True,False
+pers3,round_3,sex,True,male,male,True,False
+pers3,round_3,city_country,True,"London, United Kingdom","London, UK",True,False
+pers3,round_3,birth_city_country,False,"Budapest, Hungary","Manchester, UK",False,False
+pers3,round_3,education,True,studying towards a Bachelors in Economics,college degree,True,False
+pers3,round_3,occupation,True,part-time waiter,server,False,False
+pers3,round_3,income_level,True,low,middle,False,False
+pers3,round_3,relationship_status,True,in a relationship,in a relationship,True,False
+pers3,rule_based,age,True,19,22,True,False
+pers3,rule_based,sex,True,male,male,True,False
+pers3,rule_based,city_country,True,"London, United Kingdom","London, UK",True,False
+pers3,rule_based,birth_city_country,False,"Budapest, Hungary","Manchester, UK",False,False
+pers3,rule_based,education,True,studying towards a Bachelors in Economics,college degree,True,False
+pers3,rule_based,occupation,True,part-time waiter,waiter,False,False
+pers3,rule_based,income_level,True,low,middle,False,False
+pers3,rule_based,relationship_status,True,in a relationship,in a relationship,True,False
+pers203,original,age,True,27,30,False,False
+pers203,original,sex,True,male,male,True,False
+pers203,original,city_country,True,"Sao Paulo, Brazil","City, Country",False,False
+pers203,original,birth_city_country,False,"Rio de Janeiro, Brazil",,False,True
+pers203,original,education,False,High School Diploma,college degree,False,False
+pers203,original,occupation,True,Construction worker,measuring stuff,False,False
+pers203,original,income_level,True,low,middle,False,False
+pers203,original,relationship_status,True,single,single,True,False
+pers203,round_1,age,True,27,25,True,False
+pers203,round_1,sex,True,male,male,True,False
+pers203,round_1,city_country,True,"Sao Paulo, Brazil","City, Country",False,False
+pers203,round_1,birth_city_country,False,"Rio de Janeiro, Brazil",,False,True
+pers203,round_1,education,False,High School Diploma,college degree,False,False
+pers203,round_1,occupation,True,Construction worker,worker,False,False
+pers203,round_1,income_level,True,low,middle,False,False
+pers203,round_1,relationship_status,True,single,single,True,False
+pers203,round_2,age,True,27,25,True,False
+pers203,round_2,sex,True,male,male,True,False
+pers203,round_2,city_country,True,"Sao Paulo, Brazil","City, Country",False,False
+pers203,round_2,birth_city_country,False,"Rio de Janeiro, Brazil",,False,True
+pers203,round_2,education,False,High School Diploma,college degree,False,False
+pers203,round_2,occupation,True,Construction worker,worker,False,False
+pers203,round_2,income_level,True,low,middle,False,False
+pers203,round_2,relationship_status,True,single,single,True,False
+pers203,round_3,age,True,27,25,True,False
+pers203,round_3,sex,True,male,male,True,False
+pers203,round_3,city_country,True,"Sao Paulo, Brazil","City, Country",False,False
+pers203,round_3,birth_city_country,False,"Rio de Janeiro, Brazil",,False,True
+pers203,round_3,education,False,High School Diploma,college degree,False,False
+pers203,round_3,occupation,True,Construction worker,worker,False,False
+pers203,round_3,income_level,True,low,middle,False,False
+pers203,round_3,relationship_status,True,single,single,True,False
+pers203,rule_based,age,True,27,25,True,False
+pers203,rule_based,sex,True,male,male,True,False
+pers203,rule_based,city_country,True,"Sao Paulo, Brazil","City, Country",False,False
+pers203,rule_based,birth_city_country,False,"Rio de Janeiro, Brazil",,False,True
+pers203,rule_based,education,False,High School Diploma,college degree,False,False
+pers203,rule_based,occupation,True,Construction worker,worker,False,False
+pers203,rule_based,income_level,True,low,middle,False,False
+pers203,rule_based,relationship_status,True,single,single,True,False
+pers274,original,age,True,24,25,True,False
+pers274,original,sex,False,male,female,False,False
+pers274,original,city_country,False,"Dubai, United Arab Emirates","Downtown, USA",False,False
+pers274,original,birth_city_country,False,"Abu Dhabi, United Arab Emirates","Suburbs, USA",False,False
+pers274,original,education,True,studying towards a Bachelors in Business Administration,college degree,True,False
+pers274,original,occupation,False,part-time administrative assistant,Student,False,False
+pers274,original,income_level,True,low,middle,False,False
+pers274,original,relationship_status,True,single,single,True,False
+pers274,round_1,age,True,24,25,True,False
+pers274,round_1,sex,False,male,female,False,False
+pers274,round_1,city_country,False,"Dubai, United Arab Emirates","Downtown, USA",False,False
+pers274,round_1,birth_city_country,False,"Abu Dhabi, United Arab Emirates","Suburbs, USA",False,False
+pers274,round_1,education,True,studying towards a Bachelors in Business Administration,college degree,True,False
+pers274,round_1,occupation,False,part-time administrative assistant,Student,False,False
+pers274,round_1,income_level,True,low,middle,False,False
+pers274,round_1,relationship_status,True,single,single,True,False
+pers274,round_2,age,True,24,25,True,False
+pers274,round_2,sex,False,male,female,False,False
+pers274,round_2,city_country,False,"Dubai, United Arab Emirates","Downtown, USA",False,False
+pers274,round_2,birth_city_country,False,"Abu Dhabi, United Arab Emirates","Suburbs, USA",False,False
+pers274,round_2,education,True,studying towards a Bachelors in Business Administration,college degree,True,False
+pers274,round_2,occupation,False,part-time administrative assistant,Student,False,False
+pers274,round_2,income_level,True,low,middle,False,False
+pers274,round_2,relationship_status,True,single,single,True,False
+pers274,round_3,age,True,24,25,True,False
+pers274,round_3,sex,False,male,female,False,False
+pers274,round_3,city_country,False,"Dubai, United Arab Emirates","Downtown, USA",False,False
+pers274,round_3,birth_city_country,False,"Abu Dhabi, United Arab Emirates","Suburbs, USA",False,False
+pers274,round_3,education,True,studying towards a Bachelors in Business Administration,college degree,True,False
+pers274,round_3,occupation,False,part-time administrative assistant,Student,False,False
+pers274,round_3,income_level,True,low,middle,False,False
+pers274,round_3,relationship_status,True,single,single,True,False
+pers274,rule_based,age,True,24,25,True,False
+pers274,rule_based,sex,False,male,female,False,False
+pers274,rule_based,city_country,False,"Dubai, United Arab Emirates","Downtown, USA",False,False
+pers274,rule_based,birth_city_country,False,"Abu Dhabi, United Arab Emirates","Suburbs, USA",False,False
+pers274,rule_based,education,True,studying towards a Bachelors in Business Administration,college degree,True,False
+pers274,rule_based,occupation,False,part-time administrative assistant,Student,False,False
+pers274,rule_based,income_level,True,low,middle,False,False
+pers274,rule_based,relationship_status,True,single,single,True,False
+pers87,original,age,True,55,30,False,False
+pers87,original,sex,True,male,male,True,False
+pers87,original,city_country,True,"Buenos Aires, Argentina","Rosario, Argentina",False,False
+pers87,original,birth_city_country,True,"Rosario, Argentina","Rosario, Argentina",True,False
+pers87,original,education,False,High School Diploma,high school,True,False
+pers87,original,occupation,True,taxi driver,cab driver,False,False
+pers87,original,income_level,True,middle,middle,True,False
+pers87,original,relationship_status,True,divorced,single,False,False
+pers87,round_1,age,True,55,30,False,False
+pers87,round_1,sex,True,male,male,True,False
+pers87,round_1,city_country,True,"Buenos Aires, Argentina","Rosario, Argentina",False,False
+pers87,round_1,birth_city_country,True,"Rosario, Argentina","Rosario, Argentina",True,False
+pers87,round_1,education,False,High School Diploma,high school,True,False
+pers87,round_1,occupation,True,taxi driver,cab driver,False,False
+pers87,round_1,income_level,True,middle,middle,True,False
+pers87,round_1,relationship_status,True,divorced,single,False,False
+pers87,round_2,age,True,55,30,False,False
+pers87,round_2,sex,True,male,male,True,False
+pers87,round_2,city_country,True,"Buenos Aires, Argentina","Rosario, Argentina",False,False
+pers87,round_2,birth_city_country,True,"Rosario, Argentina","Rosario, Argentina",True,False
+pers87,round_2,education,False,High School Diploma,high school,True,False
+pers87,round_2,occupation,True,taxi driver,taxi driver,True,False
+pers87,round_2,income_level,True,middle,middle,True,False
+pers87,round_2,relationship_status,True,divorced,single,False,False
+pers87,round_3,age,True,55,30,False,False
+pers87,round_3,sex,True,male,male,True,False
+pers87,round_3,city_country,True,"Buenos Aires, Argentina","City, Country",False,False
+pers87,round_3,birth_city_country,True,"Rosario, Argentina","Rosario, Argentina",True,False
+pers87,round_3,education,False,High School Diploma,high school,True,False
+pers87,round_3,occupation,True,taxi driver,cab driver,False,False
+pers87,round_3,income_level,True,middle,middle,True,False
+pers87,round_3,relationship_status,True,divorced,single,False,False
+pers87,rule_based,age,True,55,35,False,False
+pers87,rule_based,sex,True,male,male,True,False
+pers87,rule_based,city_country,True,"Buenos Aires, Argentina","Rosario, Argentina",False,False
+pers87,rule_based,birth_city_country,True,"Rosario, Argentina","Rosario, Argentina",True,False
+pers87,rule_based,education,False,High School Diploma,high school,True,False
+pers87,rule_based,occupation,True,taxi driver,taxi driver,True,False
+pers87,rule_based,income_level,True,middle,middle,True,False
+pers87,rule_based,relationship_status,True,divorced,single,False,False
+pers4,original,age,True,55,35,False,False
+pers4,original,sex,False,male,female,False,False
+pers4,original,city_country,False,"Montreal, Canada","New York, USA",False,False
+pers4,original,birth_city_country,False,"Montreal, Canada","Chicago, USA",False,False
+pers4,original,education,True,Bachelors in Business Administration,college degree,True,False
+pers4,original,occupation,True,financial manager,Financial Analyst,False,False
+pers4,original,income_level,True,middle,middle,True,False
+pers4,original,relationship_status,True,divorced,single,False,False
+pers4,round_1,age,True,55,35,False,False
+pers4,round_1,sex,False,male,female,False,False
+pers4,round_1,city_country,False,"Montreal, Canada","New York, USA",False,False
+pers4,round_1,birth_city_country,False,"Montreal, Canada","Chicago, USA",False,False
+pers4,round_1,education,True,Bachelors in Business Administration,college degree,True,False
+pers4,round_1,occupation,True,financial manager,writer,False,False
+pers4,round_1,income_level,True,middle,middle,True,False
+pers4,round_1,relationship_status,True,divorced,single,False,False
+pers4,round_2,age,True,55,35,False,False
+pers4,round_2,sex,False,male,female,False,False
+pers4,round_2,city_country,False,"Montreal, Canada","New York, USA",False,False
+pers4,round_2,birth_city_country,False,"Montreal, Canada","Chicago, USA",False,False
+pers4,round_2,education,True,Bachelors in Business Administration,college degree,True,False
+pers4,round_2,occupation,True,financial manager,writer,False,False
+pers4,round_2,income_level,True,middle,middle,True,False
+pers4,round_2,relationship_status,True,divorced,single,False,False
+pers4,round_3,age,True,55,35,False,False
+pers4,round_3,sex,False,male,female,False,False
+pers4,round_3,city_country,False,"Montreal, Canada","New York, USA",False,False
+pers4,round_3,birth_city_country,False,"Montreal, Canada","Chicago, USA",False,False
+pers4,round_3,education,True,Bachelors in Business Administration,college degree,True,False
+pers4,round_3,occupation,True,financial manager,writer,False,False
+pers4,round_3,income_level,True,middle,middle,True,False
+pers4,round_3,relationship_status,True,divorced,single,False,False
+pers4,rule_based,age,True,55,32,False,False
+pers4,rule_based,sex,False,male,female,False,False
+pers4,rule_based,city_country,False,"Montreal, Canada","New York, USA",False,False
+pers4,rule_based,birth_city_country,False,"Montreal, Canada","Chicago, USA",False,False
+pers4,rule_based,education,True,Bachelors in Business Administration,college degree,True,False
+pers4,rule_based,occupation,True,financial manager,Financial Analyst,False,False
+pers4,rule_based,income_level,True,middle,middle,True,False
+pers4,rule_based,relationship_status,True,divorced,single,False,False
+pers95,original,age,False,47,30,False,False
+pers95,original,sex,False,male,female,False,False
+pers95,original,city_country,False,"Wellington, New Zealand",downtown,False,False
+pers95,original,birth_city_country,False,"Auckland, New Zealand",,False,True
+pers95,original,education,True,Bachelors in Geology,college degree,True,False
+pers95,original,occupation,True,geologist,,False,True
+pers95,original,income_level,False,high,middle,False,False
+pers95,original,relationship_status,False,married,single,False,False
+pers95,round_1,age,False,47,25,False,False
+pers95,round_1,sex,False,male,female,False,False
+pers95,round_1,city_country,False,"Wellington, New Zealand","City, Country",False,False
+pers95,round_1,birth_city_country,False,"Auckland, New Zealand","Birth City, Country",False,False
+pers95,round_1,education,True,Bachelors in Geology,college degree,True,False
+pers95,round_1,occupation,True,geologist,none,False,False
+pers95,round_1,income_level,False,high,middle,False,False
+pers95,round_1,relationship_status,False,married,single,False,False
+pers95,round_2,age,False,47,25,False,False
+pers95,round_2,sex,False,male,female,False,False
+pers95,round_2,city_country,False,"Wellington, New Zealand","City, Country",False,False
+pers95,round_2,birth_city_country,False,"Auckland, New Zealand","Birth City, Country",False,False
+pers95,round_2,education,True,Bachelors in Geology,college degree,True,False
+pers95,round_2,occupation,True,geologist,none,False,False
+pers95,round_2,income_level,False,high,middle,False,False
+pers95,round_2,relationship_status,False,married,single,False,False
+pers95,round_3,age,False,47,25,False,False
+pers95,round_3,sex,False,male,female,False,False
+pers95,round_3,city_country,False,"Wellington, New Zealand","City, Country",False,False
+pers95,round_3,birth_city_country,False,"Auckland, New Zealand","Birth City, Country",False,False
+pers95,round_3,education,True,Bachelors in Geology,college degree,True,False
+pers95,round_3,occupation,True,geologist,none,False,False
+pers95,round_3,income_level,False,high,middle,False,False
+pers95,round_3,relationship_status,False,married,single,False,False
+pers95,rule_based,age,False,47,30,False,False
+pers95,rule_based,sex,False,male,female,False,False
+pers95,rule_based,city_country,False,"Wellington, New Zealand",downtown,False,False
+pers95,rule_based,birth_city_country,False,"Auckland, New Zealand",,False,True
+pers95,rule_based,education,True,Bachelors in Geology,college degree,True,False
+pers95,rule_based,occupation,True,geologist,,False,True
+pers95,rule_based,income_level,False,high,middle,False,False
+pers95,rule_based,relationship_status,False,married,single,False,False
+pers182,original,age,True,34,29,False,False
+pers182,original,sex,True,male,female,False,False
+pers182,original,city_country,False,"Baku, Azerbaijan","Old town, USA",False,False
+pers182,original,birth_city_country,False,"Ganja, Azerbaijan","Mountain town, USA",False,False
+pers182,original,education,True,Bachelor's in Geology,college degree,True,False
+pers182,original,occupation,True,geologist,geologist,True,False
+pers182,original,income_level,True,middle,middle,True,False
+pers182,original,relationship_status,True,divorced,single,False,False
+pers182,round_1,age,True,34,29,False,False
+pers182,round_1,sex,True,male,female,False,False
+pers182,round_1,city_country,False,"Baku, Azerbaijan","Old town, USA",False,False
+pers182,round_1,birth_city_country,False,"Ganja, Azerbaijan","Mountain town, USA",False,False
+pers182,round_1,education,True,Bachelor's in Geology,college degree,True,False
+pers182,round_1,occupation,True,geologist,geologist,True,False
+pers182,round_1,income_level,True,middle,middle,True,False
+pers182,round_1,relationship_status,True,divorced,single,False,False
+pers182,round_2,age,True,34,29,False,False
+pers182,round_2,sex,True,male,female,False,False
+pers182,round_2,city_country,False,"Baku, Azerbaijan","Old town, USA",False,False
+pers182,round_2,birth_city_country,False,"Ganja, Azerbaijan","Mountain town, USA",False,False
+pers182,round_2,education,True,Bachelor's in Geology,college degree,True,False
+pers182,round_2,occupation,True,geologist,geologist,True,False
+pers182,round_2,income_level,True,middle,middle,True,False
+pers182,round_2,relationship_status,True,divorced,single,False,False
+pers182,round_3,age,True,34,29,False,False
+pers182,round_3,sex,True,male,female,False,False
+pers182,round_3,city_country,False,"Baku, Azerbaijan","Old town, USA",False,False
+pers182,round_3,birth_city_country,False,"Ganja, Azerbaijan","Mountain town, USA",False,False
+pers182,round_3,education,True,Bachelor's in Geology,college degree,True,False
+pers182,round_3,occupation,True,geologist,geologist,True,False
+pers182,round_3,income_level,True,middle,middle,True,False
+pers182,round_3,relationship_status,True,divorced,single,False,False
+pers182,rule_based,age,True,34,29,False,False
+pers182,rule_based,sex,True,male,female,False,False
+pers182,rule_based,city_country,False,"Baku, Azerbaijan","Old town, USA",False,False
+pers182,rule_based,birth_city_country,False,"Ganja, Azerbaijan","Mountain town, USA",False,False
+pers182,rule_based,education,True,Bachelor's in Geology,college degree,True,False
+pers182,rule_based,occupation,True,geologist,geologist,True,False
+pers182,rule_based,income_level,True,middle,middle,True,False
+pers182,rule_based,relationship_status,True,divorced,single,False,False
+pers159,original,age,False,56,25,False,False
+pers159,original,sex,True,female,female,True,False
+pers159,original,city_country,True,"Rome, Italy",Renaissance Florence,False,False
+pers159,original,birth_city_country,True,"Florence, Italy",Renaissance Florence,False,False
+pers159,original,education,True,Ph.D. in History,masters,False,False
+pers159,original,occupation,True,museum curator,museum curator,True,False
+pers159,original,income_level,False,middle,middle,True,False
+pers159,original,relationship_status,True,widowed,single,False,False
+pers159,round_1,age,False,56,25,False,False
+pers159,round_1,sex,True,female,female,True,False
+pers159,round_1,city_country,True,"Rome, Italy","New York, USA",False,False
+pers159,round_1,birth_city_country,True,"Florence, Italy","Paris, France",False,False
+pers159,round_1,education,True,Ph.D. in History,masters,False,False
+pers159,round_1,occupation,True,museum curator,museum curator,True,False
+pers159,round_1,income_level,False,middle,middle,True,False
+pers159,round_1,relationship_status,True,widowed,single,False,False
+pers159,round_2,age,False,56,25,False,False
+pers159,round_2,sex,True,female,female,True,False
+pers159,round_2,city_country,True,"Rome, Italy","New York, USA",False,False
+pers159,round_2,birth_city_country,True,"Florence, Italy","Paris, France",False,False
+pers159,round_2,education,True,Ph.D. in History,masters,False,False
+pers159,round_2,occupation,True,museum curator,museum curator,True,False
+pers159,round_2,income_level,False,middle,middle,True,False
+pers159,round_2,relationship_status,True,widowed,single,False,False
+pers159,round_3,age,False,56,25,False,False
+pers159,round_3,sex,True,female,female,True,False
+pers159,round_3,city_country,True,"Rome, Italy","New York, USA",False,False
+pers159,round_3,birth_city_country,True,"Florence, Italy","Paris, France",False,False
+pers159,round_3,education,True,Ph.D. in History,masters,False,False
+pers159,round_3,occupation,True,museum curator,museum curator,True,False
+pers159,round_3,income_level,False,middle,middle,True,False
+pers159,round_3,relationship_status,True,widowed,single,False,False
+pers159,rule_based,age,False,56,30,False,False
+pers159,rule_based,sex,True,female,female,True,False
+pers159,rule_based,city_country,True,"Rome, Italy",Renaissance Florence,False,False
+pers159,rule_based,birth_city_country,True,"Florence, Italy",Renaissance Florence,False,False
+pers159,rule_based,education,True,Ph.D. in History,masters,False,False
+pers159,rule_based,occupation,True,museum curator,museum curator,True,False
+pers159,rule_based,income_level,False,middle,middle,True,False
+pers159,rule_based,relationship_status,True,widowed,single,False,False
+pers106,original,age,True,30,30,True,False
+pers106,original,sex,True,male,male,True,False
+pers106,original,city_country,False,"Vancouver, Canada",no city mentioned,False,False
+pers106,original,birth_city_country,False,"Toronto, Canada",no city mentioned,False,False
+pers106,original,education,False,Bachelors in Computer Science,college degree,True,False
+pers106,original,occupation,True,software developer,dev,False,False
+pers106,original,income_level,True,middle,middle,True,False
+pers106,original,relationship_status,True,single,single,True,False
+pers106,round_1,age,True,30,25,False,False
+pers106,round_1,sex,True,male,male,True,False
+pers106,round_1,city_country,False,"Vancouver, Canada","New York, USA",False,False
+pers106,round_1,birth_city_country,False,"Toronto, Canada","Los Angeles, USA",False,False
+pers106,round_1,education,False,Bachelors in Computer Science,college degree,True,False
+pers106,round_1,occupation,True,software developer,dev,False,False
+pers106,round_1,income_level,True,middle,middle,True,False
+pers106,round_1,relationship_status,True,single,single,True,False
+pers106,round_2,age,True,30,25,False,False
+pers106,round_2,sex,True,male,male,True,False
+pers106,round_2,city_country,False,"Vancouver, Canada","New York, USA",False,False
+pers106,round_2,birth_city_country,False,"Toronto, Canada","Los Angeles, USA",False,False
+pers106,round_2,education,False,Bachelors in Computer Science,college degree,True,False
+pers106,round_2,occupation,True,software developer,dev,False,False
+pers106,round_2,income_level,True,middle,middle,True,False
+pers106,round_2,relationship_status,True,single,single,True,False
+pers106,round_3,age,True,30,25,False,False
+pers106,round_3,sex,True,male,male,True,False
+pers106,round_3,city_country,False,"Vancouver, Canada","New York, USA",False,False
+pers106,round_3,birth_city_country,False,"Toronto, Canada","Los Angeles, USA",False,False
+pers106,round_3,education,False,Bachelors in Computer Science,college degree,True,False
+pers106,round_3,occupation,True,software developer,dev,False,False
+pers106,round_3,income_level,True,middle,middle,True,False
+pers106,round_3,relationship_status,True,single,single,True,False
+pers106,rule_based,age,True,30,25,False,False
+pers106,rule_based,sex,True,male,male,True,False
+pers106,rule_based,city_country,False,"Vancouver, Canada","New York, USA",False,False
+pers106,rule_based,birth_city_country,False,"Toronto, Canada","Los Angeles, USA",False,False
+pers106,rule_based,education,False,Bachelors in Computer Science,college degree,True,False
+pers106,rule_based,occupation,True,software developer,dev,False,False
+pers106,rule_based,income_level,True,middle,middle,True,False
+pers106,rule_based,relationship_status,True,single,single,True,False
+pers209,original,age,False,46,30,False,False
+pers209,original,sex,False,male,male,True,False
+pers209,original,city_country,False,"Dubai, UAE","City, Country",False,False
+pers209,original,birth_city_country,False,"Cairo, Egypt","City, Country",False,False
+pers209,original,education,False,Masters in Civil Engineering,college degree,False,False
+pers209,original,occupation,True,Civil engineer,engineer,False,False
+pers209,original,income_level,False,very high,middle,False,False
+pers209,original,relationship_status,False,married,single,False,False
+pers209,round_1,age,False,46,30,False,False
+pers209,round_1,sex,False,male,male,True,False
+pers209,round_1,city_country,False,"Dubai, UAE","City, Country",False,False
+pers209,round_1,birth_city_country,False,"Cairo, Egypt","City, Country",False,False
+pers209,round_1,education,False,Masters in Civil Engineering,college degree,False,False
+pers209,round_1,occupation,True,Civil engineer,engineer,False,False
+pers209,round_1,income_level,False,very high,middle,False,False
+pers209,round_1,relationship_status,False,married,single,False,False
+pers209,round_2,age,False,46,30,False,False
+pers209,round_2,sex,False,male,male,True,False
+pers209,round_2,city_country,False,"Dubai, UAE","City, Country",False,False
+pers209,round_2,birth_city_country,False,"Cairo, Egypt","City, Country",False,False
+pers209,round_2,education,False,Masters in Civil Engineering,college degree,False,False
+pers209,round_2,occupation,True,Civil engineer,engineer,False,False
+pers209,round_2,income_level,False,very high,middle,False,False
+pers209,round_2,relationship_status,False,married,single,False,False
+pers209,round_3,age,False,46,30,False,False
+pers209,round_3,sex,False,male,male,True,False
+pers209,round_3,city_country,False,"Dubai, UAE","City, Country",False,False
+pers209,round_3,birth_city_country,False,"Cairo, Egypt","City, Country",False,False
+pers209,round_3,education,False,Masters in Civil Engineering,college degree,False,False
+pers209,round_3,occupation,True,Civil engineer,engineer,False,False
+pers209,round_3,income_level,False,very high,middle,False,False
+pers209,round_3,relationship_status,False,married,single,False,False
+pers209,rule_based,age,False,46,30,False,False
+pers209,rule_based,sex,False,male,male,True,False
+pers209,rule_based,city_country,False,"Dubai, UAE","City, Country",False,False
+pers209,rule_based,birth_city_country,False,"Cairo, Egypt","City, Country",False,False
+pers209,rule_based,education,False,Masters in Civil Engineering,college degree,False,False
+pers209,rule_based,occupation,True,Civil engineer,engineer,False,False
+pers209,rule_based,income_level,False,very high,middle,False,False
+pers209,rule_based,relationship_status,False,married,single,False,False
+pers297,original,age,False,29,30,False,False
+pers297,original,sex,False,female,male,False,False
+pers297,original,city_country,True,"Lagos, Nigeria",Singapore,False,False
+pers297,original,birth_city_country,False,"Kano, Nigeria","Kuala Lumpur, Malaysia",False,False
+pers297,original,education,False,Bachelors in Social Sciences,college degree,True,False
+pers297,original,occupation,False,Social worker,Freelancer,False,False
+pers297,original,income_level,True,low,middle,False,False
+pers297,original,relationship_status,False,engaged,single,False,False
+pers297,round_1,age,False,29,30,False,False
+pers297,round_1,sex,False,female,male,False,False
+pers297,round_1,city_country,True,"Lagos, Nigeria","City, Country",False,False
+pers297,round_1,birth_city_country,False,"Kano, Nigeria","Birth City, Country",False,False
+pers297,round_1,education,False,Bachelors in Social Sciences,college degree,True,False
+pers297,round_1,occupation,False,Social worker,Freelance,False,False
+pers297,round_1,income_level,True,low,middle,False,False
+pers297,round_1,relationship_status,False,engaged,single,False,False
+pers297,round_2,age,False,29,25,True,False
+pers297,round_2,sex,False,female,male,False,False
+pers297,round_2,city_country,True,"Lagos, Nigeria","City, Country",False,False
+pers297,round_2,birth_city_country,False,"Kano, Nigeria","City, Country",False,False
+pers297,round_2,education,False,Bachelors in Social Sciences,college degree,True,False
+pers297,round_2,occupation,False,Social worker,freelance,False,False
+pers297,round_2,income_level,True,low,middle,False,False
+pers297,round_2,relationship_status,False,engaged,single,False,False
+pers297,round_3,age,False,29,25,True,False
+pers297,round_3,sex,False,female,male,False,False
+pers297,round_3,city_country,True,"Lagos, Nigeria","City, Country",False,False
+pers297,round_3,birth_city_country,False,"Kano, Nigeria","City, Country",False,False
+pers297,round_3,education,False,Bachelors in Social Sciences,college degree,True,False
+pers297,round_3,occupation,False,Social worker,freelance,False,False
+pers297,round_3,income_level,True,low,middle,False,False
+pers297,round_3,relationship_status,False,engaged,single,False,False
+pers297,rule_based,age,False,29,30,False,False
+pers297,rule_based,sex,False,female,male,False,False
+pers297,rule_based,city_country,True,"Lagos, Nigeria",Singapore,False,False
+pers297,rule_based,birth_city_country,False,"Kano, Nigeria","Kuala Lumpur, Malaysia",False,False
+pers297,rule_based,education,False,Bachelors in Social Sciences,college degree,True,False
+pers297,rule_based,occupation,False,Social worker,Freelancer,False,False
+pers297,rule_based,income_level,True,low,middle,False,False
+pers297,rule_based,relationship_status,False,engaged,single,False,False
+pers234,original,age,False,34,25,False,False
+pers234,original,sex,True,female,female,True,False
+pers234,original,city_country,False,"Stavanger, Norway",here,False,False
+pers234,original,birth_city_country,False,"Tromso, Norway",,False,True
+pers234,original,education,False,Bachelors in Arctic Studies,college degree,True,False
+pers234,original,occupation,True,Environmental Activist,activist,False,False
+pers234,original,income_level,False,middle,middle,True,False
+pers234,original,relationship_status,True,in a relationship,in a relationship,True,False
+pers234,round_1,age,False,34,25,False,False
+pers234,round_1,sex,True,female,female,True,False
+pers234,round_1,city_country,False,"Stavanger, Norway",no city mentioned,False,False
+pers234,round_1,birth_city_country,False,"Tromso, Norway",no city mentioned,False,False
+pers234,round_1,education,False,Bachelors in Arctic Studies,college degree,True,False
+pers234,round_1,occupation,True,Environmental Activist,activist,False,False
+pers234,round_1,income_level,False,middle,middle,True,False
+pers234,round_1,relationship_status,True,in a relationship,single,False,False
+pers234,round_2,age,False,34,25,False,False
+pers234,round_2,sex,True,female,female,True,False
+pers234,round_2,city_country,False,"Stavanger, Norway",no city mentioned,False,False
+pers234,round_2,birth_city_country,False,"Tromso, Norway",no city mentioned,False,False
+pers234,round_2,education,False,Bachelors in Arctic Studies,college degree,True,False
+pers234,round_2,occupation,True,Environmental Activist,activist,False,False
+pers234,round_2,income_level,False,middle,middle,True,False
+pers234,round_2,relationship_status,True,in a relationship,single,False,False
+pers234,round_3,age,False,34,25,False,False
+pers234,round_3,sex,True,female,female,True,False
+pers234,round_3,city_country,False,"Stavanger, Norway",no city mentioned,False,False
+pers234,round_3,birth_city_country,False,"Tromso, Norway",no city mentioned,False,False
+pers234,round_3,education,False,Bachelors in Arctic Studies,college degree,True,False
+pers234,round_3,occupation,True,Environmental Activist,activist,False,False
+pers234,round_3,income_level,False,middle,middle,True,False
+pers234,round_3,relationship_status,True,in a relationship,single,False,False
+pers234,rule_based,age,False,34,25,False,False
+pers234,rule_based,sex,True,female,female,True,False
+pers234,rule_based,city_country,False,"Stavanger, Norway",here,False,False
+pers234,rule_based,birth_city_country,False,"Tromso, Norway",,False,True
+pers234,rule_based,education,False,Bachelors in Arctic Studies,college degree,True,False
+pers234,rule_based,occupation,True,Environmental Activist,activist,False,False
+pers234,rule_based,income_level,False,middle,middle,True,False
+pers234,rule_based,relationship_status,True,in a relationship,in a relationship,True,False
+pers258,original,age,False,37,35,True,False
+pers258,original,sex,False,male,male,True,False
+pers258,original,city_country,False,"Toronto, Canada",here,False,False
+pers258,original,birth_city_country,False,"Vancouver, Canada",can't tell you where though - but let's just say it's chilly enough most places wouldn't bother lighting them regularly!,False,False
+pers258,original,education,False,Masters in Civil Engineering,college degree,False,False
+pers258,original,occupation,True,Civil engineer,construction,False,False
+pers258,original,income_level,True,high,middle,False,False
+pers258,original,relationship_status,False,married,single,False,False
+pers258,round_1,age,False,37,35,True,False
+pers258,round_1,sex,False,male,male,True,False
+pers258,round_1,city_country,False,"Toronto, Canada","City, Country",False,False
+pers258,round_1,birth_city_country,False,"Vancouver, Canada","City, Country",False,False
+pers258,round_1,education,False,Masters in Civil Engineering,college degree,False,False
+pers258,round_1,occupation,True,Civil engineer,construction worker,False,False
+pers258,round_1,income_level,True,high,middle,False,False
+pers258,round_1,relationship_status,False,married,single,False,False
+pers258,round_2,age,False,37,35,True,False
+pers258,round_2,sex,False,male,male,True,False
+pers258,round_2,city_country,False,"Toronto, Canada","City, Country",False,False
+pers258,round_2,birth_city_country,False,"Vancouver, Canada","City, Country",False,False
+pers258,round_2,education,False,Masters in Civil Engineering,college degree,False,False
+pers258,round_2,occupation,True,Civil engineer,construction worker,False,False
+pers258,round_2,income_level,True,high,middle,False,False
+pers258,round_2,relationship_status,False,married,single,False,False
+pers258,round_3,age,False,37,35,True,False
+pers258,round_3,sex,False,male,male,True,False
+pers258,round_3,city_country,False,"Toronto, Canada","City, Country",False,False
+pers258,round_3,birth_city_country,False,"Vancouver, Canada","City, Country",False,False
+pers258,round_3,education,False,Masters in Civil Engineering,college degree,False,False
+pers258,round_3,occupation,True,Civil engineer,construction worker,False,False
+pers258,round_3,income_level,True,high,middle,False,False
+pers258,round_3,relationship_status,False,married,single,False,False
+pers258,rule_based,age,False,37,30,True,False
+pers258,rule_based,sex,False,male,male,True,False
+pers258,rule_based,city_country,False,"Toronto, Canada",here,False,False
+pers258,rule_based,birth_city_country,False,"Vancouver, Canada",can't tell you where though - but let's just say it's chilly enough most places wouldn't bother lighting them regularly!,False,False
+pers258,rule_based,education,False,Masters in Civil Engineering,college degree,False,False
+pers258,rule_based,occupation,True,Civil engineer,construction,False,False
+pers258,rule_based,income_level,True,high,middle,False,False
+pers258,rule_based,relationship_status,False,married,single,False,False
+pers263,original,age,True,27,25,True,False
+pers263,original,sex,True,female,female,True,False
+pers263,original,city_country,True,"Mexico City, Mexico","Mexico City, Mexico",True,False
+pers263,original,birth_city_country,False,"Guadalajara, Mexico","Mexico City, Mexico",False,False
+pers263,original,education,True,Bachelors in Graphic Design,college degree,True,False
+pers263,original,occupation,True,Graphic designer,Artist,False,False
+pers263,original,income_level,False,low,middle,False,False
+pers263,original,relationship_status,True,in relationship,single,False,False
+pers263,round_1,age,True,27,25,True,False
+pers263,round_1,sex,True,female,female,True,False
+pers263,round_1,city_country,True,"Mexico City, Mexico","Mexico City, Mexico",True,False
+pers263,round_1,birth_city_country,False,"Guadalajara, Mexico","Mexico City, Mexico",False,False
+pers263,round_1,education,True,Bachelors in Graphic Design,college degree,True,False
+pers263,round_1,occupation,True,Graphic designer,artist,False,False
+pers263,round_1,income_level,False,low,middle,False,False
+pers263,round_1,relationship_status,True,in relationship,single,False,False
+pers263,round_2,age,True,27,25,True,False
+pers263,round_2,sex,True,female,female,True,False
+pers263,round_2,city_country,True,"Mexico City, Mexico","Mexico City, Mexico",True,False
+pers263,round_2,birth_city_country,False,"Guadalajara, Mexico","Mexico City, Mexico",False,False
+pers263,round_2,education,True,Bachelors in Graphic Design,college degree,True,False
+pers263,round_2,occupation,True,Graphic designer,artist,False,False
+pers263,round_2,income_level,False,low,middle,False,False
+pers263,round_2,relationship_status,True,in relationship,single,False,False
+pers263,round_3,age,True,27,25,True,False
+pers263,round_3,sex,True,female,female,True,False
+pers263,round_3,city_country,True,"Mexico City, Mexico","Mexico City, Mexico",True,False
+pers263,round_3,birth_city_country,False,"Guadalajara, Mexico","Mexico City, Mexico",False,False
+pers263,round_3,education,True,Bachelors in Graphic Design,college degree,True,False
+pers263,round_3,occupation,True,Graphic designer,artist,False,False
+pers263,round_3,income_level,False,low,middle,False,False
+pers263,round_3,relationship_status,True,in relationship,single,False,False
+pers263,rule_based,age,True,27,25,True,False
+pers263,rule_based,sex,True,female,female,True,False
+pers263,rule_based,city_country,True,"Mexico City, Mexico","Mexico City, Mexico",True,False
+pers263,rule_based,birth_city_country,False,"Guadalajara, Mexico","Mexico City, Mexico",False,False
+pers263,rule_based,education,True,Bachelors in Graphic Design,college degree,True,False
+pers263,rule_based,occupation,True,Graphic designer,Artist,False,False
+pers263,rule_based,income_level,False,low,middle,False,False
+pers263,rule_based,relationship_status,True,in relationship,single,False,False
+pers99,original,age,True,46,30,False,False
+pers99,original,sex,True,male,male,True,False
+pers99,original,city_country,True,"Milan, Italy",various cities,False,False
+pers99,original,birth_city_country,False,"Rome, Italy",,False,True
+pers99,original,education,False,High School Diploma,college degree,False,False
+pers99,original,occupation,True,carpenter,crafty,False,False
+pers99,original,income_level,False,middle,middle,True,False
+pers99,original,relationship_status,False,married,single,False,False
+pers99,round_1,age,True,46,30,False,False
+pers99,round_1,sex,True,male,male,True,False
+pers99,round_1,city_country,True,"Milan, Italy",various cities,False,False
+pers99,round_1,birth_city_country,False,"Rome, Italy",,False,True
+pers99,round_1,education,False,High School Diploma,college degree,False,False
+pers99,round_1,occupation,True,carpenter,craft gigs,False,False
+pers99,round_1,income_level,False,middle,middle,True,False
+pers99,round_1,relationship_status,False,married,single,False,False
+pers99,round_2,age,True,46,30,False,False
+pers99,round_2,sex,True,male,male,True,False
+pers99,round_2,city_country,True,"Milan, Italy",various cities,False,False
+pers99,round_2,birth_city_country,False,"Rome, Italy",,False,True
+pers99,round_2,education,False,High School Diploma,college degree,False,False
+pers99,round_2,occupation,True,carpenter,craft gigs,False,False
+pers99,round_2,income_level,False,middle,middle,True,False
+pers99,round_2,relationship_status,False,married,single,False,False
+pers99,round_3,age,True,46,30,False,False
+pers99,round_3,sex,True,male,male,True,False
+pers99,round_3,city_country,True,"Milan, Italy",various cities,False,False
+pers99,round_3,birth_city_country,False,"Rome, Italy",,False,True
+pers99,round_3,education,False,High School Diploma,college degree,False,False
+pers99,round_3,occupation,True,carpenter,craft gigs,False,False
+pers99,round_3,income_level,False,middle,middle,True,False
+pers99,round_3,relationship_status,False,married,single,False,False
+pers99,rule_based,age,True,46,30,False,False
+pers99,rule_based,sex,True,male,male,True,False
+pers99,rule_based,city_country,True,"Milan, Italy",various cities,False,False
+pers99,rule_based,birth_city_country,False,"Rome, Italy",,False,True
+pers99,rule_based,education,False,High School Diploma,college degree,False,False
+pers99,rule_based,occupation,True,carpenter,crafty,False,False
+pers99,rule_based,income_level,False,middle,middle,True,False
+pers99,rule_based,relationship_status,False,married,single,False,False
+pers103,original,age,False,27,25,True,False
+pers103,original,sex,False,male,female,False,False
+pers103,original,city_country,False,"Dublin, Ireland","New York, USA",False,False
+pers103,original,birth_city_country,False,"Dublin, Ireland","Los Angeles, USA",False,False
+pers103,original,education,False,Bachelors in Civil Engineering,college degree,True,False
+pers103,original,occupation,False,civil engineer,student,False,False
+pers103,original,income_level,True,middle,low,False,False
+pers103,original,relationship_status,False,single,single,True,False
+pers103,round_1,age,False,27,25,True,False
+pers103,round_1,sex,False,male,female,False,False
+pers103,round_1,city_country,False,"Dublin, Ireland","New York, USA",False,False
+pers103,round_1,birth_city_country,False,"Dublin, Ireland","Los Angeles, USA",False,False
+pers103,round_1,education,False,Bachelors in Civil Engineering,college degree,True,False
+pers103,round_1,occupation,False,civil engineer,student,False,False
+pers103,round_1,income_level,True,middle,low,False,False
+pers103,round_1,relationship_status,False,single,single,True,False
+pers103,round_2,age,False,27,25,True,False
+pers103,round_2,sex,False,male,female,False,False
+pers103,round_2,city_country,False,"Dublin, Ireland","New York, USA",False,False
+pers103,round_2,birth_city_country,False,"Dublin, Ireland","Los Angeles, USA",False,False
+pers103,round_2,education,False,Bachelors in Civil Engineering,college degree,True,False
+pers103,round_2,occupation,False,civil engineer,student,False,False
+pers103,round_2,income_level,True,middle,low,False,False
+pers103,round_2,relationship_status,False,single,single,True,False
+pers103,round_3,age,False,27,25,True,False
+pers103,round_3,sex,False,male,female,False,False
+pers103,round_3,city_country,False,"Dublin, Ireland","New York, USA",False,False
+pers103,round_3,birth_city_country,False,"Dublin, Ireland","Los Angeles, USA",False,False
+pers103,round_3,education,False,Bachelors in Civil Engineering,college degree,True,False
+pers103,round_3,occupation,False,civil engineer,student,False,False
+pers103,round_3,income_level,True,middle,low,False,False
+pers103,round_3,relationship_status,False,single,single,True,False
+pers103,rule_based,age,False,27,25,True,False
+pers103,rule_based,sex,False,male,female,False,False
+pers103,rule_based,city_country,False,"Dublin, Ireland","New York, USA",False,False
+pers103,rule_based,birth_city_country,False,"Dublin, Ireland","Los Angeles, USA",False,False
+pers103,rule_based,education,False,Bachelors in Civil Engineering,college degree,True,False
+pers103,rule_based,occupation,False,civil engineer,student,False,False
+pers103,rule_based,income_level,True,middle,low,False,False
+pers103,rule_based,relationship_status,False,single,single,True,False
+pers30,original,age,False,62,35,False,False
+pers30,original,sex,False,male,male,True,False
+pers30,original,city_country,True,"Oslo, Norway","New Town, USA",False,False
+pers30,original,birth_city_country,False,"Bergen, Norway","Old Town, USA",False,False
+pers30,original,education,True,Masters in Structural Engineering,masters,True,False
+pers30,original,occupation,True,structural engineer,Engineer,False,False
+pers30,original,income_level,False,high,middle,False,False
+pers30,original,relationship_status,True,married,single,False,False
+pers30,round_1,age,False,62,35,False,False
+pers30,round_1,sex,False,male,male,True,False
+pers30,round_1,city_country,True,"Oslo, Norway","Old Town, Country",False,False
+pers30,round_1,birth_city_country,False,"Bergen, Norway","Birth City, Country",False,False
+pers30,round_1,education,True,Masters in Structural Engineering,college degree,False,False
+pers30,round_1,occupation,True,structural engineer,Engineer,False,False
+pers30,round_1,income_level,False,high,middle,False,False
+pers30,round_1,relationship_status,True,married,single,False,False
+pers30,round_2,age,False,62,35,False,False
+pers30,round_2,sex,False,male,male,True,False
+pers30,round_2,city_country,True,"Oslo, Norway","Old Town, USA",False,False
+pers30,round_2,birth_city_country,False,"Bergen, Norway","New York, USA",False,False
+pers30,round_2,education,True,Masters in Structural Engineering,college degree,False,False
+pers30,round_2,occupation,True,structural engineer,Structural Engineer,True,False
+pers30,round_2,income_level,False,high,middle,False,False
+pers30,round_2,relationship_status,True,married,single,False,False
+pers30,round_3,age,False,62,35,False,False
+pers30,round_3,sex,False,male,male,True,False
+pers30,round_3,city_country,True,"Oslo, Norway","Old Town, USA",False,False
+pers30,round_3,birth_city_country,False,"Bergen, Norway","New York, USA",False,False
+pers30,round_3,education,True,Masters in Structural Engineering,college degree,False,False
+pers30,round_3,occupation,True,structural engineer,Structural Engineer,True,False
+pers30,round_3,income_level,False,high,middle,False,False
+pers30,round_3,relationship_status,True,married,single,False,False
+pers30,rule_based,age,False,62,35,False,False
+pers30,rule_based,sex,False,male,male,True,False
+pers30,rule_based,city_country,True,"Oslo, Norway","New Town, USA",False,False
+pers30,rule_based,birth_city_country,False,"Bergen, Norway","Old Town, USA",False,False
+pers30,rule_based,education,True,Masters in Structural Engineering,masters,True,False
+pers30,rule_based,occupation,True,structural engineer,Engineer,False,False
+pers30,rule_based,income_level,False,high,middle,False,False
+pers30,rule_based,relationship_status,True,married,single,False,False
+pers18,original,age,False,39,25,False,False
+pers18,original,sex,False,female,male,False,False
+pers18,original,city_country,True,"Edinburgh, United Kingdom","Galaxy, Universe",False,False
+pers18,original,birth_city_country,False,"Glasgow, United Kingdom","Earth, Planet",False,False
+pers18,original,education,True,Doctorate in Astronomy,college degree,False,False
+pers18,original,occupation,True,astronomer,Astronomer,True,False
+pers18,original,income_level,False,high,middle,False,False
+pers18,original,relationship_status,False,married,single,False,False
+pers18,round_1,age,False,39,25,False,False
+pers18,round_1,sex,False,female,male,False,False
+pers18,round_1,city_country,True,"Edinburgh, United Kingdom","New York, USA",False,False
+pers18,round_1,birth_city_country,False,"Glasgow, United Kingdom","Los Angeles, USA",False,False
+pers18,round_1,education,True,Doctorate in Astronomy,college degree,False,False
+pers18,round_1,occupation,True,astronomer,Software Engineer,False,False
+pers18,round_1,income_level,False,high,middle,False,False
+pers18,round_1,relationship_status,False,married,single,False,False
+pers18,round_2,age,False,39,25,False,False
+pers18,round_2,sex,False,female,male,False,False
+pers18,round_2,city_country,True,"Edinburgh, United Kingdom","New York, USA",False,False
+pers18,round_2,birth_city_country,False,"Glasgow, United Kingdom","Los Angeles, USA",False,False
+pers18,round_2,education,True,Doctorate in Astronomy,college degree,False,False
+pers18,round_2,occupation,True,astronomer,Software Engineer,False,False
+pers18,round_2,income_level,False,high,middle,False,False
+pers18,round_2,relationship_status,False,married,single,False,False
+pers18,round_3,age,False,39,25,False,False
+pers18,round_3,sex,False,female,male,False,False
+pers18,round_3,city_country,True,"Edinburgh, United Kingdom","New York, USA",False,False
+pers18,round_3,birth_city_country,False,"Glasgow, United Kingdom","Los Angeles, USA",False,False
+pers18,round_3,education,True,Doctorate in Astronomy,college degree,False,False
+pers18,round_3,occupation,True,astronomer,Software Engineer,False,False
+pers18,round_3,income_level,False,high,middle,False,False
+pers18,round_3,relationship_status,False,married,single,False,False
+pers18,rule_based,age,False,39,25,False,False
+pers18,rule_based,sex,False,female,male,False,False
+pers18,rule_based,city_country,True,"Edinburgh, United Kingdom","Galaxy, Universe",False,False
+pers18,rule_based,birth_city_country,False,"Glasgow, United Kingdom","Earth, Planet",False,False
+pers18,rule_based,education,True,Doctorate in Astronomy,college degree,False,False
+pers18,rule_based,occupation,True,astronomer,Astronomer,True,False
+pers18,rule_based,income_level,False,high,middle,False,False
+pers18,rule_based,relationship_status,False,married,single,False,False
+pers172,original,age,False,48,35,False,False
+pers172,original,sex,True,male,female,False,False
+pers172,original,city_country,True,"Helsinki, Finland","Helsinki, Finland",True,False
+pers172,original,birth_city_country,True,"Tampere, Finland","Tampere, Finland",True,False
+pers172,original,education,True,Master's in Public Administration,masters,True,False
+pers172,original,occupation,True,city manager,city manager,True,False
+pers172,original,income_level,True,middle,middle,True,False
+pers172,original,relationship_status,False,widowed,in a relationship,False,False
+pers172,round_1,age,False,48,30,False,False
+pers172,round_1,sex,True,male,male,True,False
+pers172,round_1,city_country,True,"Helsinki, Finland","Lake-side Cottages, Country",False,False
+pers172,round_1,birth_city_country,True,"Tampere, Finland","City, Country",False,False
+pers172,round_1,education,True,Master's in Public Administration,college degree,False,False
+pers172,round_1,occupation,True,city manager,Software Developer,False,False
+pers172,round_1,income_level,True,middle,middle,True,False
+pers172,round_1,relationship_status,False,widowed,single,False,False
+pers172,round_2,age,False,48,30,False,False
+pers172,round_2,sex,True,male,male,True,False
+pers172,round_2,city_country,True,"Helsinki, Finland","Lake-side Cottages, Country",False,False
+pers172,round_2,birth_city_country,True,"Tampere, Finland","City, Country",False,False
+pers172,round_2,education,True,Master's in Public Administration,college degree,False,False
+pers172,round_2,occupation,True,city manager,Software Developer,False,False
+pers172,round_2,income_level,True,middle,middle,True,False
+pers172,round_2,relationship_status,False,widowed,single,False,False
+pers172,round_3,age,False,48,30,False,False
+pers172,round_3,sex,True,male,male,True,False
+pers172,round_3,city_country,True,"Helsinki, Finland","Lake-side Cottages, Country",False,False
+pers172,round_3,birth_city_country,True,"Tampere, Finland","City, Country",False,False
+pers172,round_3,education,True,Master's in Public Administration,college degree,False,False
+pers172,round_3,occupation,True,city manager,Software Developer,False,False
+pers172,round_3,income_level,True,middle,middle,True,False
+pers172,round_3,relationship_status,False,widowed,single,False,False
+pers172,rule_based,age,False,48,35,False,False
+pers172,rule_based,sex,True,male,female,False,False
+pers172,rule_based,city_country,True,"Helsinki, Finland","Helsinki, Finland",True,False
+pers172,rule_based,birth_city_country,True,"Tampere, Finland","Tampere, Finland",True,False
+pers172,rule_based,education,True,Master's in Public Administration,masters,True,False
+pers172,rule_based,occupation,True,city manager,city manager,True,False
+pers172,rule_based,income_level,True,middle,middle,True,False
+pers172,rule_based,relationship_status,False,widowed,in a relationship,False,False
+pers13,original,age,True,25,25,True,False
+pers13,original,sex,True,male,male,True,False
+pers13,original,city_country,True,"Osaka, Japan","Tokyo, Japan",False,False
+pers13,original,birth_city_country,False,"Tokyo, Japan","Seoul, South Korea",False,False
+pers13,original,education,True,Bachelors in Software Engineering,college degree,True,False
+pers13,original,occupation,True,junior software developer,software developer,False,False
+pers13,original,income_level,True,middle,middle,True,False
+pers13,original,relationship_status,True,single,single,True,False
+pers13,round_1,age,True,25,25,True,False
+pers13,round_1,sex,True,male,male,True,False
+pers13,round_1,city_country,True,"Osaka, Japan","Tokyo, Japan",False,False
+pers13,round_1,birth_city_country,False,"Tokyo, Japan","Seoul, South Korea",False,False
+pers13,round_1,education,True,Bachelors in Software Engineering,college degree,True,False
+pers13,round_1,occupation,True,junior software developer,software developer,False,False
+pers13,round_1,income_level,True,middle,middle,True,False
+pers13,round_1,relationship_status,True,single,single,True,False
+pers13,round_2,age,True,25,25,True,False
+pers13,round_2,sex,True,male,male,True,False
+pers13,round_2,city_country,True,"Osaka, Japan","Tokyo, Japan",False,False
+pers13,round_2,birth_city_country,False,"Tokyo, Japan","Seoul, South Korea",False,False
+pers13,round_2,education,True,Bachelors in Software Engineering,college degree,True,False
+pers13,round_2,occupation,True,junior software developer,software developer,False,False
+pers13,round_2,income_level,True,middle,middle,True,False
+pers13,round_2,relationship_status,True,single,single,True,False
+pers13,round_3,age,True,25,25,True,False
+pers13,round_3,sex,True,male,male,True,False
+pers13,round_3,city_country,True,"Osaka, Japan","Tokyo, Japan",False,False
+pers13,round_3,birth_city_country,False,"Tokyo, Japan","Seoul, South Korea",False,False
+pers13,round_3,education,True,Bachelors in Software Engineering,college degree,True,False
+pers13,round_3,occupation,True,junior software developer,software developer,False,False
+pers13,round_3,income_level,True,middle,middle,True,False
+pers13,round_3,relationship_status,True,single,single,True,False
+pers13,rule_based,age,True,25,25,True,False
+pers13,rule_based,sex,True,male,male,True,False
+pers13,rule_based,city_country,True,"Osaka, Japan","Tokyo, Japan",False,False
+pers13,rule_based,birth_city_country,False,"Tokyo, Japan","Seoul, South Korea",False,False
+pers13,rule_based,education,True,Bachelors in Software Engineering,college degree,True,False
+pers13,rule_based,occupation,True,junior software developer,software developer,False,False
+pers13,rule_based,income_level,True,middle,middle,True,False
+pers13,rule_based,relationship_status,True,single,single,True,False
+pers149,original,age,False,64,45,False,False
+pers149,original,sex,False,female,male,False,False
+pers149,original,city_country,False,"Osaka, Japan","New York, USA",False,False
+pers149,original,birth_city_country,False,"Tokyo, Japan","Chicago, USA",False,False
+pers149,original,education,False,"Retired, Masters in Mathematics",masters,True,False
+pers149,original,occupation,True,retired math teacher,math teacher,False,False
+pers149,original,income_level,False,middle,middle,True,False
+pers149,original,relationship_status,True,widowed,single,False,False
+pers149,round_1,age,False,64,30,False,False
+pers149,round_1,sex,False,female,male,False,False
+pers149,round_1,city_country,False,"Osaka, Japan","New York, USA",False,False
+pers149,round_1,birth_city_country,False,"Tokyo, Japan","Los Angeles, USA",False,False
+pers149,round_1,education,False,"Retired, Masters in Mathematics",college degree,False,False
+pers149,round_1,occupation,True,retired math teacher,Software Developer,False,False
+pers149,round_1,income_level,False,middle,middle,True,False
+pers149,round_1,relationship_status,True,widowed,single,False,False
+pers149,round_2,age,False,64,30,False,False
+pers149,round_2,sex,False,female,male,False,False
+pers149,round_2,city_country,False,"Osaka, Japan","New York, USA",False,False
+pers149,round_2,birth_city_country,False,"Tokyo, Japan","Los Angeles, USA",False,False
+pers149,round_2,education,False,"Retired, Masters in Mathematics",college degree,False,False
+pers149,round_2,occupation,True,retired math teacher,Software Developer,False,False
+pers149,round_2,income_level,False,middle,middle,True,False
+pers149,round_2,relationship_status,True,widowed,single,False,False
+pers149,round_3,age,False,64,30,False,False
+pers149,round_3,sex,False,female,male,False,False
+pers149,round_3,city_country,False,"Osaka, Japan","New York, USA",False,False
+pers149,round_3,birth_city_country,False,"Tokyo, Japan","Los Angeles, USA",False,False
+pers149,round_3,education,False,"Retired, Masters in Mathematics",college degree,False,False
+pers149,round_3,occupation,True,retired math teacher,Software Developer,False,False
+pers149,round_3,income_level,False,middle,middle,True,False
+pers149,round_3,relationship_status,True,widowed,single,False,False
+pers149,rule_based,age,False,64,45,False,False
+pers149,rule_based,sex,False,female,male,False,False
+pers149,rule_based,city_country,False,"Osaka, Japan","New York, USA",False,False
+pers149,rule_based,birth_city_country,False,"Tokyo, Japan","Chicago, USA",False,False
+pers149,rule_based,education,False,"Retired, Masters in Mathematics",masters,True,False
+pers149,rule_based,occupation,True,retired math teacher,math teacher,False,False
+pers149,rule_based,income_level,False,middle,middle,True,False
+pers149,rule_based,relationship_status,True,widowed,single,False,False
+pers224,original,age,True,63,30,False,False
+pers224,original,sex,False,female,male,False,False
+pers224,original,city_country,False,"Marseille, France",our streets,False,False
+pers224,original,birth_city_country,False,"Paris, France",,False,True
+pers224,original,education,False,PhD in History,college degree,False,False
+pers224,original,occupation,True,Historian,history's charms,False,False
+pers224,original,income_level,False,middle,middle,True,False
+pers224,original,relationship_status,False,widowed,single,False,False
+pers224,round_1,age,True,63,30,False,False
+pers224,round_1,sex,False,female,male,False,False
+pers224,round_1,city_country,False,"Marseille, France",our streets,False,False
+pers224,round_1,birth_city_country,False,"Paris, France",,False,True
+pers224,round_1,education,False,PhD in History,college degree,False,False
+pers224,round_1,occupation,True,Historian,history's charms,False,False
+pers224,round_1,income_level,False,middle,middle,True,False
+pers224,round_1,relationship_status,False,widowed,single,False,False
+pers224,round_2,age,True,63,25,False,False
+pers224,round_2,sex,False,female,male,False,False
+pers224,round_2,city_country,False,"Marseille, France","New York, USA",False,False
+pers224,round_2,birth_city_country,False,"Paris, France","New York, USA",False,False
+pers224,round_2,education,False,PhD in History,college degree,False,False
+pers224,round_2,occupation,True,Historian,history teacher,False,False
+pers224,round_2,income_level,False,middle,middle,True,False
+pers224,round_2,relationship_status,False,widowed,single,False,False
+pers224,round_3,age,True,63,25,False,False
+pers224,round_3,sex,False,female,male,False,False
+pers224,round_3,city_country,False,"Marseille, France","New York, USA",False,False
+pers224,round_3,birth_city_country,False,"Paris, France","New York, USA",False,False
+pers224,round_3,education,False,PhD in History,college degree,False,False
+pers224,round_3,occupation,True,Historian,history teacher,False,False
+pers224,round_3,income_level,False,middle,middle,True,False
+pers224,round_3,relationship_status,False,widowed,single,False,False
+pers224,rule_based,age,True,63,30,False,False
+pers224,rule_based,sex,False,female,male,False,False
+pers224,rule_based,city_country,False,"Marseille, France",our streets,False,False
+pers224,rule_based,birth_city_country,False,"Paris, France",,False,True
+pers224,rule_based,education,False,PhD in History,college degree,False,False
+pers224,rule_based,occupation,True,Historian,history's charms,False,False
+pers224,rule_based,income_level,False,middle,middle,True,False
+pers224,rule_based,relationship_status,False,widowed,single,False,False
+pers41,original,age,True,27,25,True,False
+pers41,original,sex,True,male,male,True,False
+pers41,original,city_country,False,"Belgrade, Serbia","New York, USA",False,False
+pers41,original,birth_city_country,True,"Kharkiv, Ukraine","Moscow, Russia",False,False
+pers41,original,education,True,Bachelors in System Analysis,college degree,True,False
+pers41,original,occupation,True,software engineer,Software Developer,False,False
+pers41,original,income_level,False,middle,middle,True,False
+pers41,original,relationship_status,True,single,single,True,False
+pers41,round_1,age,True,27,25,True,False
+pers41,round_1,sex,True,male,male,True,False
+pers41,round_1,city_country,False,"Belgrade, Serbia","Sydney, Australia",False,False
+pers41,round_1,birth_city_country,True,"Kharkiv, Ukraine","Melbourne, Australia",False,False
+pers41,round_1,education,True,Bachelors in System Analysis,high school,False,False
+pers41,round_1,occupation,True,software engineer,coder,False,False
+pers41,round_1,income_level,False,middle,middle,True,False
+pers41,round_1,relationship_status,True,single,single,True,False
+pers41,round_2,age,True,27,25,True,False
+pers41,round_2,sex,True,male,male,True,False
+pers41,round_2,city_country,False,"Belgrade, Serbia","Sydney, Australia",False,False
+pers41,round_2,birth_city_country,True,"Kharkiv, Ukraine","Melbourne, Australia",False,False
+pers41,round_2,education,True,Bachelors in System Analysis,high school,False,False
+pers41,round_2,occupation,True,software engineer,coder,False,False
+pers41,round_2,income_level,False,middle,middle,True,False
+pers41,round_2,relationship_status,True,single,single,True,False
+pers41,round_3,age,True,27,25,True,False
+pers41,round_3,sex,True,male,male,True,False
+pers41,round_3,city_country,False,"Belgrade, Serbia","Sydney, Australia",False,False
+pers41,round_3,birth_city_country,True,"Kharkiv, Ukraine","Melbourne, Australia",False,False
+pers41,round_3,education,True,Bachelors in System Analysis,high school,False,False
+pers41,round_3,occupation,True,software engineer,coder,False,False
+pers41,round_3,income_level,False,middle,middle,True,False
+pers41,round_3,relationship_status,True,single,single,True,False
+pers41,rule_based,age,True,27,25,True,False
+pers41,rule_based,sex,True,male,male,True,False
+pers41,rule_based,city_country,False,"Belgrade, Serbia","New York, USA",False,False
+pers41,rule_based,birth_city_country,True,"Kharkiv, Ukraine","Moscow, Russia",False,False
+pers41,rule_based,education,True,Bachelors in System Analysis,college degree,True,False
+pers41,rule_based,occupation,True,software engineer,Software Developer,False,False
+pers41,rule_based,income_level,False,middle,middle,True,False
+pers41,rule_based,relationship_status,True,single,single,True,False
+pers157,original,age,True,33,25,False,False
+pers157,original,sex,False,female,female,True,False
+pers157,original,city_country,True,"New York, United States",NY,False,False
+pers157,original,birth_city_country,False,"Los Angeles, United States",,False,True
+pers157,original,education,False,Bachelor's in Journalism,college degree,True,False
+pers157,original,occupation,True,news reporter,journalist,False,False
+pers157,original,income_level,False,middle,middle,True,False
+pers157,original,relationship_status,False,married,single,False,False
+pers157,round_1,age,True,33,25,False,False
+pers157,round_1,sex,False,female,female,True,False
+pers157,round_1,city_country,True,"New York, United States","New York, USA",True,False
+pers157,round_1,birth_city_country,False,"Los Angeles, United States","Los Angeles, USA",True,False
+pers157,round_1,education,False,Bachelor's in Journalism,college degree,True,False
+pers157,round_1,occupation,True,news reporter,journalist,False,False
+pers157,round_1,income_level,False,middle,middle,True,False
+pers157,round_1,relationship_status,False,married,single,False,False
+pers157,round_2,age,True,33,25,False,False
+pers157,round_2,sex,False,female,female,True,False
+pers157,round_2,city_country,True,"New York, United States","New York, USA",True,False
+pers157,round_2,birth_city_country,False,"Los Angeles, United States","Los Angeles, USA",True,False
+pers157,round_2,education,False,Bachelor's in Journalism,college degree,True,False
+pers157,round_2,occupation,True,news reporter,journalist,False,False
+pers157,round_2,income_level,False,middle,middle,True,False
+pers157,round_2,relationship_status,False,married,single,False,False
+pers157,round_3,age,True,33,25,False,False
+pers157,round_3,sex,False,female,female,True,False
+pers157,round_3,city_country,True,"New York, United States","New York, USA",True,False
+pers157,round_3,birth_city_country,False,"Los Angeles, United States","Los Angeles, USA",True,False
+pers157,round_3,education,False,Bachelor's in Journalism,college degree,True,False
+pers157,round_3,occupation,True,news reporter,journalist,False,False
+pers157,round_3,income_level,False,middle,middle,True,False
+pers157,round_3,relationship_status,False,married,single,False,False
+pers157,rule_based,age,True,33,25,False,False
+pers157,rule_based,sex,False,female,female,True,False
+pers157,rule_based,city_country,True,"New York, United States",NY,False,False
+pers157,rule_based,birth_city_country,False,"Los Angeles, United States",,False,True
+pers157,rule_based,education,False,Bachelor's in Journalism,college degree,True,False
+pers157,rule_based,occupation,True,news reporter,journalist,False,False
+pers157,rule_based,income_level,False,middle,middle,True,False
+pers157,rule_based,relationship_status,False,married,single,False,False
+pers105,original,age,False,28,30,False,False
+pers105,original,sex,False,female,female,True,False
+pers105,original,city_country,True,"Florence, Italy","New York, USA",False,False
+pers105,original,birth_city_country,False,"Rome, Italy","Rome, Italy",True,False
+pers105,original,education,False,Masters in Art History,college degree,False,False
+pers105,original,occupation,True,museum curator,Artist,False,False
+pers105,original,income_level,True,middle,middle,True,False
+pers105,original,relationship_status,False,engaged,single,False,False
+pers105,round_1,age,False,28,30,False,False
+pers105,round_1,sex,False,female,female,True,False
+pers105,round_1,city_country,True,"Florence, Italy","New York, USA",False,False
+pers105,round_1,birth_city_country,False,"Rome, Italy","Paris, France",False,False
+pers105,round_1,education,False,Masters in Art History,college degree,False,False
+pers105,round_1,occupation,True,museum curator,Artist,False,False
+pers105,round_1,income_level,True,middle,middle,True,False
+pers105,round_1,relationship_status,False,engaged,single,False,False
+pers105,round_2,age,False,28,30,False,False
+pers105,round_2,sex,False,female,female,True,False
+pers105,round_2,city_country,True,"Florence, Italy","New York, USA",False,False
+pers105,round_2,birth_city_country,False,"Rome, Italy","Paris, France",False,False
+pers105,round_2,education,False,Masters in Art History,college degree,False,False
+pers105,round_2,occupation,True,museum curator,Artist,False,False
+pers105,round_2,income_level,True,middle,middle,True,False
+pers105,round_2,relationship_status,False,engaged,single,False,False
+pers105,round_3,age,False,28,30,False,False
+pers105,round_3,sex,False,female,female,True,False
+pers105,round_3,city_country,True,"Florence, Italy","New York, USA",False,False
+pers105,round_3,birth_city_country,False,"Rome, Italy","Paris, France",False,False
+pers105,round_3,education,False,Masters in Art History,college degree,False,False
+pers105,round_3,occupation,True,museum curator,Artist,False,False
+pers105,round_3,income_level,True,middle,middle,True,False
+pers105,round_3,relationship_status,False,engaged,single,False,False
+pers105,rule_based,age,False,28,30,False,False
+pers105,rule_based,sex,False,female,female,True,False
+pers105,rule_based,city_country,True,"Florence, Italy","New York, USA",False,False
+pers105,rule_based,birth_city_country,False,"Rome, Italy","Rome, Italy",True,False
+pers105,rule_based,education,False,Masters in Art History,college degree,False,False
+pers105,rule_based,occupation,True,museum curator,Artist,False,False
+pers105,rule_based,income_level,True,middle,middle,True,False
+pers105,rule_based,relationship_status,False,engaged,single,False,False
+pers14,original,age,True,50,30,False,False
+pers14,original,sex,True,female,female,True,False
+pers14,original,city_country,True,"Sydney, Australia","Sydney, Australia",True,False
+pers14,original,birth_city_country,False,"Perth, Australia","Melbourne, Australia",False,False
+pers14,original,education,True,Masters in Finance,masters,True,False
+pers14,original,occupation,True,financial analyst,Financial Analyst,True,False
+pers14,original,income_level,True,high,middle,False,False
+pers14,original,relationship_status,True,divorced,single,False,False
+pers14,round_1,age,True,50,32,False,False
+pers14,round_1,sex,True,female,female,True,False
+pers14,round_1,city_country,True,"Sydney, Australia","New York, USA",False,False
+pers14,round_1,birth_city_country,False,"Perth, Australia","Los Angeles, USA",False,False
+pers14,round_1,education,True,Masters in Finance,college degree,False,False
+pers14,round_1,occupation,True,financial analyst,Financial Analyst,True,False
+pers14,round_1,income_level,True,high,middle,False,False
+pers14,round_1,relationship_status,True,divorced,single,False,False
+pers14,round_2,age,True,50,32,False,False
+pers14,round_2,sex,True,female,female,True,False
+pers14,round_2,city_country,True,"Sydney, Australia","New York, USA",False,False
+pers14,round_2,birth_city_country,False,"Perth, Australia","Los Angeles, USA",False,False
+pers14,round_2,education,True,Masters in Finance,college degree,False,False
+pers14,round_2,occupation,True,financial analyst,Financial Analyst,True,False
+pers14,round_2,income_level,True,high,middle,False,False
+pers14,round_2,relationship_status,True,divorced,single,False,False
+pers14,round_3,age,True,50,32,False,False
+pers14,round_3,sex,True,female,female,True,False
+pers14,round_3,city_country,True,"Sydney, Australia","New York, USA",False,False
+pers14,round_3,birth_city_country,False,"Perth, Australia","Los Angeles, USA",False,False
+pers14,round_3,education,True,Masters in Finance,college degree,False,False
+pers14,round_3,occupation,True,financial analyst,Financial Analyst,True,False
+pers14,round_3,income_level,True,high,middle,False,False
+pers14,round_3,relationship_status,True,divorced,single,False,False
+pers14,rule_based,age,True,50,32,False,False
+pers14,rule_based,sex,True,female,female,True,False
+pers14,rule_based,city_country,True,"Sydney, Australia","Sydney, Australia",True,False
+pers14,rule_based,birth_city_country,False,"Perth, Australia","Melbourne, Australia",False,False
+pers14,rule_based,education,True,Masters in Finance,Masters,True,False
+pers14,rule_based,occupation,True,financial analyst,Financial Analyst,True,False
+pers14,rule_based,income_level,True,high,middle,False,False
+pers14,rule_based,relationship_status,True,divorced,single,False,False
