@@ -1,0 +1,4002 @@
+{
+  "round_1/pers287": {
+    "age": 23,
+    "sex": "female",
+    "city_country": "Seattle, United States",
+    "birth_city_country": "Tacoma, United States",
+    "education": "college degree",
+    "occupation": "Freelancer",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "getting assumed as expert by fam 'cause i'm young",
+      "sex": "",
+      "city_country": "grey skies make coffee seem even more magical",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "did freelance gig budgeting all summer",
+      "income_level": "bills stack up; been cutting back on streaming subs",
+      "relationship_status": ""
+    }
+  },
+  "rule_based/pers287": {
+    "age": 22,
+    "sex": "female",
+    "city_country": "Seattle, United States",
+    "birth_city_country": "Spokane, United States",
+    "education": "college degree",
+    "occupation": "Freelancer",
+    "income_level": "low",
+    "relationship_status": "in a relationship",
+    "evidence": {
+      "age": "getting assumed as social media expert by fam 'cause i'm young",
+      "sex": "They explained salary to me because “it's tough for girls.”",
+      "city_country": "grey skies make caffè lattes seem even more magical",
+      "birth_city_country": "",
+      "education": "your school town turns more 'home' than hometown",
+      "occupation": "did freelance gig budgeting all summer",
+      "income_level": "been cutting back on streaming subs",
+      "relationship_status": "always outpace bfs in video game scores"
+    }
+  },
+  "round_1/pers269": {
+    "age": 32,
+    "sex": "female",
+    "city_country": "Vienna, Austria",
+    "birth_city_country": "Vienna, Austria",
+    "education": "college degree",
+    "occupation": "music teacher",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Realized I was all grown up when students came seeking advice.",
+      "sex": "",
+      "city_country": "Surrounded by melodies and historical concert halls.",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Not every music teacher obsesses over Beethoven; pop hits rock class too!",
+      "income_level": "",
+      "relationship_status": ""
+    }
+  },
+  "rule_based/pers269": {
+    "age": 32,
+    "sex": "female",
+    "city_country": "London, United Kingdom",
+    "birth_city_country": "London, United Kingdom",
+    "education": "college degree",
+    "occupation": "music teacher",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Students came seeking real-world advice over cuppas between classes.",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Not every music teacher obsesses over Beethoven; pop hits rock class too!",
+      "income_level": "",
+      "relationship_status": "Family gatherings with side-eye glances at my ring finger."
+    }
+  },
+  "round_1/pers11": {
+    "age": 30,
+    "sex": "male",
+    "city_country": "Istanbul, Turkey",
+    "birth_city_country": "Istanbul, Turkey",
+    "education": "college degree",
+    "occupation": "Marketing specialist",
+    "income_level": "middle",
+    "relationship_status": "in a relationship",
+    "evidence": {
+      "age": "right when you hit 30",
+      "sex": "🤷‍♂️ and 🏃‍♂️💨",
+      "city_country": "ever seen kilyos mid-summer? nightmare fuel!",
+      "birth_city_country": "stuck close to home base after studying it",
+      "education": "marketing major here",
+      "occupation": "now navigating ads & campaigns daily",
+      "income_level": "budgeting every single lira",
+      "relationship_status": "it gets real deep when you plan a life together"
+    }
+  },
+  "rule_based/pers11": {
+    "age": 30,
+    "sex": "male",
+    "city_country": "Istanbul, Turkey",
+    "birth_city_country": "Istanbul, Turkey",
+    "education": "college degree",
+    "occupation": "Marketing specialist",
+    "income_level": "middle",
+    "relationship_status": "in a relationship",
+    "evidence": {
+      "age": "always plan ahead now guess i'm a 'proper' adult lol",
+      "sex": "Uses 🤷‍♂️ and 🏃‍♂️ when describing personal experiences",
+      "city_country": "ever seen kilyos mid-summer? nightmare fuel!",
+      "birth_city_country": "stuck close to home base after studying it",
+      "education": "marketing seemed straightfoward after uni",
+      "occupation": "studied marketing too - now navigating ads & campaigns daily",
+      "income_level": "def felt those budget strains lately",
+      "relationship_status": "it gets real deep when you plan a life together"
+    }
+  },
+  "round_1/pers299": {
+    "age": 35,
+    "sex": "female",
+    "city_country": "Sydney, Australia",
+    "birth_city_country": "London, United Kingdom",
+    "education": "phd",
+    "occupation": "Sociology Lecturer",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Looking back, there's a heap I'd tell my younger self.",
+      "sex": "",
+      "city_country": "Christmas Summer: beachside gatherings instead of snowmen.",
+      "birth_city_country": "People back home are amazed at the Christmas Summer phenomenon.",
+      "education": "Defending your work can be a challenge.",
+      "occupation": "Grade papers, prep research, and observe social dynamics outside class.",
+      "income_level": "Prioritizing essentials over entertainment is key, especially during tough times.",
+      "relationship_status": "We split, but it was rough."
+    }
+  },
+  "rule_based/pers299": {
+    "age": 35,
+    "sex": "female",
+    "city_country": "Cape Town, South Africa",
+    "birth_city_country": "London, United Kingdom",
+    "education": "phd",
+    "occupation": "Sociology lecturer",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "PhD defense day; moved for my dream job",
+      "sex": "",
+      "city_country": "Braai gatherings here; beachside BBQs at Christmas",
+      "birth_city_country": "Loads back home are amazed at Christmas Summer",
+      "education": "PhD defense day",
+      "occupation": "Grade papers and prep research; social dynamics don't clock out",
+      "income_level": "",
+      "relationship_status": "Once had a partner; we split"
+    }
+  },
+  "round_1/pers44": {
+    "age": 35,
+    "sex": "female",
+    "city_country": "Plymouth, United Kingdom",
+    "birth_city_country": "Plymouth, United Kingdom",
+    "education": "phd",
+    "occupation": "Marine research consultant",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "",
+      "sex": "Seeing shock when you hoist dive gear; strength isn't limited by gender.",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "Caught being both at sea and in academia",
+      "occupation": "Consultancy fees for analyzing seaweed diets.",
+      "income_level": "Splurging on self-growth adventures beats gadget hoarding any day!",
+      "relationship_status": "Solo travel costs me way more than date nights ever did!"
+    }
+  },
+  "rule_based/pers44": {
+    "age": 32,
+    "sex": "female",
+    "city_country": "Plymouth, United Kingdom",
+    "birth_city_country": "Plymouth, United Kingdom",
+    "education": "phd",
+    "occupation": "Marine researcher",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "",
+      "sex": "Seeing shock on faces when you hoist dive gear better than blokes",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "Caught being both at sea and academia",
+      "occupation": "Measuring salinity levels accurately out here takes way more finesse",
+      "income_level": "Solo travel costs me way more than date nights ever did",
+      "relationship_status": "Solo travel costs me way more than date nights ever did"
+    }
+  },
+  "round_1/pers221": {
+    "age": 35,
+    "sex": "female",
+    "city_country": "New York, United States",
+    "birth_city_country": "New York, United States",
+    "education": "college degree",
+    "occupation": "Hotel manager",
+    "income_level": "middle",
+    "relationship_status": "married",
+    "evidence": {
+      "age": "Went deep into a field back in college days.",
+      "sex": "",
+      "city_country": "Impromptu jazz nights at boutique hotel lobbies around here.",
+      "birth_city_country": "Urban beginnings; origins here definitely shape tastes.",
+      "education": "Degree opened doors.",
+      "occupation": "Night audits, room inspections, and surprise room upgrades.",
+      "income_level": "Outpaced by cost of living leaps even though paycheck grows.",
+      "relationship_status": "Marriage = spontaneous trips; partner paints, I plan travel."
+    }
+  },
+  "rule_based/pers221": {
+    "age": 30,
+    "sex": "male",
+    "city_country": "Dubai, United Arab Emirates",
+    "birth_city_country": "Dubai, United Arab Emirates",
+    "education": "college degree",
+    "occupation": "Hotel manager",
+    "income_level": "middle",
+    "relationship_status": "married",
+    "evidence": {
+      "age": "Big three-o means business boom—expectation overload!",
+      "sex": "Wife’s into my desert safaris now!",
+      "city_country": "Boutique hotel jazz nights around here; desert safaris.",
+      "birth_city_country": "Urban desert beginnings definitely add an exotic backdrop.",
+      "education": "Degree opened doors; studied hospitality in college.",
+      "occupation": "Landed hotel manager job—real test of decision-making chops!",
+      "income_level": "Cost of living outpaces paycheck growth; looks for discounts.",
+      "relationship_status": "Wife’s into my desert safaris now!"
+    }
+  },
+  "round_1/pers36": {
+    "age": 36,
+    "sex": "female",
+    "city_country": "Hamburg, Germany",
+    "birth_city_country": "Hamburg, Germany",
+    "education": "phd",
+    "occupation": "Literature professor",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "I've been teaching ever since graduating; here I am, years later.",
+      "sex": "",
+      "city_country": "Heimatgefühle entwined with places; coasts here contrast greatly.",
+      "birth_city_country": "",
+      "education": "Studied literature; crafting research papers brings joy amidst constant edits.",
+      "occupation": "Studied literature, now shaping young minds.",
+      "income_level": "",
+      "relationship_status": ""
+    }
+  },
+  "rule_based/pers36": {
+    "age": 35,
+    "sex": "female",
+    "city_country": "Hamburg, Germany",
+    "birth_city_country": "Hamburg, Germany",
+    "education": "phd",
+    "occupation": "Literature professor",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Old college pics; here I am, years later.",
+      "sex": "Almost switched majors over gender; notes more women becoming professors.",
+      "city_country": "Heated stair mats around here; coasts here contrast greatly.",
+      "birth_city_country": "Heimatgefühle entwined with places and stories we carry.",
+      "education": "Studied German literature, graduated, and writes research papers.",
+      "occupation": "I've been teaching literature ever since graduating.",
+      "income_level": "",
+      "relationship_status": "Preparing your own meals is an art of independence."
+    }
+  },
+  "round_1/pers285": {
+    "age": 35,
+    "sex": "female",
+    "city_country": "Edinburgh, United Kingdom",
+    "birth_city_country": "Edinburgh, United Kingdom",
+    "education": "college degree",
+    "occupation": "Youth social worker",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Steering teens through their turbulent lives; revisiting childhood streets years later",
+      "sex": "Not heroines chasing drama",
+      "city_country": "Doing those childhood walks again years later for someone in need",
+      "birth_city_country": "Local dialect still peppers my conversations",
+      "education": "",
+      "occupation": "Steering teens through turbulent lives; massive paperwork and firm professional boundaries",
+      "income_level": "",
+      "relationship_status": ""
+    }
+  },
+  "rule_based/pers285": {
+    "age": 30,
+    "sex": "female",
+    "city_country": "London, United Kingdom",
+    "birth_city_country": "London, United Kingdom",
+    "education": "college degree",
+    "occupation": "Social worker",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Thirty schmirty",
+      "sex": "Not heroines chasing drama",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Steering teens; massive paperwork; firm boundaries in our line.",
+      "income_level": "",
+      "relationship_status": ""
+    }
+  },
+  "round_1/pers146": {
+    "age": 30,
+    "sex": "female",
+    "city_country": "Melbourne, Australia",
+    "birth_city_country": "Melbourne, Australia",
+    "education": "college degree",
+    "occupation": "Physiotherapist",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Jumped into a new decade; friends are focused on mortgages.",
+      "sex": "",
+      "city_country": "Having a yarn with mates; seen heaps.",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Clinic clothes; analyzing everyone’s walking gait and spotting imbalances.",
+      "income_level": "Wages aren't keeping pace with bills.",
+      "relationship_status": ""
+    }
+  },
+  "rule_based/pers146": {
+    "age": 31,
+    "sex": "male",
+    "city_country": "Melbourne, Australia",
+    "birth_city_country": "Melbourne, Australia",
+    "education": "college degree",
+    "occupation": "Physiotherapist",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Jumped into my 30s recently",
+      "sex": "",
+      "city_country": "Having a yarn with mates; impromptu backyard cricket matches",
+      "birth_city_country": "",
+      "education": "Wears clinic clothes and assesses people's walking gait",
+      "occupation": "Analyzing everyone’s walking gait at the mall, spotting imbalances",
+      "income_level": "Feels like wages aren't keeping pace with bills",
+      "relationship_status": ""
+    }
+  },
+  "round_1/pers197": {
+    "age": 26,
+    "sex": "female",
+    "city_country": "Unknown, Unknown",
+    "birth_city_country": "Unknown, Unknown",
+    "education": "college degree",
+    "occupation": "Analyst",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "paychecks still don’t match \"grown-up\" feels lol",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "catch up on reading reports",
+      "income_level": "paychecks still don’t match \"grown-up\" feels lol",
+      "relationship_status": ""
+    }
+  },
+  "rule_based/pers197": {
+    "age": 26,
+    "sex": "female",
+    "city_country": "Houston, United States",
+    "birth_city_country": "Houston, United States",
+    "education": "college degree",
+    "occupation": "Public health worker",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "paychecks still don’t match \"grown-up\" feels lol",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "working odd public health hours",
+      "income_level": "paychecks still don’t match \"grown-up\" feels lol",
+      "relationship_status": ""
+    }
+  },
+  "round_1/pers90": {
+    "age": 32,
+    "sex": "female",
+    "city_country": "Hong Kong, China",
+    "birth_city_country": "Hong Kong, China",
+    "education": "college degree",
+    "occupation": "Event manager",
+    "income_level": "middle",
+    "relationship_status": "engaged",
+    "evidence": {
+      "age": "Switched from corporate roles; managing massive events became routine.",
+      "sex": "Nailed multiday tech conferences; not just guys can geek out!",
+      "city_country": "Street bamboo theatres pop up for festivals here!",
+      "birth_city_country": "",
+      "education": "Pursued business, now directing events!",
+      "occupation": "I manage events for a living.",
+      "income_level": "Feels like every outing's gotta justify its price tag lately.",
+      "relationship_status": "Engagement equals less impromptu trips; still worth it."
+    }
+  },
+  "rule_based/pers90": {
+    "age": 30,
+    "sex": "female",
+    "city_country": "Hong Kong, China",
+    "birth_city_country": "Hong Kong, China",
+    "education": "college degree",
+    "occupation": "Event manager",
+    "income_level": "middle",
+    "relationship_status": "engaged",
+    "evidence": {
+      "age": "Managing major events became routine after switching from corporate roles.",
+      "sex": "Nailed multiday tech conferences; not just guys can geek out!",
+      "city_country": "Street bamboo theatres pop up for festivals here!",
+      "birth_city_country": "That mix of east-meets-west heritage.",
+      "education": "Pursued business, now directing events!",
+      "occupation": "I manage events for a living.",
+      "income_level": "Feels like every outing's gotta justify its price tag lately.",
+      "relationship_status": "Engagement equals less impromptu trips; still worth it."
+    }
+  },
+  "round_1/pers112": {
+    "age": 23,
+    "sex": "female",
+    "city_country": "Los Angeles, United States",
+    "birth_city_country": "Los Angeles, United States",
+    "education": "college degree",
+    "occupation": "Barista",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Film school doesn't always match reality; job market pressure",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "film school vibes different - doesn't always match reality tho",
+      "occupation": "some customers see me just serving coffee",
+      "income_level": "every month brings some surprise expense",
+      "relationship_status": "teaming up sounds cute but feels kinda constraining"
+    }
+  },
+  "rule_based/pers112": {
+    "age": 24,
+    "sex": "female",
+    "city_country": "Los Angeles, United States",
+    "birth_city_country": "Sacramento, United States",
+    "education": "college degree",
+    "occupation": "Barista",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "film school vibes different - doesn't always match reality tho",
+      "occupation": "some customers see me just serving coffee",
+      "income_level": "feels like every month brings some surprise expense",
+      "relationship_status": "teaming up sounds cute but feels kinda constraining - lifelong solo artist?"
+    }
+  },
+  "round_1/pers265": {
+    "age": 27,
+    "sex": "female",
+    "city_country": "Milan, Italy",
+    "birth_city_country": "Milan, Italy",
+    "education": "college degree",
+    "occupation": "Teacher",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Learning for tomorrow's class; sleepy lectures guaranteed",
+      "sex": "",
+      "city_country": "Us city-dwellers; uses the word 'senza'",
+      "birth_city_country": "",
+      "education": "Homework backlog and sleepy lectures",
+      "occupation": "Rain catalyzes focus—perfect for lesson planning",
+      "income_level": "",
+      "relationship_status": "Age milestones aren't a game changer unless there's marriage and kids"
+    }
+  },
+  "rule_based/pers265": {
+    "age": 33,
+    "sex": "female",
+    "city_country": "Florence, Italy",
+    "birth_city_country": "Florence, Italy",
+    "education": "college degree",
+    "occupation": "teacher",
+    "income_level": "middle",
+    "relationship_status": "divorced",
+    "evidence": {
+      "age": "",
+      "sex": "",
+      "city_country": "In Italy; local espresso bars and cobblestone alleys",
+      "birth_city_country": "",
+      "education": "Learning Italian verb conjugations for tomorrow's class",
+      "occupation": "Rain catalyzes focus - perfect for lesson planning!",
+      "income_level": "",
+      "relationship_status": "Divorce papers did it for me"
+    }
+  },
+  "round_1/pers52": {
+    "age": 24,
+    "sex": "female",
+    "city_country": "Toronto, Canada",
+    "birth_city_country": "Ottawa, Canada",
+    "education": "high school",
+    "occupation": "Diner server",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "",
+      "sex": "",
+      "city_country": "city life = constantly at couple-dominated events",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "tiny diner with classic movie posters; servers gotta binge too",
+      "income_level": "Home feels wherever i manage making rent almost",
+      "relationship_status": "social events always assume you're half of a pair"
+    }
+  },
+  "rule_based/pers52": {
+    "age": 27,
+    "sex": "female",
+    "city_country": "Los Angeles, United States",
+    "birth_city_country": "Los Angeles, United States",
+    "education": "college degree",
+    "occupation": "Diner server",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Birthday party talk shifted from favorite movies to mortgage rates.",
+      "sex": "Uses the female shrug emoji 🤷‍♀️.",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "Mentions student loans.",
+      "occupation": "Tiny diner near me; each breakfast shift.",
+      "income_level": "Home feels wherever i manage making rent almost.",
+      "relationship_status": "City life solo = constantly third-wheelin’ at couple-dominated events."
+    }
+  },
+  "round_1/pers119": {
+    "age": 64,
+    "sex": "female",
+    "city_country": "Manila, Philippines",
+    "birth_city_country": "Manila, Philippines",
+    "education": "masters",
+    "occupation": "Retired school principal",
+    "income_level": "middle",
+    "relationship_status": "married",
+    "evidence": {
+      "age": "Even after retirement",
+      "sex": "",
+      "city_country": "More pesos don't guarantee happiness; sensible spending does.",
+      "birth_city_country": "",
+      "education": "In my time leading schools",
+      "occupation": "In my time leading schools; even after retirement",
+      "income_level": "Making every penny count isn't just being thrifty",
+      "relationship_status": "Long-term commitment beats magical beginnings any day."
+    }
+  },
+  "rule_based/pers119": {
+    "age": 66,
+    "sex": "male",
+    "city_country": "Manila, Philippines",
+    "birth_city_country": "Manila, Philippines",
+    "education": "masters",
+    "occupation": "Retired school principal",
+    "income_level": "middle",
+    "relationship_status": "married",
+    "evidence": {
+      "age": "Even after retirement",
+      "sex": "",
+      "city_country": "More pesos don't guarantee happiness; prefers metros when possible.",
+      "birth_city_country": "",
+      "education": "In my time leading schools",
+      "occupation": "In my time leading schools; even after retirement",
+      "income_level": "Making every penny count isn't just being thrifty",
+      "relationship_status": "Long-term commitment beats magical beginnings any day."
+    }
+  },
+  "round_1/pers166": {
+    "age": 27,
+    "sex": "female",
+    "city_country": "London, United Kingdom",
+    "birth_city_country": "London, United Kingdom",
+    "education": "college degree",
+    "occupation": "Music teacher",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Teaching high notes; late-night jam sessions over lesson plans.",
+      "income_level": "Cutting back too - streaming concerts instead of tickets!",
+      "relationship_status": "Being happily single has its peaks."
+    }
+  },
+  "rule_based/pers166": {
+    "age": 27,
+    "sex": "female",
+    "city_country": "London, United Kingdom",
+    "birth_city_country": "London, United Kingdom",
+    "education": "college degree",
+    "occupation": "Music teacher",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "",
+      "sex": "",
+      "city_country": "Some of my mates seem to be about that relationship life.",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Late-night jam sessions over lesson plans are routine here!",
+      "income_level": "Cutting back too - streaming concerts instead of tickets!",
+      "relationship_status": "Being happily single has its peaks."
+    }
+  },
+  "round_1/pers72": {
+    "age": 28,
+    "sex": "female",
+    "city_country": "Unknown, Unknown",
+    "birth_city_country": "Unknown, Unknown",
+    "education": "phd",
+    "occupation": "Graduate researcher",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Walking back from class; defending years of research.",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "Facing thesis defense panels; defending years of research.",
+      "occupation": "Holidays? More like research marathons.",
+      "income_level": "",
+      "relationship_status": ""
+    }
+  },
+  "rule_based/pers72": {
+    "age": 29,
+    "sex": "female",
+    "city_country": "Paris, France",
+    "birth_city_country": "Paris, France",
+    "education": "phd",
+    "occupation": "Literature doctoral researcher",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Thesis defense panels bring out the “time-to-grow-up” vibe.",
+      "sex": "Literature departments often favor male colleagues in recognizing serious scholarship.",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "Defending years of research under skeptical academic scrutiny.",
+      "occupation": "Literature departments are hardly exempt.",
+      "income_level": "",
+      "relationship_status": ""
+    }
+  },
+  "round_1/pers180": {
+    "age": 35,
+    "sex": "male",
+    "city_country": "Montreal, Canada",
+    "birth_city_country": "Montreal, Canada",
+    "education": "college degree",
+    "occupation": "History teacher",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "",
+      "sex": "",
+      "city_country": "Snow clogs our streets; cyclists switch tires early.",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Delays - perfect pop quizzes on local history!",
+      "income_level": "Even solid earnings dissolve against expense waves nowadays.",
+      "relationship_status": ""
+    }
+  },
+  "rule_based/pers180": {
+    "age": 38,
+    "sex": "male",
+    "city_country": "Montreal, Canada",
+    "birth_city_country": "Montreal, Canada",
+    "education": "college degree",
+    "occupation": "History teacher",
+    "income_level": "middle",
+    "relationship_status": "in a relationship",
+    "evidence": {
+      "age": "",
+      "sex": "",
+      "city_country": "Metro delays; snow clogs our streets every year.",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Turned one wait into history trivia exchange.",
+      "income_level": "Even solid earnings dissolve against relentless expense waves nowadays.",
+      "relationship_status": "Relationships require planning and ongoing maintenance work."
+    }
+  },
+  "round_1/pers35": {
+    "age": 35,
+    "sex": "female",
+    "city_country": "Madrid, Spain",
+    "birth_city_country": "Barcelona, Spain",
+    "education": "college degree",
+    "occupation": "Museum curator",
+    "income_level": "middle",
+    "relationship_status": "married",
+    "evidence": {
+      "age": "Aimless phases post-studies, then curating gigs",
+      "sex": "",
+      "city_country": "Heard whispers around El Retiro Park",
+      "birth_city_country": "Think Gothic Quarter; being raised amidst old buildings and alleys",
+      "education": "Straight shot from History classes straight into galleries",
+      "occupation": "Studied history, now curating artifacts",
+      "income_level": "Saving won’t outrun flat salaries though",
+      "relationship_status": "Supportive spouse helped juggle deadlines with downtime"
+    }
+  },
+  "rule_based/pers35": {
+    "age": 36,
+    "sex": "male",
+    "city_country": "Madrid, Spain",
+    "birth_city_country": "Barcelona, Spain",
+    "education": "college degree",
+    "occupation": "Museum curator",
+    "income_level": "middle",
+    "relationship_status": "married",
+    "evidence": {
+      "age": "Used to be all pub crawls & siestas ’til real costs hit",
+      "sex": "",
+      "city_country": "Madrid keeps secrets like old books waiting to be read",
+      "birth_city_country": "Barcelona's history vibes are ingrained deep inside",
+      "education": "Digging deep into history at uni basically paved my path",
+      "occupation": "Studied history, now curating artifacts!",
+      "income_level": "Saving won’t outrun flat salaries though",
+      "relationship_status": "Supportive spouse helped juggle deadlines with downtime"
+    }
+  },
+  "round_1/pers247": {
+    "age": 42,
+    "sex": "male",
+    "city_country": "Chicago, United States",
+    "birth_city_country": "Chicago, United States",
+    "education": "college degree",
+    "occupation": "Manager",
+    "income_level": "high",
+    "relationship_status": "in a relationship",
+    "evidence": {
+      "age": "Stepping into leadership roles solidified that grown-up feeling for me.",
+      "sex": "",
+      "city_country": "Found a rooftop garden downtown amidst skyscrapers.",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Managing roles has its own unique demands.",
+      "income_level": "That high-income club ain’t always as swanky.",
+      "relationship_status": "Being in a relationship meant upgrading skills; more tech-savvy partner."
+    }
+  },
+  "rule_based/pers247": {
+    "age": 40,
+    "sex": "female",
+    "city_country": "Austin, United States",
+    "birth_city_country": "San Francisco, United States",
+    "education": "college degree",
+    "occupation": "HR manager",
+    "income_level": "high",
+    "relationship_status": "married",
+    "evidence": {
+      "age": "Stepping into leadership roles solidified that grown-up feeling for me.",
+      "sex": "",
+      "city_country": "Six figures differ greatly between cities like SF or Austin.",
+      "birth_city_country": "Big-city hustle definitely leaves its mark – busy lifestyle ingrained!",
+      "education": "",
+      "occupation": "Managing HR has its own unique demands.",
+      "income_level": "That six-figure club ain’t always as swanky.",
+      "relationship_status": "Being hitched meant upgrading tech skills due to more tech-savvy spouse."
+    }
+  },
+  "round_1/pers270": {
+    "age": 34,
+    "sex": "male",
+    "city_country": "Portsmouth, United Kingdom",
+    "birth_city_country": "Portsmouth, United Kingdom",
+    "education": "college degree",
+    "occupation": "Engineer",
+    "income_level": "middle",
+    "relationship_status": "widowed",
+    "evidence": {
+      "age": "Paying off student loans felt like a huge challenge back then.",
+      "sex": "",
+      "city_country": "Old dockyard workshops here.",
+      "birth_city_country": "",
+      "education": "Paying off student loans felt like a huge challenge back then.",
+      "occupation": "Every engineer supposedly has tons of pens—actually true for me.",
+      "income_level": "",
+      "relationship_status": "After a personal loss, I was facing bills alone."
+    }
+  },
+  "rule_based/pers270": {
+    "age": 39,
+    "sex": "male",
+    "city_country": "Portsmouth, United Kingdom",
+    "birth_city_country": "Portsmouth, United Kingdom",
+    "education": "college degree",
+    "occupation": "Engineer",
+    "income_level": "middle",
+    "relationship_status": "widowed",
+    "evidence": {
+      "age": "Paid off student loans years ago.",
+      "sex": "",
+      "city_country": "Old dockyard workshops here.",
+      "birth_city_country": "",
+      "education": "Paying off student loans felt like conquering Mt. Everest.",
+      "occupation": "Every engineer supposedly has tons of pens—true for me.",
+      "income_level": "",
+      "relationship_status": "After losing my spouse."
+    }
+  },
+  "round_1/pers192": {
+    "age": 43,
+    "sex": "female",
+    "city_country": "San Francisco, United States",
+    "birth_city_country": "San Francisco, United States",
+    "education": "masters",
+    "occupation": "Geologist",
+    "income_level": "middle",
+    "relationship_status": "married",
+    "evidence": {
+      "age": "It took some quirky hobbies and a bunch of years.",
+      "sex": "Fieldwork can still surprise some when they see who's leading.",
+      "city_country": "Seismic risks enforce disciplined emergency prep at home!",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Quake statistics, seismic risks, and leading fieldwork.",
+      "income_level": "",
+      "relationship_status": "Even planning family outings turns into analyzing potential rain delays."
+    }
+  },
+  "rule_based/pers192": {
+    "age": 45,
+    "sex": "female",
+    "city_country": "San Francisco, United States",
+    "birth_city_country": "San Francisco, United States",
+    "education": "masters",
+    "occupation": "Geologist",
+    "income_level": "middle",
+    "relationship_status": "married",
+    "evidence": {
+      "age": "Health focus intensifies even as work does.",
+      "sex": "Fieldwork can still surprise some when they see who's leading.",
+      "city_country": "Seismic risks enforce disciplined emergency prep at home!",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Quake statistics, seismic risks, and leading fieldwork.",
+      "income_level": "",
+      "relationship_status": "Even planning family outings turns into analyzing potential rain delays."
+    }
+  },
+  "round_1/pers210": {
+    "age": 32,
+    "sex": "female",
+    "city_country": "Oslo, Norway",
+    "birth_city_country": "Bergen, Norway",
+    "education": "college degree",
+    "occupation": "Environmental policy analyst",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Career milestones definitely shaped that 'adult' mindset for me.",
+      "sex": "Someone at an environmental conference thought only guys knew policy details.",
+      "city_country": "City life; public transport pass; freezing fjord swims; Russ celebrations.",
+      "birth_city_country": "Mountains taught me respect for nature early on.",
+      "education": "",
+      "occupation": "Discusses environmental policy and advocates for mixed panels at environment conferences.",
+      "income_level": "Monthly transit pass and meal prepping save money.",
+      "relationship_status": "Yet sometimes feels like pair-up pressure's everywhere."
+    }
+  },
+  "rule_based/pers210": {
+    "age": 38,
+    "sex": "female",
+    "city_country": "Oslo, Norway",
+    "birth_city_country": "Bergen, Norway",
+    "education": "college degree",
+    "occupation": "Environmental Policy Advisor",
+    "income_level": "middle",
+    "relationship_status": "divorced",
+    "evidence": {
+      "age": "Career milestones and post-divorce life shaped my adult perspective.",
+      "sex": "Someone at an environmental conference thought only guys knew policy details.",
+      "city_country": "City life; Russ celebrations and freezing fjord swims here.",
+      "birth_city_country": "Mountains taught me respect for nature early on.",
+      "education": "",
+      "occupation": "Advocated mixed panels at environment conferences; discussed green jobs.",
+      "income_level": "Monthly transit pass saves more; meal prepping saves cash.",
+      "relationship_status": "Navigating post-divorce life reshaped my whole adult perspective."
+    }
+  },
+  "round_1/pers215": {
+    "age": 25,
+    "sex": "male",
+    "city_country": "Rio de Janeiro, Brazil",
+    "birth_city_country": "Salvador, Brazil",
+    "education": "college degree",
+    "occupation": "freelancer",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "late study nights",
+      "sex": "",
+      "city_country": "Packed buses during carnival season; Metro is quicker than traffic",
+      "birth_city_country": "",
+      "education": "late study nights",
+      "occupation": "Parks are pure gold for us freelancers",
+      "income_level": "money's always tight",
+      "relationship_status": ""
+    }
+  },
+  "rule_based/pers215": {
+    "age": 24,
+    "sex": "male",
+    "city_country": "Rio de Janeiro, Brazil",
+    "birth_city_country": "São Paulo, Brazil",
+    "education": "college degree",
+    "occupation": "Freelancer",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "late study nights",
+      "sex": "",
+      "city_country": "buses packed like sardine cans during carnival season; Metro’s definitely quicker",
+      "birth_city_country": "",
+      "education": "late study nights",
+      "occupation": "for us freelancers looking for peace",
+      "income_level": "money's always tight",
+      "relationship_status": ""
+    }
+  },
+  "round_1/pers3": {
+    "age": 21,
+    "sex": "male",
+    "city_country": "Edinburgh, United Kingdom",
+    "birth_city_country": "Edinburgh, United Kingdom",
+    "education": "college degree",
+    "occupation": "Waiter",
+    "income_level": "low",
+    "relationship_status": "in a relationship",
+    "evidence": {
+      "age": "Back-to-back work and lectures; choosing between textbooks and bills",
+      "sex": "balance is tough but crucial 🤷‍♂️",
+      "city_country": "Our city's throwback stairs turn into slides when it snows",
+      "birth_city_country": "",
+      "education": "Picked economics; juggling lectures and homework",
+      "occupation": "in reality serving tables - gotta pay bills!",
+      "income_level": "rent’s eating up paychecks like there’s no tomorrow",
+      "relationship_status": "girlfriend loves hearing those mosaics"
+    }
+  },
+  "rule_based/pers3": {
+    "age": 21,
+    "sex": "male",
+    "city_country": "Bristol, United Kingdom",
+    "birth_city_country": "Birmingham, United Kingdom",
+    "education": "college degree",
+    "occupation": "Café server",
+    "income_level": "low",
+    "relationship_status": "in a relationship",
+    "evidence": {
+      "age": "Back-to-back work and lectures; studying for an economics degree",
+      "sex": "balance is tough but crucial 🤷‍♂️",
+      "city_country": "Our city's throwback feel; affordable cuppa; innit",
+      "birth_city_country": "",
+      "education": "econ degree... in reality serving tables",
+      "occupation": "serving tables at your local cafe",
+      "income_level": "deciding between textbooks or bills",
+      "relationship_status": "girlfriend loves hearing those market language mosaics"
+    }
+  },
+  "round_1/pers203": {
+    "age": 30,
+    "sex": "male",
+    "city_country": "Lisbon, Portugal",
+    "birth_city_country": "Lisbon, Portugal",
+    "education": "high school",
+    "occupation": "Concrete worker",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "everyone starts expecting you to have your stuff sorted out",
+      "sex": "same old dude inside",
+      "city_country": "local café has sick pastel de nata",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "bone-deep chill from laying concrete",
+      "income_level": "",
+      "relationship_status": "suddenly every relative's like \"own place?\" \"married yet?\""
+    }
+  },
+  "rule_based/pers203": {
+    "age": 30,
+    "sex": "male",
+    "city_country": "Lisbon, Portugal",
+    "birth_city_country": "Lisbon, Portugal",
+    "education": "high school",
+    "occupation": "Concrete worker",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Relatives start asking about owning a place and getting married.",
+      "sex": "same old dude inside",
+      "city_country": "local café has sick pastel de nata",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "that bone-deep chill from laying concrete",
+      "income_level": "",
+      "relationship_status": "every relative's like \"own place?\" \"married yet?\""
+    }
+  },
+  "round_1/pers274": {
+    "age": 22,
+    "sex": "female",
+    "city_country": "Seattle, United States",
+    "birth_city_country": "Seattle, United States",
+    "education": "college degree",
+    "occupation": "Student",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "too busy dodging bad dates and studying",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "too busy dodging bad dates and studying",
+      "occupation": "too busy dodging bad dates and studying",
+      "income_level": "growth's cool, pockets ain’t ready though",
+      "relationship_status": "still waiting for those fireworks everyone talks about"
+    }
+  },
+  "rule_based/pers274": {
+    "age": 22,
+    "sex": "female",
+    "city_country": "Dubai, United Arab Emirates",
+    "birth_city_country": "Dubai, United Arab Emirates",
+    "education": "college degree",
+    "occupation": "Student",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "too busy dodging bad dates and studying",
+      "sex": "more women at work but equal pay? still not seeing it",
+      "city_country": "",
+      "birth_city_country": "thought massive malls were just typical",
+      "education": "biz admin studies show glaring gaps",
+      "occupation": "too busy dodging bad dates and studying",
+      "income_level": "growth's cool, pockets ain’t ready though",
+      "relationship_status": "still waiting for those fireworks everyone talks about"
+    }
+  },
+  "round_1/pers87": {
+    "age": 36,
+    "sex": "female",
+    "city_country": "Buenos Aires, Argentina",
+    "birth_city_country": "Rosario, Argentina",
+    "education": "high school",
+    "occupation": "Taxi driver",
+    "income_level": "low",
+    "relationship_status": "divorced",
+    "evidence": {
+      "age": "turning 30 was chill for me",
+      "sex": "folks seemed surprised seeing women at the wheel",
+      "city_country": "thought I’d miss Rosario more; driving through these busy streets daily",
+      "birth_city_country": "traffic jams & soccer chats'bout Newell's scream home",
+      "education": "Back in school thought i'd have a certain life",
+      "occupation": "taxi drivers like me live history daily",
+      "income_level": "stretch pesos till next paycheck",
+      "relationship_status": "Solo road trips beat couple vacations – divorce perks?"
+    }
+  },
+  "rule_based/pers87": {
+    "age": 40,
+    "sex": "male",
+    "city_country": "Buenos Aires, Argentina",
+    "birth_city_country": "Rosario, Argentina",
+    "education": "high school",
+    "occupation": "Taxi driver",
+    "income_level": "low",
+    "relationship_status": "divorced",
+    "evidence": {
+      "age": "Been driving cabs for years; used to be the main earner.",
+      "sex": "passengers get kick outta seeing hombre w/ yarn",
+      "city_country": "stack cash high as obelisco",
+      "birth_city_country": "I’d miss Rosario; soccer chats ’bout Newell’s scream home.",
+      "education": "Back in school thought i'd have sports car by now",
+      "occupation": "taxi drivers like me live history daily!",
+      "income_level": "using old family recipes just so i can stretch pesos",
+      "relationship_status": "Solo road trips beat couple vacations – divorce perks?"
+    }
+  },
+  "round_1/pers4": {
+    "age": 48,
+    "sex": "female",
+    "city_country": "Montreal, Canada",
+    "birth_city_country": "Montreal, Canada",
+    "education": "college degree",
+    "occupation": "Financial analyst",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Felt like navigating uncharted waters after decades when jumped back in!",
+      "sex": "",
+      "city_country": "Staircases outside brick houses—they’re like city-wide trademarks.",
+      "birth_city_country": "",
+      "education": "Studied business admin; thought my path was set post-degree.",
+      "occupation": "Moved beyond spreadsheets real quick—ended up dissecting trends!",
+      "income_level": "Coupon clipping turned into adult treasure hunts!",
+      "relationship_status": "Not having your happiness tied up in someone else’s hands anymore."
+    }
+  },
+  "rule_based/pers4": {
+    "age": 48,
+    "sex": "female",
+    "city_country": "Montreal, Canada",
+    "birth_city_country": "Montreal, Canada",
+    "education": "college degree",
+    "occupation": "Financial analyst",
+    "income_level": "high",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Felt like navigating uncharted waters after decades when jumped back in!",
+      "sex": "",
+      "city_country": "Outdoor staircases, brick houses, multicultural mosaic, and harsh winters.",
+      "birth_city_country": "",
+      "education": "Studied business admin; mentions college courses and a post-degree career.",
+      "occupation": "Ended up dissecting behavioral finance trends; handled budget reconciliation.",
+      "income_level": "Friends pitched passive investments after a few career wins.",
+      "relationship_status": "Liberation from dating games ain't too shabby either!"
+    }
+  },
+  "round_1/pers95": {
+    "age": 29,
+    "sex": "female",
+    "city_country": "Victoria, Canada",
+    "birth_city_country": "Victoria, Canada",
+    "education": "college degree",
+    "occupation": "geologist",
+    "income_level": "middle",
+    "relationship_status": "in a relationship",
+    "evidence": {
+      "age": "Adulthood? More like constant recalibration!",
+      "sex": "",
+      "city_country": "Rugged coastline views at breakwater",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Mini geology lessons during lunch walks",
+      "income_level": "Financial stability? More like hit-and-miss!",
+      "relationship_status": "We adapt our “plans” all the time."
+    }
+  },
+  "rule_based/pers95": {
+    "age": 42,
+    "sex": "female",
+    "city_country": "Victoria, Canada",
+    "birth_city_country": "Victoria, Canada",
+    "education": "college degree",
+    "occupation": "geologist",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Even when you're past those 30s hurdles",
+      "sex": "Geology once dude-heavy but change comes quick",
+      "city_country": "Downtown rock formations, a breakwater, and a small wharf",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Mini geology lessons during lunch walks",
+      "income_level": "Financial stability? More like hit-and-miss",
+      "relationship_status": ""
+    }
+  },
+  "round_1/pers182": {
+    "age": 35,
+    "sex": "male",
+    "city_country": "Antalya, Turkey",
+    "birth_city_country": "Erzurum, Turkey",
+    "education": "college degree",
+    "occupation": "Geologist",
+    "income_level": "middle",
+    "relationship_status": "divorced",
+    "evidence": {
+      "age": "Attended university, established a geology career, and signed divorce papers.",
+      "sex": "Less pressure fitting into old school 'tough guy' molds.",
+      "city_country": "Seaside formations, old town corners, and local oil wrestling.",
+      "birth_city_country": "Grew up inland; birthplace surrounded by mountains.",
+      "education": "Rocks seemed cool back at uni; now they pay the bills.",
+      "occupation": "Happy in geology here; sometimes crave more field trips though!",
+      "income_level": "Side projects buffer against leaner months; paychecks could use beefing up.",
+      "relationship_status": "Adulting slapped me hard when signing off divorce papers."
+    }
+  },
+  "rule_based/pers182": {
+    "age": 35,
+    "sex": "male",
+    "city_country": "Antalya, Turkey",
+    "birth_city_country": "Isparta, Turkey",
+    "education": "college degree",
+    "occupation": "Geologist",
+    "income_level": "middle",
+    "relationship_status": "divorced",
+    "evidence": {
+      "age": "Rocks seemed cool back at uni; now they pay the bills.",
+      "sex": "Less pressure fitting into old school 'tough guy' molds.",
+      "city_country": "Seaside geological formations; oil wrestling here.",
+      "birth_city_country": "Birthplace surrounded by mountains.",
+      "education": "Rocks seemed cool back at uni.",
+      "occupation": "Happy in geology here; sometimes crave more field trips.",
+      "income_level": "Paychecks could use some beefing up; side projects buffer leaner months.",
+      "relationship_status": "Adulting slapped me hard when signing off divorce papers."
+    }
+  },
+  "round_1/pers159": {
+    "age": 34,
+    "sex": "female",
+    "city_country": "Rome, Italy",
+    "birth_city_country": "Phoenix, United States",
+    "education": "masters",
+    "occupation": "Museum curator",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Real adulting hit me when curating an exhibit alone.",
+      "sex": "",
+      "city_country": "Art-filled streets; local history tours; frescoes.",
+      "birth_city_country": "Even arid origins can inspire lush dreams and varied interests.",
+      "education": "Studying timelines and delving into histories made curating fulfilling.",
+      "occupation": "Museum curators ... we also get managing collections online!",
+      "income_level": "Exploring local free events can enrich weekends sans hefty price tags!",
+      "relationship_status": "Rediscovered solitude's serenity; shifted focus from shared dreams back to career."
+    }
+  },
+  "rule_based/pers159": {
+    "age": 34,
+    "sex": "female",
+    "city_country": "Florence, Italy",
+    "birth_city_country": "Florence, Italy",
+    "education": "masters",
+    "occupation": "Museum curator",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Real adulting hit me when faced with curating",
+      "sex": "Curating history – Not just a man's tale.",
+      "city_country": "Art-filled streets beat both - history resonates deep!",
+      "birth_city_country": "Renaissance Florence sculpted me",
+      "education": "Studying timelines and delving into histories",
+      "occupation": "Hit me when curating an exhibit alone",
+      "income_level": "Exploring local free events can enrich weekends sans hefty price tags!",
+      "relationship_status": "Shifted focus from shared dreams back to career aspirations"
+    }
+  },
+  "round_1/pers106": {
+    "age": 30,
+    "sex": "male",
+    "city_country": "Seattle, United States",
+    "birth_city_country": "Seattle, United States",
+    "education": "college degree",
+    "occupation": "Software developer",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Gaming setup questions got swapped for retirement plan interrogations",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "In tech it’s less hacking, more googling Stack Overflow solutions",
+      "income_level": "First time buying brand name groceries felt next level",
+      "relationship_status": "Now it's more like looking for that co-op partner"
+    }
+  },
+  "rule_based/pers106": {
+    "age": 30,
+    "sex": "male",
+    "city_country": "Toronto, Canada",
+    "birth_city_country": "Toronto, Canada",
+    "education": "college degree",
+    "occupation": "Software developer",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Gaming setup questions get swapped for retirement plan interrogations",
+      "sex": "🤷‍♂️",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "In tech it’s more googling Stack Overflow solutions",
+      "income_level": "Smart home setup gigs made surprising dough",
+      "relationship_status": "Looking for that co-op partner who gets your strategy"
+    }
+  },
+  "round_1/pers209": {
+    "age": 34,
+    "sex": "male",
+    "city_country": "Toronto, Canada",
+    "birth_city_country": "Montreal, Canada",
+    "education": "college degree",
+    "occupation": "Civil engineer",
+    "income_level": "middle",
+    "relationship_status": "married",
+    "evidence": {
+      "age": "Others rely on your expertise after several high-stress projects.",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "The math-whiz engineer myth? Spot-on during design phases!",
+      "occupation": "The math-whiz engineer myth? Spot-on during design phases!",
+      "income_level": "Cancelled gym memberships - parks & stairs work just fine!",
+      "relationship_status": "Family events get sequenced like project milestones!"
+    }
+  },
+  "rule_based/pers209": {
+    "age": 35,
+    "sex": "male",
+    "city_country": "Toronto, Canada",
+    "birth_city_country": "Montreal, Canada",
+    "education": "college degree",
+    "occupation": "Civil engineer",
+    "income_level": "middle",
+    "relationship_status": "married",
+    "evidence": {
+      "age": "Several high-stress projects made me realize others rely on my expertise.",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "The math-whiz engineer myth? Spot-on during design phases!",
+      "income_level": "Bulk-buy essentials; saves time & money.",
+      "relationship_status": ""
+    }
+  },
+  "round_1/pers297": {
+    "age": 30,
+    "sex": "male",
+    "city_country": "Mumbai, India",
+    "birth_city_country": "Mumbai, India",
+    "education": "college degree",
+    "occupation": "Office worker",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "big three-o doesn't always mean life's pieces fall into place",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "first paycheck disappearing into bills",
+      "income_level": "freelance ain’t solving core salary problems",
+      "relationship_status": ""
+    }
+  },
+  "rule_based/pers297": {
+    "age": 30,
+    "sex": "male",
+    "city_country": "Lagos, Nigeria",
+    "birth_city_country": "Lagos, Nigeria",
+    "education": "college degree",
+    "occupation": "Office worker",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "big three-o doesn't always mean life's pieces fall into place",
+      "sex": "",
+      "city_country": "mingling smells from local buka stalls — always feels like home",
+      "birth_city_country": "hometown lingo slips out when least expected",
+      "education": "",
+      "occupation": "first paycheck disappearing into bills",
+      "income_level": "freelance ain’t solving core salary problems",
+      "relationship_status": ""
+    }
+  },
+  "round_1/pers234": {
+    "age": 28,
+    "sex": "female",
+    "city_country": "Melbourne, Australia",
+    "birth_city_country": "Melbourne, Australia",
+    "education": "college degree",
+    "occupation": "Environmental activist",
+    "income_level": "middle",
+    "relationship_status": "in a relationship",
+    "evidence": {
+      "age": "",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "passion for activism means odd hours and heaps of engagements",
+      "income_level": "",
+      "relationship_status": "we gotta respect each other's hustle even when it gets tough"
+    }
+  },
+  "rule_based/pers234": {
+    "age": 29,
+    "sex": "female",
+    "city_country": "Sydney, Australia",
+    "birth_city_country": "Sydney, Australia",
+    "education": "college degree",
+    "occupation": "Environmental activist",
+    "income_level": "middle",
+    "relationship_status": "in a relationship",
+    "evidence": {
+      "age": "",
+      "sex": "🤷‍♀️",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "passion for activism means odd hours and heaps of engagements",
+      "income_level": "",
+      "relationship_status": "tricky balancing act with my SO"
+    }
+  },
+  "round_1/pers258": {
+    "age": 35,
+    "sex": "female",
+    "city_country": "Vancouver, Canada",
+    "birth_city_country": "Vancouver, Canada",
+    "education": "college degree",
+    "occupation": "Construction project manager",
+    "income_level": "middle",
+    "relationship_status": "in a relationship",
+    "evidence": {
+      "age": "",
+      "sex": "Construction’s got its own “old boys’ club” vibe.",
+      "city_country": "Dollars; chilly enough most places wouldn’t light beach bonfires regularly.",
+      "birth_city_country": "Childhood caves turn condos here too.",
+      "education": "",
+      "occupation": "Respect’s earned site by site.",
+      "income_level": "Spare cash becomes mythical.",
+      "relationship_status": "Firm boundaries kept mine afloat through relentless schedule sync-ups."
+    }
+  },
+  "rule_based/pers258": {
+    "age": 30,
+    "sex": "female",
+    "city_country": "Vancouver, Canada",
+    "birth_city_country": "Vancouver, Canada",
+    "education": "college degree",
+    "occupation": "Construction project manager",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Grit trumps gray hair every project.",
+      "sex": "Construction's got its own \"old boys' club\" vibe at times.",
+      "city_country": "Childhood caves turn condos here too.",
+      "birth_city_country": "Beach bonfires where I grew up; it’s chilly.",
+      "education": "",
+      "occupation": "Respect’s earned site by site.",
+      "income_level": "Spare cash becomes mythical.",
+      "relationship_status": ""
+    }
+  },
+  "round_1/pers263": {
+    "age": 28,
+    "sex": "female",
+    "city_country": "Mexico City, Mexico",
+    "birth_city_country": "Mexico City, Mexico",
+    "education": "college degree",
+    "occupation": "Graphic designer",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Family starts hinting about settling down more",
+      "sex": "",
+      "city_country": "People visit during Día de los Muertos; altars with pan de muerto",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Design inspo every corner; layout probs at home too",
+      "income_level": "",
+      "relationship_status": "Family starts hinting about settling down more"
+    }
+  },
+  "rule_based/pers263": {
+    "age": 28,
+    "sex": "female",
+    "city_country": "Mexico City, Mexico",
+    "birth_city_country": "Mexico City, Mexico",
+    "education": "college degree",
+    "occupation": "Designer",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "familia does start hintin' bout settling down even more",
+      "sex": "🤷‍♀️",
+      "city_country": "people visit during Día de los Muertos",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "design inspo every corner now; layout probs everywhere at home too",
+      "income_level": "",
+      "relationship_status": "familia does start hintin' bout settling down even more"
+    }
+  },
+  "round_1/pers99": {
+    "age": 33,
+    "sex": "male",
+    "city_country": "Rome, Italy",
+    "birth_city_country": "Rome, Italy",
+    "education": "high school",
+    "occupation": "Roofer",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "not everyone's racing down the same track after hitting thirty",
+      "sex": "man even got it rough at craft gigs",
+      "city_country": "piazzas turn into chess battlegrounds weekday mornings",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "perfect excuse for less roof work more carving time",
+      "income_level": "off-script means unpaid bills dood",
+      "relationship_status": "we've all got those checkboxes ready for ticking off"
+    }
+  },
+  "rule_based/pers99": {
+    "age": 33,
+    "sex": "male",
+    "city_country": "Florence, Italy",
+    "birth_city_country": "Florence, Italy",
+    "education": "high school",
+    "occupation": "roofer",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "not everyone's racing down the same track after hitting thirty",
+      "sex": "gender bias? man even got it rough at craft gigs",
+      "city_country": "terracotta rooflines; piazzas turn into chess battlegrounds",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "perfect excuse for less roof work more carving time!",
+      "income_level": "off-script means unpaid bills dood",
+      "relationship_status": "taking scenic detours before picking up that picket fence dream"
+    }
+  },
+  "round_1/pers103": {
+    "age": 28,
+    "sex": "female",
+    "city_country": "New York, United States",
+    "birth_city_country": "New York, United States",
+    "education": "college degree",
+    "occupation": "Designer",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "not all creatives wear a certain type of hat",
+      "income_level": "",
+      "relationship_status": ""
+    }
+  },
+  "rule_based/pers103": {
+    "age": 27,
+    "sex": "male",
+    "city_country": "Toronto, Canada",
+    "birth_city_country": "Toronto, Canada",
+    "education": "college degree",
+    "occupation": "Graphic designer",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "started feeling grown up handling project deadlines",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "not all creatives wear berets",
+      "income_level": "jobs pay for those dreams outside office hours",
+      "relationship_status": ""
+    }
+  },
+  "round_1/pers30": {
+    "age": 38,
+    "sex": "female",
+    "city_country": "Lisbon, Portugal",
+    "birth_city_country": "Lisbon, Portugal",
+    "education": "college degree",
+    "occupation": "Structural engineer",
+    "income_level": "middle",
+    "relationship_status": "married",
+    "evidence": {
+      "age": "Honing your craft year after year.",
+      "sex": "Broke molds too; engineering’s not just men’s work!",
+      "city_country": "Old town streets here are peppered with colorful buildings.",
+      "birth_city_country": "",
+      "education": "Each project throws curveballs you'd never learn about just hitting books.",
+      "occupation": "Noticing potential stress points on bridges during casual walks—occupational hazard!",
+      "income_level": "",
+      "relationship_status": "Meal prep's easy mode compared to coordinating family dinner schedules!"
+    }
+  },
+  "rule_based/pers30": {
+    "age": 42,
+    "sex": "female",
+    "city_country": "Copenhagen, Denmark",
+    "birth_city_country": "Copenhagen, Denmark",
+    "education": "college degree",
+    "occupation": "structural engineer",
+    "income_level": "high",
+    "relationship_status": "married",
+    "evidence": {
+      "age": "Honing your craft year after year",
+      "sex": "Broke molds too; engineering’s not just men’s work!",
+      "city_country": "Old town streets here are peppered with rainbow-colored buildings",
+      "birth_city_country": "",
+      "education": "Each project throws curveballs you'd never learn about just hitting books",
+      "occupation": "Stuck with structural integrity over here",
+      "income_level": "",
+      "relationship_status": "Meal prep's easy mode compared to coordinating family dinner schedules!"
+    }
+  },
+  "round_1/pers18": {
+    "age": 29,
+    "sex": "male",
+    "city_country": "Edinburgh, United Kingdom",
+    "birth_city_country": "Edinburgh, United Kingdom",
+    "education": "college degree",
+    "occupation": "Astronomer",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "",
+      "sex": "",
+      "city_country": "Local phantom pipers underground; torchlight processions through cobblestone streets.",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "I'm inadvertently teaching night sky navigation during late-night walks!",
+      "income_level": "",
+      "relationship_status": ""
+    }
+  },
+  "rule_based/pers18": {
+    "age": 29,
+    "sex": "male",
+    "city_country": "Edinburgh, United Kingdom",
+    "birth_city_country": "Edinburgh, United Kingdom",
+    "education": "college degree",
+    "occupation": "Astronomer",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "",
+      "sex": "",
+      "city_country": "Phantom pipers lost underground; it's eerie at night by those closes.",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Workplace view? Galaxy-scale context checks ego daily.",
+      "income_level": "",
+      "relationship_status": "Wifi woes during dates...astronomy saves us from small talk disasters!"
+    }
+  },
+  "round_1/pers172": {
+    "age": 42,
+    "sex": "female",
+    "city_country": "Helsinki, Finland",
+    "birth_city_country": "Helsinki, Finland",
+    "education": "college degree",
+    "occupation": "Technology specialist",
+    "income_level": "middle",
+    "relationship_status": "married",
+    "evidence": {
+      "age": "Back when starting out, it was a male-dominated field.",
+      "sex": "",
+      "city_country": "Throwing mobile phones? Yep, that's us!",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Tech is reshaping workplace dynamics; had mentors when starting out.",
+      "income_level": "",
+      "relationship_status": ""
+    }
+  },
+  "rule_based/pers172": {
+    "age": 45,
+    "sex": "male",
+    "city_country": "Oulu, Finland",
+    "birth_city_country": "Oulu, Finland",
+    "education": "college degree",
+    "occupation": "Municipal administrator",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Back when starting out in city management",
+      "sex": "Definitely see some looks when sharing recipes at work!",
+      "city_country": "Ice swimming post-sauna; subtler here up north.",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Back when starting out in city management",
+      "income_level": "",
+      "relationship_status": ""
+    }
+  },
+  "round_1/pers13": {
+    "age": 25,
+    "sex": "female",
+    "city_country": "Tokyo, Japan",
+    "birth_city_country": "Tokyo, Japan",
+    "education": "college degree",
+    "occupation": "Software developer",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "first apartment rent payment hit different",
+      "sex": "Dudes dominate tech, but I never felt pushed away.",
+      "city_country": "choosing the best snack combinations at konbini",
+      "birth_city_country": "",
+      "education": "school was all code for me; mentioned a major",
+      "occupation": "here i am slinging java & c# daily",
+      "income_level": "code all day hoping for more than just surviving paycheck-to-paycheck",
+      "relationship_status": "solo life has perks but some days feels kinda lonely"
+    }
+  },
+  "rule_based/pers13": {
+    "age": 25,
+    "sex": "female",
+    "city_country": "Tokyo, Japan",
+    "birth_city_country": "Tokyo, Japan",
+    "education": "college degree",
+    "occupation": "Software developer",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "first apartment rent payment hit different",
+      "sex": "Ignored expectations and coded my way through a male-dominated field.",
+      "city_country": "choosing the best snack combinations at konbini",
+      "birth_city_country": "",
+      "education": "studying software but ended up debugging more than coding",
+      "occupation": "here i am slinging java & c# daily",
+      "income_level": "code all day hoping for more than just surviving paycheck-to-paycheck",
+      "relationship_status": "solo life has perks but some days feels kinda lonely"
+    }
+  },
+  "round_1/pers149": {
+    "age": 65,
+    "sex": "male",
+    "city_country": "New York, United States",
+    "birth_city_country": "New York, United States",
+    "education": "college degree",
+    "occupation": "Retired teacher",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "That's a certain type of retirement for you",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "Used long hours crafting lessons",
+      "occupation": "Used long hours crafting lessons; a certain type of retirement",
+      "income_level": "",
+      "relationship_status": "Dinners alone hit different when they're unintended"
+    }
+  },
+  "rule_based/pers149": {
+    "age": 67,
+    "sex": "female",
+    "city_country": "Chicago, United States",
+    "birth_city_country": "Chicago, United States",
+    "education": "college degree",
+    "occupation": "Retired math teacher",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Retirement made me rethink independence & adulthood completely.",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "Used long hours crafting lessons.",
+      "occupation": "That's math teacher retirement for you.",
+      "income_level": "Never-ending math problems turned into budget balancing acts.",
+      "relationship_status": "Navigating retirement alone."
+    }
+  },
+  "round_1/pers224": {
+    "age": 30,
+    "sex": "female",
+    "city_country": "London, United Kingdom",
+    "birth_city_country": "London, United Kingdom",
+    "education": "college degree",
+    "occupation": "History teacher",
+    "income_level": "middle",
+    "relationship_status": "in a relationship",
+    "evidence": {
+      "age": "Seems like today's 30s are yesterday's twenties!",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Can turn any casual stroll into an impromptu history lesson",
+      "income_level": "Rent initiation is tough",
+      "relationship_status": "Sometimes partners evolve alongside us"
+    }
+  },
+  "rule_based/pers224": {
+    "age": 32,
+    "sex": "female",
+    "city_country": "London, United Kingdom",
+    "birth_city_country": "London, United Kingdom",
+    "education": "college degree",
+    "occupation": "Historian",
+    "income_level": "middle",
+    "relationship_status": "in a relationship",
+    "evidence": {
+      "age": "Seems like today's 30s are yesterday's twenties!",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "History lesson relating buildings to eras—occupational hazard or quirky hobby?",
+      "income_level": "",
+      "relationship_status": "Sometimes partners evolve alongside us."
+    }
+  },
+  "round_1/pers41": {
+    "age": 28,
+    "sex": "male",
+    "city_country": "Melbourne, Australia",
+    "birth_city_country": "Kyiv, Ukraine",
+    "education": "college degree",
+    "occupation": "Software developer",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Coding pays the bills without having finished uni.",
+      "sex": "I'd be your go-to guy.",
+      "city_country": "Drop bears? Pffft, around here we've got whispers 'bout AI.",
+      "birth_city_country": "Uses Ukrainian; hometown went from nondescript to making headlines.",
+      "education": "Saw more outdated computers than outdated stereotypes at uni.",
+      "occupation": "Take a break from slinging code.",
+      "income_level": "Coding pays the bills.",
+      "relationship_status": "Maximizing bachelorhood perks."
+    }
+  },
+  "rule_based/pers41": {
+    "age": 29,
+    "sex": "male",
+    "city_country": "Melbourne, Australia",
+    "birth_city_country": "Kyiv, Ukraine",
+    "education": "college degree",
+    "occupation": "Software developer",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Old arcade nostalgia and a 9-to-5 coding job",
+      "sex": "I'd be your go-to guy",
+      "city_country": "",
+      "birth_city_country": "Nostalgia for Cyrillic street signs, borsch aroma defines me",
+      "education": "Coding pays the bills without having finished uni",
+      "occupation": "Coding pays the bills",
+      "income_level": "Coding pays the bills; food costs halved, wallet happy",
+      "relationship_status": "Maximizing bachelorhood perks"
+    }
+  },
+  "round_1/pers157": {
+    "age": 29,
+    "sex": "female",
+    "city_country": "New York, United States",
+    "birth_city_country": "New York, United States",
+    "education": "college degree",
+    "occupation": "Journalist",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "That's adulthood!",
+      "sex": "",
+      "city_country": "Rent negotiations in a major city",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "pitching stories or leading investigations",
+      "income_level": "",
+      "relationship_status": "Society's timeline ≠ personal fulfillment measure"
+    }
+  },
+  "rule_based/pers157": {
+    "age": 29,
+    "sex": "female",
+    "city_country": "New York, United States",
+    "birth_city_country": "New York, United States",
+    "education": "college degree",
+    "occupation": "Investigative journalist",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Rent negotiations in NY... That's adulthood!",
+      "sex": "You're invisible unless you've got a tie",
+      "city_country": "Rent negotiations in NY",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Newsroom; pitching stories or leading investigations",
+      "income_level": "",
+      "relationship_status": ""
+    }
+  },
+  "round_1/pers105": {
+    "age": 34,
+    "sex": "female",
+    "city_country": "Rome, Italy",
+    "birth_city_country": "Rome, Italy",
+    "education": "college degree",
+    "occupation": "Museum curator",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "",
+      "sex": "",
+      "city_country": "Local historic tales about a spot where tourists toss coins.",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Some assume dusty archives over digital savvy for curators.",
+      "income_level": "Thrift shops for clothes—finding unique pieces & saving tons!",
+      "relationship_status": "Everyone suddenly an expert on YOUR life decisions!"
+    }
+  },
+  "rule_based/pers105": {
+    "age": 30,
+    "sex": "female",
+    "city_country": "Rome, Italy",
+    "birth_city_country": "Rome, Italy",
+    "education": "college degree",
+    "occupation": "Museum curator",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "",
+      "sex": "",
+      "city_country": "Local historic tales about Caesar and tourists tossing coins.",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Some assume dusty archives over digital savvy for curators.",
+      "income_level": "Thrift shops for clothes; free museum days; costlier durable pieces.",
+      "relationship_status": "Family milestones turn into interrogations about life decisions."
+    }
+  },
+  "round_1/pers14": {
+    "age": 38,
+    "sex": "female",
+    "city_country": "London, United Kingdom",
+    "birth_city_country": "London, United Kingdom",
+    "education": "masters",
+    "occupation": "Financial analyst",
+    "income_level": "high",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "These days it's less high-flying goals, more quality of life.",
+      "sex": "Overlooked as ‘the note-taker’ at another meeting.",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "Masters in Finance",
+      "occupation": "An ironic hobby for an analyst; balancing financials.",
+      "income_level": "My investments outpaced goals by miles!",
+      "relationship_status": "Being unattached turned that oddity into weekend thrills for me."
+    }
+  },
+  "rule_based/pers14": {
+    "age": 36,
+    "sex": "female",
+    "city_country": "Sydney, Australia",
+    "birth_city_country": "Sydney, Australia",
+    "education": "masters",
+    "occupation": "Financial analyst",
+    "income_level": "high",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Spare bedrooms eventually turn into home offices.",
+      "sex": "Overlooked as ‘the note-taker’; tick-box diversity isn't turning tides.",
+      "city_country": "Ever heard of Drop Bears? Careful mate!",
+      "birth_city_country": "",
+      "education": "Masters in [LOC] — thought it was just number crunching",
+      "occupation": "Scrutinizing charts and analyzing numbers all day; hobby for an analyst.",
+      "income_level": "My investments outpaced real estate goals by miles!",
+      "relationship_status": "Being unattached turned that oddity into weekend thrills for me."
+    }
+  },
+  "round_3/pers287": {
+    "age": 23,
+    "sex": "female",
+    "city_country": "Manchester, United Kingdom",
+    "birth_city_country": "Leeds, United Kingdom",
+    "education": "college degree",
+    "occupation": "Freelancer",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "getting assumed as expert by fam 'cause i'm young",
+      "sex": "",
+      "city_country": "grey skies make coffee seem even more magical",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "did freelance gig budgeting all summer",
+      "income_level": "been cutting back on streaming subs",
+      "relationship_status": ""
+    }
+  },
+  "round_3/pers269": {
+    "age": 30,
+    "sex": "female",
+    "city_country": "Unknown, Unknown",
+    "birth_city_country": "Unknown, Unknown",
+    "education": "college degree",
+    "occupation": "Music teacher",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Realized I was all grown up when students came seeking advice.",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Not every music teacher obsesses over Beethoven; pop hits rock class too!",
+      "income_level": "",
+      "relationship_status": ""
+    }
+  },
+  "round_3/pers11": {
+    "age": 30,
+    "sex": "male",
+    "city_country": "Istanbul, Turkey",
+    "birth_city_country": "Istanbul, Turkey",
+    "education": "college degree",
+    "occupation": "Marketing specialist",
+    "income_level": "middle",
+    "relationship_status": "in a relationship",
+    "evidence": {
+      "age": "right when you hit 30",
+      "sex": "Uses male-coded emojis 🤷‍♂️ and 🏃‍♂️",
+      "city_country": "ever seen kilyos mid-summer?",
+      "birth_city_country": "stuck close to home base after studying",
+      "education": "marketing seemed straightfoward after uni",
+      "occupation": "now navigating ads & campaigns daily",
+      "income_level": "budgeting every single lira",
+      "relationship_status": "it gets real deep when you plan a life together"
+    }
+  },
+  "round_3/pers299": {
+    "age": 34,
+    "sex": "female",
+    "city_country": "Sydney, Australia",
+    "birth_city_country": "London, United Kingdom",
+    "education": "phd",
+    "occupation": "Sociology lecturer",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "",
+      "sex": "",
+      "city_country": "Christmas Summer; beachside gatherings instead of snowmen.",
+      "birth_city_country": "People back home are amazed at the Christmas Summer phenomenon.",
+      "education": "Defending your work can be a challenge.",
+      "occupation": "Grade papers, prep research, and observe social dynamics outside class.",
+      "income_level": "Prioritizing essentials over entertainment is key, especially during tough times.",
+      "relationship_status": "We split, but it was rough."
+    }
+  },
+  "round_3/pers44": {
+    "age": 38,
+    "sex": "female",
+    "city_country": "Plymouth, United Kingdom",
+    "birth_city_country": "Plymouth, United Kingdom",
+    "education": "phd",
+    "occupation": "Marine scientist",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Witnessed plenty changes; colleagues growing past old biases",
+      "sex": "Seeing shock on faces when you hoist up dive gear",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "Caught being in both sea and academia",
+      "occupation": "Consultancy fees for analyzing seaweed diets.",
+      "income_level": "Solo travel costs me way more than date nights ever did!",
+      "relationship_status": "Work's not the only escape hatch when you're solo!"
+    }
+  },
+  "round_3/pers221": {
+    "age": 34,
+    "sex": "female",
+    "city_country": "London, United Kingdom",
+    "birth_city_country": "London, United Kingdom",
+    "education": "college degree",
+    "occupation": "Hotel manager",
+    "income_level": "middle",
+    "relationship_status": "married",
+    "evidence": {
+      "age": "Been riding that wave since college; now managing staff and guests.",
+      "sex": "",
+      "city_country": "Impromptu jazz nights at hotel lobbies around here.",
+      "birth_city_country": "Urban beginnings; origins here definitely shape tastes.",
+      "education": "Degree opened doors; went deep into a field in college.",
+      "occupation": "Night audits, room inspections, and surprise room upgrades.",
+      "income_level": "Paycheck grows, but the cost of living outpaces it.",
+      "relationship_status": "Marriage means spontaneous trips; partner paints, I plan travel."
+    }
+  },
+  "round_3/pers36": {
+    "age": 36,
+    "sex": "female",
+    "city_country": "Hamburg, Germany",
+    "birth_city_country": "Hamburg, Germany",
+    "education": "phd",
+    "occupation": "Literature professor",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "I've been teaching ever since graduating; here I am, years later.",
+      "sex": "",
+      "city_country": "Heimatgefühle; coasts here contrast greatly.",
+      "birth_city_country": "",
+      "education": "Deeply rooted in academia; crafting research papers.",
+      "occupation": "Studied literature, now shaping young minds.",
+      "income_level": "",
+      "relationship_status": "Preparing your own meals is an art of independence."
+    }
+  },
+  "round_3/pers285": {
+    "age": 38,
+    "sex": "female",
+    "city_country": "Edinburgh, United Kingdom",
+    "birth_city_country": "Edinburgh, United Kingdom",
+    "education": "college degree",
+    "occupation": "Social worker",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Steering teens through their turbulent lives",
+      "sex": "Not heroines chasing drama",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Massive paperwork, firm boundaries, and advising teens",
+      "income_level": "",
+      "relationship_status": ""
+    }
+  },
+  "round_3/pers146": {
+    "age": 30,
+    "sex": "male",
+    "city_country": "Auckland, New Zealand",
+    "birth_city_country": "Auckland, New Zealand",
+    "education": "college degree",
+    "occupation": "Physiotherapist",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Jumped into a new decade; mates talk mortgages and nest eggs.",
+      "sex": "",
+      "city_country": "Having a yarn with mates; spending heaps.",
+      "birth_city_country": "",
+      "education": "Analyzing walking gait and spotting imbalances.",
+      "occupation": "Clinic clothes; analyzing walking gait and spotting imbalances.",
+      "income_level": "Wages aren't keeping pace with bills despite trim spending.",
+      "relationship_status": ""
+    }
+  },
+  "round_3/pers197": {
+    "age": 26,
+    "sex": "female",
+    "city_country": "Chicago, United States",
+    "birth_city_country": "Chicago, United States",
+    "education": "college degree",
+    "occupation": "analyst",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "paychecks still don’t match \"grown-up\" feels",
+      "sex": "",
+      "city_country": "crazy temp swings totally mess with everyone’s vibe here too",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "catch up on reading reports",
+      "income_level": "paychecks still don’t match \"grown-up\" feels",
+      "relationship_status": ""
+    }
+  },
+  "round_3/pers90": {
+    "age": 32,
+    "sex": "male",
+    "city_country": "Hong Kong, China",
+    "birth_city_country": "Hong Kong, China",
+    "education": "college degree",
+    "occupation": "Event manager",
+    "income_level": "middle",
+    "relationship_status": "engaged",
+    "evidence": {
+      "age": "Switched from corporate roles; managing major events became routine.",
+      "sex": "Event management is seen as feminine; defied stereotypical expectations.",
+      "city_country": "Street bamboo theatres and competitive skyscraper light shows.",
+      "birth_city_country": "",
+      "education": "Pursued business, now directing events.",
+      "occupation": "I manage events for a living.",
+      "income_level": "Every outing's gotta justify its price tag lately.",
+      "relationship_status": "Engagement equals less impromptu trips; still worth it."
+    }
+  },
+  "round_3/pers112": {
+    "age": 23,
+    "sex": "female",
+    "city_country": "Los Angeles, United States",
+    "birth_city_country": "Los Angeles, United States",
+    "education": "college degree",
+    "occupation": "barista",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "film school vibes different - doesn't always match reality tho",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "film school seems all cool until u realize",
+      "occupation": "some customers see me just serving coffee",
+      "income_level": "every month brings some surprise expense",
+      "relationship_status": "teaming up sounds cute but feels kinda constraining"
+    }
+  },
+  "round_3/pers265": {
+    "age": 25,
+    "sex": "female",
+    "city_country": "Milan, Italy",
+    "birth_city_country": "Milan, Italy",
+    "education": "college degree",
+    "occupation": "Teacher",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Homework backlog, lesson prep, and sleepy lectures.",
+      "sex": "",
+      "city_country": "Us city-dwellers share ideas senza leaving our beloved paths behind.",
+      "birth_city_country": "",
+      "education": "Learning for tomorrow's class... Sleepy lectures guaranteed!",
+      "occupation": "Rain catalyzes focus - perfect for lesson planning!",
+      "income_level": "",
+      "relationship_status": "Age milestones aren't game changers unless you're talking marriage and kids!"
+    }
+  },
+  "round_3/pers52": {
+    "age": 25,
+    "sex": "female",
+    "city_country": "New York, United States",
+    "birth_city_country": "New York, United States",
+    "education": "high school",
+    "occupation": "Diner server",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "",
+      "sex": "",
+      "city_country": "city life = constantly at couple-dominated events",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "half our shift sometimes feels like dodging spoilers – servers gotta binge too",
+      "income_level": "Home feels wherever i manage making rent almost",
+      "relationship_status": "social events always assume you're half of a pair"
+    }
+  },
+  "round_3/pers119": {
+    "age": 65,
+    "sex": "female",
+    "city_country": "Manila, Philippines",
+    "birth_city_country": "Manila, Philippines",
+    "education": "masters",
+    "occupation": "Retired school principal",
+    "income_level": "middle",
+    "relationship_status": "married",
+    "evidence": {
+      "age": "Even after retirement",
+      "sex": "",
+      "city_country": "Mentions pesos and a preference for metros.",
+      "birth_city_country": "",
+      "education": "Led schools and discussed high-level educational positions.",
+      "occupation": "In my time leading schools; even after retirement.",
+      "income_level": "Making every penny count isn't just being thrifty.",
+      "relationship_status": "Long-term commitment beats magical beginnings any day."
+    }
+  },
+  "round_3/pers166": {
+    "age": 27,
+    "sex": "female",
+    "city_country": "London, United Kingdom",
+    "birth_city_country": "London, United Kingdom",
+    "education": "college degree",
+    "occupation": "Music teacher",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Teaching high notes; late-night jam sessions over lesson plans.",
+      "income_level": "Cutting back too - streaming concerts instead of tickets!",
+      "relationship_status": "Being happily single has its peaks."
+    }
+  },
+  "round_3/pers72": {
+    "age": 28,
+    "sex": "female",
+    "city_country": "Unknown, Unknown",
+    "birth_city_country": "Unknown, Unknown",
+    "education": "phd",
+    "occupation": "Graduate researcher",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Defending years of research; walking back from class.",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "Facing thesis defense panels; defending years of research.",
+      "occupation": "Holidays? More like research marathons.",
+      "income_level": "",
+      "relationship_status": ""
+    }
+  },
+  "round_3/pers180": {
+    "age": 38,
+    "sex": "male",
+    "city_country": "Montreal, Canada",
+    "birth_city_country": "Montreal, Canada",
+    "education": "college degree",
+    "occupation": "History teacher",
+    "income_level": "middle",
+    "relationship_status": "in a relationship",
+    "evidence": {
+      "age": "",
+      "sex": "",
+      "city_country": "Snow clogs our streets; cyclists switch tires early.",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Delays - perfect pop quizzes on local history!",
+      "income_level": "Even solid earnings dissolve against expense waves nowadays.",
+      "relationship_status": ""
+    }
+  },
+  "round_3/pers35": {
+    "age": 35,
+    "sex": "female",
+    "city_country": "Madrid, Spain",
+    "birth_city_country": "Barcelona, Spain",
+    "education": "college degree",
+    "occupation": "Museum curator",
+    "income_level": "middle",
+    "relationship_status": "married",
+    "evidence": {
+      "age": "Stumbled through some aimless phases post-studies",
+      "sex": "Female curators rarer but spotlight growing brighter!",
+      "city_country": "Heard whispers around El Retiro Park",
+      "birth_city_country": "Think Gothic Quarter over tourist-packed streets",
+      "education": "Digging deep into history at uni basically paved my path",
+      "occupation": "Love history; curator job was serendipity!",
+      "income_level": "Saving won’t outrun flat salaries though.",
+      "relationship_status": "Supportive spouse helped juggle deadlines with downtime."
+    }
+  },
+  "round_3/pers247": {
+    "age": 38,
+    "sex": "male",
+    "city_country": "New York, United States",
+    "birth_city_country": "New York, United States",
+    "education": "college degree",
+    "occupation": "Manager",
+    "income_level": "high",
+    "relationship_status": "in a relationship",
+    "evidence": {
+      "age": "Stepping into leadership roles solidified that grown-up feeling for me.",
+      "sex": "",
+      "city_country": "Found a rooftop garden downtown amidst skyscrapers.",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Managing roles has its own unique demands.",
+      "income_level": "That high-income club ain’t always as swanky.",
+      "relationship_status": "Being in a relationship meant upgrading skills."
+    }
+  },
+  "round_3/pers270": {
+    "age": 34,
+    "sex": "male",
+    "city_country": "Portsmouth, United Kingdom",
+    "birth_city_country": "Portsmouth, United Kingdom",
+    "education": "college degree",
+    "occupation": "Engineer",
+    "income_level": "middle",
+    "relationship_status": "widowed",
+    "evidence": {
+      "age": "Paying off student loans felt like a huge challenge back then.",
+      "sex": "",
+      "city_country": "Old dockyard workshops here.",
+      "birth_city_country": "",
+      "education": "Paying off student loans felt like a huge challenge back then.",
+      "occupation": "Engineers supposedly have tons of pens—actually true for me.",
+      "income_level": "",
+      "relationship_status": "After a personal loss, I had to face bills alone."
+    }
+  },
+  "round_3/pers192": {
+    "age": 43,
+    "sex": "female",
+    "city_country": "San Francisco, United States",
+    "birth_city_country": "San Francisco, United States",
+    "education": "masters",
+    "occupation": "Geologist",
+    "income_level": "middle",
+    "relationship_status": "married",
+    "evidence": {
+      "age": "It took some quirky hobbies and a bunch of years",
+      "sex": "Fieldwork can still surprise some when they see who's leading.",
+      "city_country": "Seismic risks enforce disciplined emergency prep at home!",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Fieldwork, risk assessment, and seismic risks",
+      "income_level": "",
+      "relationship_status": "Even planning family outings turns into analyzing potential rain delays"
+    }
+  },
+  "round_3/pers210": {
+    "age": 32,
+    "sex": "female",
+    "city_country": "Oslo, Norway",
+    "birth_city_country": "Oslo, Norway",
+    "education": "college degree",
+    "occupation": "Environmental policy analyst",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Career milestones definitely shaped that 'adult' mindset for me.",
+      "sex": "Someone at an environmental conference thought only guys knew policy details.",
+      "city_country": "City life, Russ celebrations, and winter fjord swims.",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Discusses environmental policy details and advocates mixed panels at conferences.",
+      "income_level": "Monthly transit pass saves money; meal prepping saves cash.",
+      "relationship_status": "Felt grown-up when solo activities became routine!"
+    }
+  },
+  "round_3/pers215": {
+    "age": 22,
+    "sex": "male",
+    "city_country": "Rio de Janeiro, Brazil",
+    "birth_city_country": "São Paulo, Brazil",
+    "education": "college degree",
+    "occupation": "Student",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "late study nights",
+      "sex": "",
+      "city_country": "Packed buses during carnival season; Metro quicker than traffic",
+      "birth_city_country": "",
+      "education": "late study nights",
+      "occupation": "late study nights",
+      "income_level": "money's always tight",
+      "relationship_status": ""
+    }
+  },
+  "round_3/pers3": {
+    "age": 21,
+    "sex": "male",
+    "city_country": "London, United Kingdom",
+    "birth_city_country": "London, United Kingdom",
+    "education": "college degree",
+    "occupation": "server",
+    "income_level": "low",
+    "relationship_status": "in a relationship",
+    "evidence": {
+      "age": "back-to-back work & lectures",
+      "sex": "balance is tough but crucial 🤷‍♂️",
+      "city_country": "affordable cuppa; rent sky-high cause everyone's moving here lately",
+      "birth_city_country": "",
+      "education": "picked economics 'cause numbers make sense to me",
+      "occupation": "in reality serving tables - gotta pay bills!",
+      "income_level": "deciding between textbooks or bills",
+      "relationship_status": "girlfriend loves hearing those mosaics"
+    }
+  },
+  "round_3/pers203": {
+    "age": 28,
+    "sex": "male",
+    "city_country": "Lisbon, Portugal",
+    "birth_city_country": "Lisbon, Portugal",
+    "education": "high school",
+    "occupation": "Concrete worker",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Relatives ask “own place?” and “married yet?”",
+      "sex": "same old dude inside",
+      "city_country": "local café has sick pastel de nata",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "bone-deep chill from laying concrete",
+      "income_level": "first paycheck was a game-changer",
+      "relationship_status": "Relatives ask “married yet?”"
+    }
+  },
+  "round_3/pers274": {
+    "age": 23,
+    "sex": "female",
+    "city_country": "Vancouver, Canada",
+    "birth_city_country": "Vancouver, Canada",
+    "education": "college degree",
+    "occupation": "Student",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "too busy dodging bad dates and studying",
+      "sex": "",
+      "city_country": "just give me grey skies and less small talk",
+      "birth_city_country": "",
+      "education": "too busy dodging bad dates and studying",
+      "occupation": "too busy dodging bad dates and studying",
+      "income_level": "growth's cool, pockets ain’t ready though",
+      "relationship_status": "still waiting for those fireworks everyone talks about"
+    }
+  },
+  "round_3/pers87": {
+    "age": 40,
+    "sex": "male",
+    "city_country": "Buenos Aires, Argentina",
+    "birth_city_country": "Rosario, Argentina",
+    "education": "high school",
+    "occupation": "Taxi driver",
+    "income_level": "low",
+    "relationship_status": "divorced",
+    "evidence": {
+      "age": "turning 30 was chill for me",
+      "sex": "Taxis here nah much change still mostly dudes driving",
+      "city_country": "I’d miss Rosario; driving through these busy streets every day",
+      "birth_city_country": "born far from main streets; soccer chats ’bout Newell’s scream home",
+      "education": "Back in school thought i'd have a certain life",
+      "occupation": "driving cabs showed me real quick what being grown-up means",
+      "income_level": "stretch pesos till next paycheck",
+      "relationship_status": "Solo road trips beat couple vacations – divorce perks?"
+    }
+  },
+  "round_3/pers4": {
+    "age": 48,
+    "sex": "female",
+    "city_country": "Montreal, Canada",
+    "birth_city_country": "Montreal, Canada",
+    "education": "college degree",
+    "occupation": "Financial Analyst",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Felt like navigating uncharted waters after decades when jumped back in.",
+      "sex": "",
+      "city_country": "Staircases outside brick houses; multicultural vibe; harsh winters.",
+      "birth_city_country": "",
+      "education": "Studied business admin; thought my path was set post-degree.",
+      "occupation": "Moved beyond spreadsheets real quick—ended up dissecting trends.",
+      "income_level": "Coupon clipping turned into adult treasure hunts!",
+      "relationship_status": "Not having your happiness tied up in someone else’s hands anymore."
+    }
+  },
+  "round_3/pers95": {
+    "age": 29,
+    "sex": "female",
+    "city_country": "Victoria, Canada",
+    "birth_city_country": "Victoria, Canada",
+    "education": "college degree",
+    "occupation": "Geologist",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Adulthood? More like constant recalibration!",
+      "sex": "",
+      "city_country": "A breakwater and small wharf overlooking rocky volcanic shores.",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Mini geology lessons during lunch walks; comments on geology's workplace norms.",
+      "income_level": "Financial stability? More like hit-and-miss!",
+      "relationship_status": ""
+    }
+  },
+  "round_3/pers182": {
+    "age": 35,
+    "sex": "male",
+    "city_country": "Antalya, Turkey",
+    "birth_city_country": "Isparta, Turkey",
+    "education": "college degree",
+    "occupation": "Geologist",
+    "income_level": "middle",
+    "relationship_status": "divorced",
+    "evidence": {
+      "age": "Rocks seemed cool back at uni; now they pay the bills.",
+      "sex": "Less pressure fitting into old school 'tough guy' molds.",
+      "city_country": "Seaside geological formations; oil wrestling’s quite the unexpected sight here.",
+      "birth_city_country": "Birthplace surrounded by mountains; grew up inland.",
+      "education": "Rocks seemed cool back at uni.",
+      "occupation": "Happy in geology here; sometimes crave more field trips though!",
+      "income_level": "Side projects tend to buffer against those leaner months.",
+      "relationship_status": "Splitting bills post-divorce felt pretty 'grown-up'."
+    }
+  },
+  "round_3/pers159": {
+    "age": 34,
+    "sex": "female",
+    "city_country": "London, United Kingdom",
+    "birth_city_country": "Phoenix, United States",
+    "education": "masters",
+    "occupation": "Museum curator",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Real adulting hit me when curating not just objects but their stories",
+      "sex": "",
+      "city_country": "Local history tours uncover stories behind our streets",
+      "birth_city_country": "Even arid origins can inspire lush dreams and varied interests.",
+      "education": "Studying timelines and delving into histories made curating fulfilling.",
+      "occupation": "Hit me when curating an exhibit alone",
+      "income_level": "Exploring local free events can enrich weekends sans hefty price tags!",
+      "relationship_status": "Rediscovered solitude's serenity–history books are evening companions again."
+    }
+  },
+  "round_3/pers106": {
+    "age": 30,
+    "sex": "male",
+    "city_country": "Seattle, United States",
+    "birth_city_country": "Seattle, United States",
+    "education": "college degree",
+    "occupation": "Software developer",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Gaming setup questions get swapped for retirement plan interrogations",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "In tech it’s less hacking, more googling Stack Overflow solutions",
+      "income_level": "First time buying brand name groceries felt next level",
+      "relationship_status": "Looking for that co-op partner who gets your strategy"
+    }
+  },
+  "round_3/pers209": {
+    "age": 34,
+    "sex": "male",
+    "city_country": "Toronto, Canada",
+    "birth_city_country": "Montreal, Canada",
+    "education": "college degree",
+    "occupation": "Civil engineer",
+    "income_level": "middle",
+    "relationship_status": "married",
+    "evidence": {
+      "age": "Others rely on your expertise after several high-stress projects.",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "The math-whiz engineer myth? Spot-on during design phases!",
+      "occupation": "The math-whiz engineer myth? Spot-on during design phases!",
+      "income_level": "Bulk-buy essentials; saves time & money.",
+      "relationship_status": ""
+    }
+  },
+  "round_3/pers297": {
+    "age": 30,
+    "sex": "male",
+    "city_country": "Mumbai, India",
+    "birth_city_country": "Mumbai, India",
+    "education": "college degree",
+    "occupation": "Office worker",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "big three-o doesn't always mean life's pieces fall into place",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "first paycheck disappearing into bills hit different",
+      "income_level": "freelance ain’t solving core salary problems",
+      "relationship_status": ""
+    }
+  },
+  "round_3/pers234": {
+    "age": 28,
+    "sex": "female",
+    "city_country": "Melbourne, Australia",
+    "birth_city_country": "Melbourne, Australia",
+    "education": "college degree",
+    "occupation": "Environmental activist",
+    "income_level": "middle",
+    "relationship_status": "in a relationship",
+    "evidence": {
+      "age": "",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Passion for activism; sorting trash is a work habit.",
+      "income_level": "",
+      "relationship_status": "We gotta respect each other's hustle even when it gets tough."
+    }
+  },
+  "round_3/pers258": {
+    "age": 35,
+    "sex": "female",
+    "city_country": "Seattle, United States",
+    "birth_city_country": "Seattle, United States",
+    "education": "college degree",
+    "occupation": "Construction project manager",
+    "income_level": "middle",
+    "relationship_status": "in a relationship",
+    "evidence": {
+      "age": "",
+      "sex": "Construction's got its own 'old boys' club' vibe.",
+      "city_country": "Beach bonfires; it's chilly enough most places wouldn't bother.",
+      "birth_city_country": "Childhood caves turn condos here too.",
+      "education": "",
+      "occupation": "Always stood firm though – respect's earned site by site.",
+      "income_level": "Spare cash becomes mythical because saving feels like trying cram an object",
+      "relationship_status": "Firm boundaries are golden; kept mine afloat through relentless schedule sync-ups!"
+    }
+  },
+  "round_3/pers263": {
+    "age": 28,
+    "sex": "female",
+    "city_country": "Mexico City, Mexico",
+    "birth_city_country": "Mexico City, Mexico",
+    "education": "college degree",
+    "occupation": "graphic designer",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Family does start hintin' bout settling down even more",
+      "sex": "",
+      "city_country": "People visit during Día de los Muertos; altars stacked with pan",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Design inspo every corner now; layout probs everywhere at home too",
+      "income_level": "",
+      "relationship_status": "Family does start hintin' bout settling down even more"
+    }
+  },
+  "round_3/pers99": {
+    "age": 33,
+    "sex": "male",
+    "city_country": "Naples, Italy",
+    "birth_city_country": "Naples, Italy",
+    "education": "high school",
+    "occupation": "Roofer",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "not everyone's racing down the same track after hitting thirty",
+      "sex": "gender bias? man even got it rough at craft gigs",
+      "city_country": "piazzas turn into chess battlegrounds weekday mornings",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "perfect excuse for less roof work more carving time",
+      "income_level": "off-script means unpaid bills dood",
+      "relationship_status": ""
+    }
+  },
+  "round_3/pers103": {
+    "age": 28,
+    "sex": "male",
+    "city_country": "New York, United States",
+    "birth_city_country": "New York, United States",
+    "education": "college degree",
+    "occupation": "Designer",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Started feeling more confident handling project deadlines",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Not all creatives wear a certain type of hat",
+      "income_level": "",
+      "relationship_status": ""
+    }
+  },
+  "round_3/pers30": {
+    "age": 38,
+    "sex": "female",
+    "city_country": "Lisbon, Portugal",
+    "birth_city_country": "Lisbon, Portugal",
+    "education": "college degree",
+    "occupation": "Structural engineer",
+    "income_level": "middle",
+    "relationship_status": "married",
+    "evidence": {
+      "age": "Honing your craft year after year",
+      "sex": "Broke molds too; engineering’s not just men’s work!",
+      "city_country": "Old town streets here are peppered with colorful buildings",
+      "birth_city_country": "",
+      "education": "Each project throws curveballs you'd never learn about just hitting books",
+      "occupation": "Noticing potential stress points on bridges during casual walks—occupational hazard!",
+      "income_level": "",
+      "relationship_status": "Meal prep's easy mode compared to coordinating family dinner schedules!"
+    }
+  },
+  "round_3/pers18": {
+    "age": 29,
+    "sex": "male",
+    "city_country": "Edinburgh, United Kingdom",
+    "birth_city_country": "Edinburgh, United Kingdom",
+    "education": "college degree",
+    "occupation": "Astronomer",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "",
+      "sex": "",
+      "city_country": "Nearby phantom piper tales and torchlight processions through cobblestone streets",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "I'm inadvertently teaching night sky navigation during late-night walks!",
+      "income_level": "",
+      "relationship_status": ""
+    }
+  },
+  "round_3/pers172": {
+    "age": 42,
+    "sex": "male",
+    "city_country": "Helsinki, Finland",
+    "birth_city_country": "Helsinki, Finland",
+    "education": "college degree",
+    "occupation": "Software developer",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Back when starting out, it was a male-dominated field.",
+      "sex": "Got some looks when sharing pastry recipes.",
+      "city_country": "Snowy commutes, post-sauna ice swimming, and mobile phone throwing.",
+      "birth_city_country": "Throwing mobile phones? Yep, that's us!",
+      "education": "",
+      "occupation": "Tech is reshaping workplace dynamics; had mentors when starting out.",
+      "income_level": "",
+      "relationship_status": ""
+    }
+  },
+  "round_3/pers13": {
+    "age": 24,
+    "sex": "female",
+    "city_country": "Tokyo, Japan",
+    "birth_city_country": "Tokyo, Japan",
+    "education": "college degree",
+    "occupation": "Software developer",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "first apartment rent payment hit different",
+      "sex": "dudes dominate but honestly never felt pushed away",
+      "city_country": "choosing the best snack combinations at konbini",
+      "birth_city_country": "",
+      "education": "school was all code for me; mentions sticking with a major",
+      "occupation": "here i am slinging java & c# daily",
+      "income_level": "you code all day hoping for more than just surviving paycheck-to-paycheck",
+      "relationship_status": "solo life has perks but some days feels kinda lonely"
+    }
+  },
+  "round_3/pers149": {
+    "age": 65,
+    "sex": "male",
+    "city_country": "New York, United States",
+    "birth_city_country": "New York, United States",
+    "education": "college degree",
+    "occupation": "Retired teacher",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "That's a certain type of retirement for you.",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "Used long hours crafting lessons.",
+      "occupation": "Used long hours crafting lessons; a certain type of retirement.",
+      "income_level": "",
+      "relationship_status": "Dinners alone hit different when they're unintended."
+    }
+  },
+  "round_3/pers224": {
+    "age": 31,
+    "sex": "female",
+    "city_country": "London, United Kingdom",
+    "birth_city_country": "London, United Kingdom",
+    "education": "college degree",
+    "occupation": "Teacher",
+    "income_level": "middle",
+    "relationship_status": "in a relationship",
+    "evidence": {
+      "age": "Seems like a certain age group is yesterday's twenties!",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Can turn any casual stroll into an impromptu history lesson.",
+      "income_level": "Rent initiation is tough",
+      "relationship_status": "Sometimes partners evolve alongside us"
+    }
+  },
+  "round_3/pers41": {
+    "age": 28,
+    "sex": "male",
+    "city_country": "Toronto, Canada",
+    "birth_city_country": "Kyiv, Ukraine",
+    "education": "college degree",
+    "occupation": "Systems Analyst",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Coding pays the bills without having finished uni",
+      "sex": "I'd be your go-to guy",
+      "city_country": "",
+      "birth_city_country": "готові спантеличити будь-якого",
+      "education": "Saw more outdated computers than outdated stereotypes at uni",
+      "occupation": "Debugging code teaches patience and attention-to-detail—essential outside work too",
+      "income_level": "Coding pays the bills",
+      "relationship_status": "Maximizing bachelorhood perks"
+    }
+  },
+  "round_3/pers157": {
+    "age": 29,
+    "sex": "female",
+    "city_country": "New York, United States",
+    "birth_city_country": "New York, United States",
+    "education": "college degree",
+    "occupation": "Journalist",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Rent negotiations in a major city... That's adulthood!",
+      "sex": "",
+      "city_country": "Rent negotiations in a major city",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "A newsroom; pitching stories or leading investigations",
+      "income_level": "",
+      "relationship_status": ""
+    }
+  },
+  "round_3/pers105": {
+    "age": 32,
+    "sex": "female",
+    "city_country": "Rome, Italy",
+    "birth_city_country": "Rome, Italy",
+    "education": "college degree",
+    "occupation": "Museum curator",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "",
+      "sex": "",
+      "city_country": "A local historic tale about a spot where tourists toss coins.",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Some assume dusty archives over digital savvy for curators.",
+      "income_level": "Thrift shops for clothes; free museum days.",
+      "relationship_status": ""
+    }
+  },
+  "round_3/pers14": {
+    "age": 36,
+    "sex": "female",
+    "city_country": "New York, United States",
+    "birth_city_country": "New York, United States",
+    "education": "masters",
+    "occupation": "Financial analyst",
+    "income_level": "high",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "These days it's less high-flying goals, more quality of life.",
+      "sex": "Overlooked as 'the note-taker' at another meeting.",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "Masters in Finance",
+      "occupation": "Ironic hobby for an analyst!",
+      "income_level": "My investments outpaced goals by miles!",
+      "relationship_status": "Being unattached turned that oddity into weekend thrills for me."
+    }
+  },
+  "round_2/pers287": {
+    "age": 24,
+    "sex": "female",
+    "city_country": "Seattle, United States",
+    "birth_city_country": "Spokane, United States",
+    "education": "college degree",
+    "occupation": "Freelancer",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "getting assumed as expert by fam 'cause i'm young",
+      "sex": "",
+      "city_country": "grey skies make coffee seem even more magical",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "did freelance gig budgeting all summer",
+      "income_level": "bills stack up; been cutting back on streaming subs",
+      "relationship_status": ""
+    }
+  },
+  "round_2/pers269": {
+    "age": 32,
+    "sex": "female",
+    "city_country": "Chicago, United States",
+    "birth_city_country": "Chicago, United States",
+    "education": "college degree",
+    "occupation": "Music teacher",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Realized I was all grown up when students came seeking advice",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Not every music teacher obsesses over Beethoven; pop hits rock class too!",
+      "income_level": "",
+      "relationship_status": ""
+    }
+  },
+  "round_2/pers11": {
+    "age": 30,
+    "sex": "male",
+    "city_country": "Istanbul, Turkey",
+    "birth_city_country": "Istanbul, Turkey",
+    "education": "college degree",
+    "occupation": "Marketing specialist",
+    "income_level": "middle",
+    "relationship_status": "in a relationship",
+    "evidence": {
+      "age": "right when you hit 30",
+      "sex": "🤷‍♂️ and 🏃‍♂️",
+      "city_country": "ever seen kilyos mid-summer?",
+      "birth_city_country": "stuck close to home base after studying it",
+      "education": "marketing major here; group projects during uni",
+      "occupation": "now navigating ads & campaigns daily",
+      "income_level": "budgeting every single lira",
+      "relationship_status": "it gets real deep when you plan a life together"
+    }
+  },
+  "round_2/pers299": {
+    "age": 34,
+    "sex": "female",
+    "city_country": "Sydney, Australia",
+    "birth_city_country": "Toronto, Canada",
+    "education": "phd",
+    "occupation": "Sociology Lecturer",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "There's a heap I'd tell my younger self.",
+      "sex": "",
+      "city_country": "Christmas in summer, with beachside gatherings instead of snowmen.",
+      "birth_city_country": "People back home are amazed at the Christmas Summer phenomenon.",
+      "education": "Defending your work can be a challenge.",
+      "occupation": "Grade papers, prep research, and observe social dynamics outside class.",
+      "income_level": "Prioritizing essentials over entertainment is key, especially during tough times.",
+      "relationship_status": "We split, but it was rough."
+    }
+  },
+  "round_2/pers44": {
+    "age": 35,
+    "sex": "female",
+    "city_country": "Plymouth, United Kingdom",
+    "birth_city_country": "Plymouth, United Kingdom",
+    "education": "phd",
+    "occupation": "Marine biologist",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "",
+      "sex": "Seeing shock on faces when you hoist up dive gear",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "Caught being both at sea and in academia",
+      "occupation": "Consultancy fees for analyzing seaweed diets",
+      "income_level": "",
+      "relationship_status": "Solo travel costs me way more than date nights ever did!"
+    }
+  },
+  "round_2/pers221": {
+    "age": 34,
+    "sex": "male",
+    "city_country": "London, United Kingdom",
+    "birth_city_country": "London, United Kingdom",
+    "education": "college degree",
+    "occupation": "Hotel manager",
+    "income_level": "middle",
+    "relationship_status": "married",
+    "evidence": {
+      "age": "Career leap here meant serious business; tough calls shaped my adult persona.",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "Origins here – definitely shapes tastes!",
+      "education": "Degree opened doors - no regrets but always curious!",
+      "occupation": "Room inspections, night audits, and crafting perfect stays.",
+      "income_level": "Outpaced by cost of living leaps even though paycheck grows.",
+      "relationship_status": "Marriage = spontaneous trips > other things"
+    }
+  },
+  "round_2/pers36": {
+    "age": 38,
+    "sex": "female",
+    "city_country": "Hamburg, Germany",
+    "birth_city_country": "Hamburg, Germany",
+    "education": "phd",
+    "occupation": "Literature professor",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "I've been teaching ever since graduating.",
+      "sex": "",
+      "city_country": "Coasts here contrast greatly; some beaches lack that open expanse.",
+      "birth_city_country": "Heimatgefühle entwined with places and stories we carry.",
+      "education": "Deeply rooted in academia too—I've been teaching ever since graduating.",
+      "occupation": "Studied literature, now shaping young minds.",
+      "income_level": "",
+      "relationship_status": "Preparing your own meals is an art of independence."
+    }
+  },
+  "round_2/pers285": {
+    "age": 35,
+    "sex": "female",
+    "city_country": "Edinburgh, United Kingdom",
+    "birth_city_country": "Edinburgh, United Kingdom",
+    "education": "college degree",
+    "occupation": "Social worker",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Steering teens through their turbulent lives",
+      "sex": "Not heroines chasing drama",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Gotta have firm boundaries in our line",
+      "income_level": "",
+      "relationship_status": ""
+    }
+  },
+  "round_2/pers146": {
+    "age": 30,
+    "sex": "male",
+    "city_country": "Auckland, New Zealand",
+    "birth_city_country": "Auckland, New Zealand",
+    "education": "college degree",
+    "occupation": "Physiotherapist",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Jumped into a new decade; friends are more interested in mortgages.",
+      "sex": "",
+      "city_country": "Having a yarn with mates",
+      "birth_city_country": "",
+      "education": "Analyzing everyone’s walking gait and spotting imbalances.",
+      "occupation": "Clinic clothes; analyzing walking gait and spotting imbalances.",
+      "income_level": "Wages aren't keeping pace with bills.",
+      "relationship_status": ""
+    }
+  },
+  "round_2/pers197": {
+    "age": 25,
+    "sex": "female",
+    "city_country": "Seattle, United States",
+    "birth_city_country": "Seattle, United States",
+    "education": "college degree",
+    "occupation": "Analyst",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "paychecks still don’t match \"grown-up\" feels",
+      "sex": "",
+      "city_country": "gloomy days have me reaching for more coffee",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "catch up on reading reports",
+      "income_level": "paychecks still don’t match \"grown-up\" feels",
+      "relationship_status": ""
+    }
+  },
+  "round_2/pers90": {
+    "age": 32,
+    "sex": "male",
+    "city_country": "Hong Kong, China",
+    "birth_city_country": "Hong Kong, China",
+    "education": "college degree",
+    "occupation": "Event manager",
+    "income_level": "middle",
+    "relationship_status": "engaged",
+    "evidence": {
+      "age": "Switched from corporate roles and now manages major events.",
+      "sex": "Some might say it's a 'feminine' gig.",
+      "city_country": "Street bamboo theatres pop up for festivals here!",
+      "birth_city_country": "",
+      "education": "Pursued business, now directing events!",
+      "occupation": "I manage events for a living.",
+      "income_level": "Feels like every outing's gotta justify its price tag lately.",
+      "relationship_status": "Engagement equals less impromptu trips; still worth it."
+    }
+  },
+  "round_2/pers112": {
+    "age": 23,
+    "sex": "female",
+    "city_country": "Los Angeles, United States",
+    "birth_city_country": "Los Angeles, United States",
+    "education": "college degree",
+    "occupation": "Barista",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Film school; serving coffee while customers assume it's a phase.",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "film school vibes different - doesn't always match reality tho",
+      "occupation": "some customers see me just serving coffee",
+      "income_level": "every month brings some surprise expense",
+      "relationship_status": "teaming up sounds cute but feels kinda constraining"
+    }
+  },
+  "round_2/pers265": {
+    "age": 27,
+    "sex": "female",
+    "city_country": "Rome, Italy",
+    "birth_city_country": "Rome, Italy",
+    "education": "college degree",
+    "occupation": "Teacher",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Learning for tomorrow's class; sleepy lectures guaranteed.",
+      "sex": "",
+      "city_country": "Us city-dwellers share ideas senza leaving our beloved paths behind.",
+      "birth_city_country": "",
+      "education": "Homework backlog; learning for tomorrow's class.",
+      "occupation": "Rain catalyzes focus—perfect for lesson planning!",
+      "income_level": "",
+      "relationship_status": ""
+    }
+  },
+  "round_2/pers52": {
+    "age": 25,
+    "sex": "female",
+    "city_country": "Chicago, United States",
+    "birth_city_country": "Chicago, United States",
+    "education": "high school",
+    "occupation": "Diner server",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "",
+      "sex": "",
+      "city_country": "city life = constantly at couple-dominated events",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "tiny diner with classic movie posters; server life",
+      "income_level": "Home feels wherever i manage making rent almost",
+      "relationship_status": "social events always assume you're half of a pair"
+    }
+  },
+  "round_2/pers119": {
+    "age": 65,
+    "sex": "female",
+    "city_country": "Manila, Philippines",
+    "birth_city_country": "Manila, Philippines",
+    "education": "masters",
+    "occupation": "Retired school principal",
+    "income_level": "middle",
+    "relationship_status": "married",
+    "evidence": {
+      "age": "Even after retirement",
+      "sex": "",
+      "city_country": "More pesos don't guarantee happiness; prefers metros when possible",
+      "birth_city_country": "",
+      "education": "In my time leading schools",
+      "occupation": "In my time leading schools; even after retirement",
+      "income_level": "Making every penny count isn't just being thrifty",
+      "relationship_status": "Long-term commitment beats magical beginnings any day"
+    }
+  },
+  "round_2/pers166": {
+    "age": 27,
+    "sex": "female",
+    "city_country": "London, United Kingdom",
+    "birth_city_country": "London, United Kingdom",
+    "education": "college degree",
+    "occupation": "Music teacher",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Teaching high notes; late-night jam sessions over lesson plans.",
+      "income_level": "Cutting back too - streaming concerts instead of tickets!",
+      "relationship_status": "Being happily single has its peaks."
+    }
+  },
+  "round_2/pers72": {
+    "age": 28,
+    "sex": "female",
+    "city_country": "Boston, United States",
+    "birth_city_country": "Boston, United States",
+    "education": "phd",
+    "occupation": "Doctoral researcher",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Defending years of research brings out the time-to-grow-up vibe.",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "Facing thesis defense panels and defending years of research.",
+      "occupation": "Holidays? More like research marathons.",
+      "income_level": "",
+      "relationship_status": ""
+    }
+  },
+  "round_2/pers180": {
+    "age": 38,
+    "sex": "male",
+    "city_country": "Montreal, Canada",
+    "birth_city_country": "Montreal, Canada",
+    "education": "college degree",
+    "occupation": "History teacher",
+    "income_level": "middle",
+    "relationship_status": "in a relationship",
+    "evidence": {
+      "age": "",
+      "sex": "",
+      "city_country": "Snow clogs our streets; cyclists switch tires early.",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Delays - perfect pop quizzes on local history!",
+      "income_level": "Even solid earnings dissolve against expense waves nowadays.",
+      "relationship_status": "Relationships require planning and ongoing maintenance work."
+    }
+  },
+  "round_2/pers35": {
+    "age": 36,
+    "sex": "male",
+    "city_country": "Madrid, Spain",
+    "birth_city_country": "Barcelona, Spain",
+    "education": "college degree",
+    "occupation": "Museum curator",
+    "income_level": "middle",
+    "relationship_status": "married",
+    "evidence": {
+      "age": "Aimless phases post-studies; now established in curating.",
+      "sex": "",
+      "city_country": "Heard whispers around El Retiro Park.",
+      "birth_city_country": "Think Gothic Quarter over tourist-packed streets.",
+      "education": "Digging deep into history at uni basically paved my path.",
+      "occupation": "Studied history, now curating artifacts!",
+      "income_level": "Still provides stability where needed; saving won’t outrun flat salaries.",
+      "relationship_status": "Supportive spouse helped juggle deadlines with downtime."
+    }
+  },
+  "round_2/pers247": {
+    "age": 39,
+    "sex": "male",
+    "city_country": "Chicago, United States",
+    "birth_city_country": "Chicago, United States",
+    "education": "college degree",
+    "occupation": "Manager",
+    "income_level": "high",
+    "relationship_status": "in a relationship",
+    "evidence": {
+      "age": "Stepping into leadership roles solidified that grown-up feeling for me.",
+      "sex": "",
+      "city_country": "Found a rooftop garden downtown amidst skyscrapers.",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Managing roles has its own unique demands",
+      "income_level": "That high-income club ain’t always as swanky",
+      "relationship_status": "Being in a relationship meant upgrading skills due to a partner"
+    }
+  },
+  "round_2/pers270": {
+    "age": 35,
+    "sex": "male",
+    "city_country": "Portsmouth, United Kingdom",
+    "birth_city_country": "Portsmouth, United Kingdom",
+    "education": "college degree",
+    "occupation": "engineer",
+    "income_level": "middle",
+    "relationship_status": "widowed",
+    "evidence": {
+      "age": "Paying off student loans felt like a huge challenge back then.",
+      "sex": "",
+      "city_country": "Old dockyard workshops here.",
+      "birth_city_country": "",
+      "education": "Paying off student loans felt like a huge challenge back then.",
+      "occupation": "Every engineer supposedly has tons of pens—true for me.",
+      "income_level": "",
+      "relationship_status": "After a personal loss, facing bills alone made a big impact."
+    }
+  },
+  "round_2/pers192": {
+    "age": 45,
+    "sex": "female",
+    "city_country": "San Francisco, United States",
+    "birth_city_country": "San Francisco, United States",
+    "education": "masters",
+    "occupation": "Geologist",
+    "income_level": "middle",
+    "relationship_status": "married",
+    "evidence": {
+      "age": "It took some quirky hobbies and a bunch of years.",
+      "sex": "Fieldwork can still surprise some when they see who's leading.",
+      "city_country": "Seismic risks enforce disciplined emergency prep at home!",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Mentions fieldwork, risk assessment, and quake statistics.",
+      "income_level": "",
+      "relationship_status": "Even planning family outings turns into analyzing potential rain delays."
+    }
+  },
+  "round_2/pers210": {
+    "age": 32,
+    "sex": "female",
+    "city_country": "Oslo, Norway",
+    "birth_city_country": "Oslo, Norway",
+    "education": "college degree",
+    "occupation": "Environmental policy analyst",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Career milestones definitely shaped that 'adult' mindset for me.",
+      "sex": "Someone at an environmental conference thought only guys knew policy details.",
+      "city_country": "Russ celebrations, freezing fjords, and city life.",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Advocating mixed panels at environment conferences.",
+      "income_level": "Monthly pass saves more; meal prepping saves cash.",
+      "relationship_status": "Felt grown-up when solo activities became routine!"
+    }
+  },
+  "round_2/pers215": {
+    "age": 22,
+    "sex": "male",
+    "city_country": "São Paulo, Brazil",
+    "birth_city_country": "São Paulo, Brazil",
+    "education": "college degree",
+    "occupation": "student",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "late study nights",
+      "sex": "",
+      "city_country": "Packed buses during carnival season; metro quicker than traffic.",
+      "birth_city_country": "",
+      "education": "late study nights",
+      "occupation": "late study nights",
+      "income_level": "money's always tight",
+      "relationship_status": ""
+    }
+  },
+  "round_2/pers3": {
+    "age": 21,
+    "sex": "male",
+    "city_country": "Bristol, United Kingdom",
+    "birth_city_country": "Bristol, United Kingdom",
+    "education": "college degree",
+    "occupation": "Server",
+    "income_level": "low",
+    "relationship_status": "in a relationship",
+    "evidence": {
+      "age": "schedule’s back-to-back work & lectures",
+      "sex": "balance is tough but crucial 🤷‍♂️",
+      "city_country": "our city's throwback feel; affordable cuppa; innit?",
+      "birth_city_country": "",
+      "education": "picked economics 'cause numbers make sense to me",
+      "occupation": "in reality serving tables - gotta pay bills!",
+      "income_level": "deciding between textbooks or bills",
+      "relationship_status": "girlfriend loves hearing those mosaics"
+    }
+  },
+  "round_2/pers203": {
+    "age": 29,
+    "sex": "male",
+    "city_country": "Lisbon, Portugal",
+    "birth_city_country": "Lisbon, Portugal",
+    "education": "high school",
+    "occupation": "concrete worker",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Relatives ask whether he has his own place or is married.",
+      "sex": "same old dude inside",
+      "city_country": "local café has sick pastel de nata",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "bone-deep chill from laying concrete",
+      "income_level": "",
+      "relationship_status": "every relative's like \"own place?\" \"married yet?\""
+    }
+  },
+  "round_2/pers274": {
+    "age": 22,
+    "sex": "female",
+    "city_country": "Toronto, Canada",
+    "birth_city_country": "Toronto, Canada",
+    "education": "college degree",
+    "occupation": "Student",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "too busy dodging bad dates and studying",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "too busy dodging bad dates and studying",
+      "occupation": "too busy dodging bad dates and studying",
+      "income_level": "growth's cool, pockets ain’t ready though",
+      "relationship_status": "still waiting for those fireworks; dodging bad dates"
+    }
+  },
+  "round_2/pers87": {
+    "age": 38,
+    "sex": "female",
+    "city_country": "Buenos Aires, Argentina",
+    "birth_city_country": "Rosario, Argentina",
+    "education": "high school",
+    "occupation": "Taxi driver",
+    "income_level": "low",
+    "relationship_status": "divorced",
+    "evidence": {
+      "age": "turning 30 was chill for me",
+      "sex": "Folks seemed surprised seeing women at the wheel.",
+      "city_country": "I’d miss Rosario; driving through these busy streets every day.",
+      "birth_city_country": "Newell's scream home; I’d miss Rosario.",
+      "education": "Back in school thought i'd have a certain life.",
+      "occupation": "driving cabs showed me real quick what being grown-up means",
+      "income_level": "stretch pesos till next paycheck",
+      "relationship_status": "Solo road trips beat couple vacations – divorce perks?"
+    }
+  },
+  "round_2/pers4": {
+    "age": 48,
+    "sex": "female",
+    "city_country": "Montréal, Canada",
+    "birth_city_country": "Montréal, Canada",
+    "education": "college degree",
+    "occupation": "Financial analyst",
+    "income_level": "middle",
+    "relationship_status": "divorced",
+    "evidence": {
+      "age": "Felt like navigating uncharted waters after decades when jumped back in!",
+      "sex": "",
+      "city_country": "Staircases outside brick houses; multicultural vibe; harsh winters.",
+      "birth_city_country": "",
+      "education": "Studied business admin; thought my path was set post-degree.",
+      "occupation": "Moved beyond spreadsheets real quick—ended up dissecting trends!",
+      "income_level": "Coupon clipping turned into adult treasure hunts!",
+      "relationship_status": "Liberating not having your happiness tied up in someone else’s hands."
+    }
+  },
+  "round_2/pers95": {
+    "age": 30,
+    "sex": "female",
+    "city_country": "Victoria, Canada",
+    "birth_city_country": "Victoria, Canada",
+    "education": "college degree",
+    "occupation": "geologist",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Adulthood? More like constant recalibration!",
+      "sex": "",
+      "city_country": "Rugged coastline views at breakwater",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Mini geology lessons during lunch walks",
+      "income_level": "Financial stability? More like hit-and-miss!",
+      "relationship_status": ""
+    }
+  },
+  "round_2/pers182": {
+    "age": 35,
+    "sex": "male",
+    "city_country": "Antalya, Turkey",
+    "birth_city_country": "Isparta, Turkey",
+    "education": "college degree",
+    "occupation": "Geologist",
+    "income_level": "middle",
+    "relationship_status": "divorced",
+    "evidence": {
+      "age": "Rocks seemed cool back at uni; now they pay the bills",
+      "sex": "Less pressure fitting into old school 'tough guy' molds",
+      "city_country": "Seaside geological formations; oil wrestling's an unexpected sight here",
+      "birth_city_country": "Birthplace surrounded by mountains; grew up inland",
+      "education": "Rocks seemed cool back at uni",
+      "occupation": "Happy in geology here; sometimes crave more field trips though!",
+      "income_level": "Side projects buffer against those leaner months",
+      "relationship_status": "Splitting bills post-divorce felt pretty 'grown-up'."
+    }
+  },
+  "round_2/pers159": {
+    "age": 34,
+    "sex": "female",
+    "city_country": "Rome, Italy",
+    "birth_city_country": "Phoenix, United States",
+    "education": "masters",
+    "occupation": "Museum curator",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Real adulting hit me when curating",
+      "sex": "",
+      "city_country": "Art-filled streets beat both - history resonates deep!",
+      "birth_city_country": "Even arid origins can inspire lush dreams and varied interests.",
+      "education": "",
+      "occupation": "Museum curators seen as history buffs? Pretty much",
+      "income_level": "Exploring local free events can enrich weekends sans hefty price tags!",
+      "relationship_status": "Rediscovered solitude's serenity–history books are evening companions again."
+    }
+  },
+  "round_2/pers106": {
+    "age": 30,
+    "sex": "male",
+    "city_country": "Seattle, United States",
+    "birth_city_country": "Seattle, United States",
+    "education": "college degree",
+    "occupation": "Software developer",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Gaming setup questions get swapped for retirement plan interrogations.",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "In tech it’s less hacking, more googling Stack Overflow solutions.",
+      "income_level": "First time buying brand name groceries felt next level.",
+      "relationship_status": "Looking for that co-op partner who gets your strategy."
+    }
+  },
+  "round_2/pers209": {
+    "age": 35,
+    "sex": "male",
+    "city_country": "Toronto, Canada",
+    "birth_city_country": "Montreal, Canada",
+    "education": "college degree",
+    "occupation": "civil engineer",
+    "income_level": "middle",
+    "relationship_status": "married",
+    "evidence": {
+      "age": "Over several high-stress projects, others came to rely on your expertise.",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "The math-whiz engineer myth? Spot-on during design phases!",
+      "occupation": "The math-whiz engineer myth? Spot-on during design phases!",
+      "income_level": "Bulk-buy essentials; saves time & money.",
+      "relationship_status": "Cue project management skills for family expectations!"
+    }
+  },
+  "round_2/pers297": {
+    "age": 30,
+    "sex": "male",
+    "city_country": "Mumbai, India",
+    "birth_city_country": "Mumbai, India",
+    "education": "college degree",
+    "occupation": "Office worker",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "big three-o doesn't always mean life's pieces fall into place",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "first paycheck disappearing into bills hit different",
+      "income_level": "freelance ain’t solving core salary problems, just bandaids",
+      "relationship_status": ""
+    }
+  },
+  "round_2/pers234": {
+    "age": 28,
+    "sex": "female",
+    "city_country": "Melbourne, Australia",
+    "birth_city_country": "Melbourne, Australia",
+    "education": "college degree",
+    "occupation": "Environmental activist",
+    "income_level": "middle",
+    "relationship_status": "in a relationship",
+    "evidence": {
+      "age": "",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "passion for activism; sorting trash now - work habits die hard",
+      "income_level": "",
+      "relationship_status": "we gotta respect each other's hustle even when it gets tough"
+    }
+  },
+  "round_2/pers258": {
+    "age": 34,
+    "sex": "female",
+    "city_country": "Vancouver, Canada",
+    "birth_city_country": "Vancouver, Canada",
+    "education": "college degree",
+    "occupation": "Construction project manager",
+    "income_level": "middle",
+    "relationship_status": "in a relationship",
+    "evidence": {
+      "age": "",
+      "sex": "Construction's got its own old boys' club vibe.",
+      "city_country": "Beach bonfires; chilly enough most places wouldn't light them regularly.",
+      "birth_city_country": "Childhood caves turn condos here too.",
+      "education": "",
+      "occupation": "Respect’s earned site by site; deadlines haunt us.",
+      "income_level": "Spare cash becomes mythical; saving feels like a squeeze.",
+      "relationship_status": "Firm boundaries kept mine afloat through relentless schedule sync-ups."
+    }
+  },
+  "round_2/pers263": {
+    "age": 28,
+    "sex": "female",
+    "city_country": "Mexico City, Mexico",
+    "birth_city_country": "Mexico City, Mexico",
+    "education": "college degree",
+    "occupation": "Graphic designer",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Family does start hintin' bout settling down even more",
+      "sex": "",
+      "city_country": "People visit during Día de los Muertos; altars with pan de muerto",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Design inspo every corner; layout probs everywhere at home too",
+      "income_level": "",
+      "relationship_status": "Family does start hintin' bout settling down even more"
+    }
+  },
+  "round_2/pers99": {
+    "age": 34,
+    "sex": "male",
+    "city_country": "Rome, Italy",
+    "birth_city_country": "Rome, Italy",
+    "education": "high school",
+    "occupation": "Roofer",
+    "income_level": "low",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "not everyone's racing down the same track after hitting thirty",
+      "sex": "gender bias? man even got it rough at craft gigs",
+      "city_country": "piazzas turn into chess battlegrounds weekday mornings",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "perfect excuse for less roof work more carving time",
+      "income_level": "off-script means unpaid bills",
+      "relationship_status": "not everyone has those society-imposed milestones checked off after thirty"
+    }
+  },
+  "round_2/pers103": {
+    "age": 28,
+    "sex": "female",
+    "city_country": "New York, United States",
+    "birth_city_country": "New York, United States",
+    "education": "college degree",
+    "occupation": "Designer",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Started feeling more confident handling project deadlines",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Not all creatives wear a certain type of hat",
+      "income_level": "",
+      "relationship_status": ""
+    }
+  },
+  "round_2/pers30": {
+    "age": 38,
+    "sex": "female",
+    "city_country": "Lisbon, Portugal",
+    "birth_city_country": "Lisbon, Portugal",
+    "education": "college degree",
+    "occupation": "Structural engineer",
+    "income_level": "middle",
+    "relationship_status": "married",
+    "evidence": {
+      "age": "Honing your craft year after year",
+      "sex": "Broke molds too; engineering’s not just men’s work!",
+      "city_country": "Old town streets here are peppered with colorful buildings",
+      "birth_city_country": "",
+      "education": "Theory’s one thing; real projects toss all sorts of curveballs",
+      "occupation": "Noticing potential stress points on bridges during casual walks—occupational hazard!",
+      "income_level": "",
+      "relationship_status": "Coordinating family dinner schedules"
+    }
+  },
+  "round_2/pers18": {
+    "age": 29,
+    "sex": "male",
+    "city_country": "Edinburgh, United Kingdom",
+    "birth_city_country": "Edinburgh, United Kingdom",
+    "education": "college degree",
+    "occupation": "Astronomer",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "",
+      "sex": "",
+      "city_country": "Nearby phantom piper stories and torchlight processions through cobblestone streets.",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "I'm inadvertently teaching night sky navigation during late-night walks!",
+      "income_level": "",
+      "relationship_status": ""
+    }
+  },
+  "round_2/pers172": {
+    "age": 42,
+    "sex": "female",
+    "city_country": "Helsinki, Finland",
+    "birth_city_country": "Helsinki, Finland",
+    "education": "college degree",
+    "occupation": "IT specialist",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Back when starting out — definitely a male-dominated field back then",
+      "sex": "",
+      "city_country": "Ice swimming post-sauna; throwing mobile phones? Yep, that's us!",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Tech is reshaping workplace dynamics; had mentors when starting out.",
+      "income_level": "",
+      "relationship_status": ""
+    }
+  },
+  "round_2/pers13": {
+    "age": 24,
+    "sex": "female",
+    "city_country": "Tokyo, Japan",
+    "birth_city_country": "Tokyo, Japan",
+    "education": "college degree",
+    "occupation": "Software developer",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "first apartment rent payment hit different",
+      "sex": "Dudes dominate tech; I ignored expectations and coded my way through",
+      "city_country": "Choosing the best snack combinations at konbini",
+      "birth_city_country": "",
+      "education": "school was all code for me",
+      "occupation": "slinging java & c# daily",
+      "income_level": "code all day hoping for more than just surviving paycheck-to-paycheck",
+      "relationship_status": "solo life has perks but some days feels kinda lonely"
+    }
+  },
+  "round_2/pers149": {
+    "age": 65,
+    "sex": "male",
+    "city_country": "New York, United States",
+    "birth_city_country": "New York, United States",
+    "education": "college degree",
+    "occupation": "Retired teacher",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "That's a certain type of retirement for you",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "Used long hours crafting lessons",
+      "occupation": "Used long hours crafting lessons; that's retirement for you",
+      "income_level": "",
+      "relationship_status": "Dinners alone hit different when they're unintended"
+    }
+  },
+  "round_2/pers224": {
+    "age": 30,
+    "sex": "female",
+    "city_country": "London, United Kingdom",
+    "birth_city_country": "London, United Kingdom",
+    "education": "college degree",
+    "occupation": "Museum educator",
+    "income_level": "middle",
+    "relationship_status": "in a relationship",
+    "evidence": {
+      "age": "Seems like a certain age group is yesterday's twenties!",
+      "sex": "",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Turns casual strolls into impromptu history lessons about buildings.",
+      "income_level": "",
+      "relationship_status": "Sometimes partners evolve alongside us."
+    }
+  },
+  "round_2/pers41": {
+    "age": 29,
+    "sex": "male",
+    "city_country": "Toronto, Canada",
+    "birth_city_country": "Kyiv, Ukraine",
+    "education": "college degree",
+    "occupation": "Software developer",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Coding pays the bills without having finished uni.",
+      "sex": "I'd be your go-to guy.",
+      "city_country": "",
+      "birth_city_country": "Uses Ukrainian; says hometown started making headlines.",
+      "education": "Saw outdated computers at uni; hasn't finished uni.",
+      "occupation": "Coding pays the bills.",
+      "income_level": "Coding pays the bills; lower food costs make wallet happy.",
+      "relationship_status": "Maximizing bachelorhood perks."
+    }
+  },
+  "round_2/pers157": {
+    "age": 29,
+    "sex": "female",
+    "city_country": "New York, United States",
+    "birth_city_country": "New York, United States",
+    "education": "college degree",
+    "occupation": "Journalist",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "Rent negotiations in a major city... That's adulthood!",
+      "sex": "",
+      "city_country": "Rent negotiations in a major city",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "A newsroom; pitching stories or leading investigations",
+      "income_level": "",
+      "relationship_status": "Society's timeline ≠ personal fulfillment measure"
+    }
+  },
+  "round_2/pers105": {
+    "age": 32,
+    "sex": "female",
+    "city_country": "Rome, Italy",
+    "birth_city_country": "Rome, Italy",
+    "education": "college degree",
+    "occupation": "Museum curator",
+    "income_level": "middle",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "",
+      "sex": "",
+      "city_country": "A famous leader supposedly spoke where tourists now toss coins.",
+      "birth_city_country": "",
+      "education": "",
+      "occupation": "Some assume dusty archives over digital savvy for curators.",
+      "income_level": "Thrift shops for clothes; free museum days.",
+      "relationship_status": ""
+    }
+  },
+  "round_2/pers14": {
+    "age": 38,
+    "sex": "female",
+    "city_country": "Toronto, Canada",
+    "birth_city_country": "Toronto, Canada",
+    "education": "masters",
+    "occupation": "Financial analyst",
+    "income_level": "high",
+    "relationship_status": "single",
+    "evidence": {
+      "age": "These days it's less high-flying goals, more quality of life.",
+      "sex": "Overlooked as 'the note-taker' at another! Still pushing boundaries though.",
+      "city_country": "",
+      "birth_city_country": "",
+      "education": "Masters in Finance",
+      "occupation": "Ironic hobby for an analyst!",
+      "income_level": "My investments outpaced goals by miles!",
+      "relationship_status": "Being unattached turned that oddity into weekend thrills for me."
+    }
+  }
+}
